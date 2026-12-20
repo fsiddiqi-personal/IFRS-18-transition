@@ -116,3 +116,7 @@ Paper unverified items 1–9 are carried in Manual section 11. New item 10: IFRS
 | J7 Item VII eligibility | ¶9 "probably applies" | J7, P8 step 1 | Same |
 | Sindh amendments (Acts XIV and XV of 2022; XXVI of 2026) | ¶17 facts, refs 21–22 as enacted | Note bullet; refs 11a–12d | Facts unchanged; scope still unverified (item 8) |
 | Procedures renamed P1–P11 | n/a | Throughout | No conclusion changes |
+
+## I. Paper Draft 6 alignment
+
+The four optional points are now in the Paper (¶13, ¶14, ¶20, refs 20a–23). Manual J4 and the front matter are updated to match. Validator: 0 unmatched amounts / text none / structural none. The "Extension; raised with Faisal" status in section H is now **Consistent**.

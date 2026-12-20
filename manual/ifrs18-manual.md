@@ -2,7 +2,7 @@
 
 **For:** Financial controller and financial reporting staff · **Date:** December 2026 · Draft 4
 
-> Saher is fictional. FY2026 figures from the ICAP assignment brief, pp. 5–7 ("Assignment"), are **worked examples only**. FY2027 amounts and ledger codes are left blank. Conclusions follow the approved paper (`paper/ifrs18-paper.md`, Draft 5, "Paper").
+> Saher is fictional. FY2026 figures from the ICAP assignment brief, pp. 5–7 ("Assignment"), are **worked examples only**. FY2027 amounts and ledger codes are left blank. Conclusions follow the approved paper (`paper/ifrs18-paper.md`, Draft 6, "Paper").
 
 **Labels:** **[R]** requirement in force · **[Rec]** recommended procedure · **[J]** judgement carried from the Paper · **[F]** sourced fact. Bare numbers in citations are IFRS 18 paragraphs.
 
@@ -27,7 +27,7 @@
 | J2a | WPPF: IAS 19 employee benefit; obtain the split of the 70 | Judged IAS 19, operating (¶17) | RL, TA |
 | J2b | WWF: IAS 12 income tax? (A3) | Unsettled (¶17) | RL, TA |
 | J3 | Are the measures used in public communications? (A5) | Unknown (¶20) | IR |
-| J4 | Most directly comparable subtotal for EBITDA (123(c)) | Operating profit used (¶20). Alternatives: profit before financing and income taxes (¶20); the 118(b) subtotal (123(c)) | FC |
+| J4 | Most directly comparable subtotal for EBITDA (123(c)) | Operating profit used. Alternatives: profit before financing and income taxes; the 118(b) subtotal (¶20; 123(c)) | FC |
 | J5 | IFRS 9 basis of deposits and T-bills (75(b)(i)) | Not in case | RL |
 | J6 | Aggregation and labels of operating lines (19, 23, 41–43, B25–B26) | Paper shows items separately (¶16) | RL |
 | J7 | Item VII eligibility: listed, and core business Shariah-permissible | Probably applies (¶9) | CS |

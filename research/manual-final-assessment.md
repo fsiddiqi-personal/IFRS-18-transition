@@ -95,3 +95,29 @@ The headroom under 4,500 on the primary measure is only 34 words, so future addi
 3. Four optional Paper improvements are raised (response file, final section). None is a confirmed material error, and the Paper has not been changed.
 4. Word-count headroom on the primary measure is 34 words.
 5. The independent reviewer saw Draft 3 only. Draft 4's changes have not been independently re-reviewed.
+
+## Part E – Final checks and Word conversion (20 Dec 2026)
+
+**Paper alignment.**
+- Paper Draft 6 now includes the four points raised (¶13, ¶14, ¶20, references).
+- Manual front matter cites Draft 6. J4 cites ¶20 for both alternatives.
+- Validator (manual vs Draft 6): 0 unmatched amounts; text none; structural none.
+- Content count 4,465.
+
+**Checks.** All 10 pass. The grades (9.5 in every area) stand, because they rested on manual-side evidence that is unchanged. Consistency is now stronger: the "raised, not yet reflected" caveat no longer applies.
+
+**Word conversion** (`manual/ifrs18-manual.docx`):
+- Format: A4, Calibri, title page, running header, "Page X of Y" footer.
+- Navigation: Heading 1 for sections and Heading 2 for procedures P1–P11 (navigation pane). Numbered steps are indented under each procedure.
+- Tables: navy header rows that repeat across pages; rows do not split.
+- References: URLs placed under each source and hyperlinked.
+
+**Validation against the Markdown:**
+- OOXML validation passed. 15 pages.
+- Word-for-word comparison: nothing missing except the "URL" column heading, which was merged into the Source cell; the only addition is the title-page kicker.
+- Numbers missing: none.
+- 21 of 21 URLs hyperlinked.
+- Counts match: 16 checklist boxes, 11 procedures, Table 3A, all Item VII rows.
+- A visual check of rendered pages found no clipped or broken table cells.
+
+**Remaining source-access limitation.** The official consolidated Sindh WWF Act could not be opened here (`final-verification-list.md`, item A12).

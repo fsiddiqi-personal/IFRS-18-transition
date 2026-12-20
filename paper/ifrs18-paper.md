@@ -1,6 +1,6 @@
 # IFRS 18 and Saher Distributors Limited
 
-**To:** CFO, Saher Distributors Limited · **Date:** December 2026 · Draft 5
+**To:** CFO, Saher Distributors Limited · **Date:** December 2026 · Draft 6
 
 > Saher is fictional. All company facts and figures (Rs million, year ended 30 June 2026) come from the ICAP assignment brief, pp. 5–7 ("Assignment").
 
@@ -25,10 +25,10 @@
 6. **[R]** IFRS 18 is applied retrospectively, without the IAS 8.28(f) quantitative information (IFRS 18.C2). Earlier application is permitted and must be disclosed (C1).
    - **Annual:** the first IFRS 18 statements reconcile **each** profit or loss line of the comparative period to its IAS 1 amount (C3).
    - **Interim:** first-year interims show the expected headings and subtotals (C4) and reconcile each line for the comparative quarter and year-to-date (C5; IAS 34.16A(a), IAS 34.61). MPM disclosures also apply (IAS 34.16A(m)).
-   - **Before adoption:** financial statements disclose that IFRS 18 is issued but not applied, with its likely effect (IAS 8.30).
+   - **Before adoption:** financial statements disclose IFRS 18 as issued but not applied, with its likely effect (IAS 8.30).
 7. **[F]** ICAP's Accounting Standards Board recommended adoption from 1 January 2027 after consultations in Karachi, Lahore and Islamabad. The ICAP Council approved this in August 2025 and recommended it to SECP (ICAP, Reports of the Boards 2025, pp. 162–163).
-8. **[R]** S.R.O. 2444(I)/2025, dated 12 December 2025 and issued under sections 510 and 225(1) of the Companies Act, 2017, replaces IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027 (operative paragraph). **[J]** The S.R.O. does not mention earlier application. That silence neither permits nor prohibits it, and we draw no legal conclusion.
-9. **[R]** Saher is listed on the Pakistan Stock Exchange (Assignment, p. 5), so the Fourth Schedule applies to it. Its disclosures are *in addition to* IFRS (SECP, Companies Act, 2017, updated 18 Aug 2022, Fourth Schedule, Part I, Items I–II, p. 353).
+8. **[R]** S.R.O. 2444(I)/2025, dated 12 December 2025 and issued under sections 510 and 225(1) of the Companies Act, 2017, replaces IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027 (operative paragraph). **[J]** The S.R.O. does not mention earlier application. Silence neither permits nor prohibits it; we draw no legal conclusion.
+9. **[R]** Saher is listed on the Pakistan Stock Exchange (Assignment, p. 5), so the Fourth Schedule applies. Its disclosures are *in addition to* IFRS (SECP, Companies Act, 2017, updated 18 Aug 2022, Fourth Schedule, Part I, Items I–II, p. 353).
    - S.R.O. 1278(I)/2024 (15 August 2024) added Item VII, Shariah-screening disclosures including income splits such as "other income". S.R.O. 1511(I)/2024 (19 September 2024) deleted the earlier version (Part I, Item VI(10), p. 357). Neither mentions IFRS 18.
    - **[J]** Item VII probably applies; map its income splits to the new lines.
 
@@ -51,11 +51,11 @@
     - **Exchange differences** follow their source item (B65).
 11. **[J]** Different rules apply where investing or financing customers is a main business activity (IFRS 18.49–51). Saher, a distributor, is assumed to have neither.
 12. **[R] Subtotals.** Operating profit, profit before financing and income taxes, and profit or loss are required (IFRS 18.69–72), with associates as a line item (75(a)(iii)). "Operating profit" is now defined (70), and labels must be faithful (43), so Saher's 1,845 cannot keep that name.
-13. **[R] MPMs.** An MPM is a subtotal of income and expenses that is used in public communications, conveys management's view of performance, and is not listed in 118 or required by IFRS (117). Public communications include press releases and investor presentations, but not oral communications or social media (B119).
+13. **[R] MPMs.** An MPM is a subtotal of income and expenses that is used in public communications, conveys management's view of performance, and is not listed in 118 or required by IFRS (117). Public communications include press releases and investor presentations, but not oral communications or social media (B119), nor confidential briefings to a few identifiable investors (agenda decision, 2026).
     - **Rebuttable presumption:** public use is presumed to convey management's view. Rebuttal needs reasonable and supportable evidence that it does not, **and** another reason for using it (B124), such as low prominence and no internal use (B125, B126).
     - **Not MPMs:** gross profit, and "operating profit or loss before depreciation, amortisation and impairments within the scope of IAS 36" (118(a)–(b)).
     - **Disclosure:** all MPMs go in one note with a non-comparability statement (122). For each: description, calculation, reconciliation to the most directly comparable IFRS subtotal, and the tax and NCI effect of each reconciling item with the method used (123). The method can be the statutory rate, a pro rata allocation or another more appropriate method (B141–B142). Changes need restated comparatives (124–125).
-14. **[R] Grouping.** Group on shared characteristics, split where material, do not offset (IFRS 18.41–45), and use "other" as a last resort (B25–B26). A function-based presenter shows cost of sales (82(a)) and discloses in one note totals for depreciation (including right-of-use), amortisation, employee benefits, IAS 36 impairments and inventory write-downs, with reversals. Each total is split by operating line item, and non-operating line items containing them are listed (83–85).
+14. **[R] Grouping.** Group on shared characteristics, split where material, do not offset (IFRS 18.41–45), and use "other" as a last resort (B25–B26). A function-based presenter shows cost of sales (82(a)), describes each function line's expenses (82(b)) and discloses in one note totals for depreciation (including right-of-use), amortisation, employee benefits, IAS 36 impairments and inventory write-downs, with reversals. Each total is split by operating line item, and non-operating line items containing them are listed (83–85).
 15. **[R] IAS 7.** Operating cash flows start from operating profit (IAS 7.18(b)). Dividends paid are financing (IAS 7.33A). Without a specified main business activity, interest paid is financing, and interest and dividends received are investing (IAS 7.34A). An entity *with* such an activity follows IFRS 18's classification of the related income or expense, with a policy choice where it spans categories (IAS 7.34B–34D). These amendments apply with IFRS 18 (IAS 7.64).
 
 ## 4. Saher restated (FY2026 illustration)
@@ -84,7 +84,7 @@
 | Taxation | (450) | Income taxes | Taxation | 67 |
 | **Profit for the year** | **1,060** | | | |
 
-16. **[J]** Every IAS 1 line and component given in the case is mapped:
+16. **[J]** Every IAS 1 line and component in the case is mapped:
     - other income, 140 + 40 + 30 + 100 = 310;
     - other expenses, 70 + 25 = 95;
     - finance costs, 350 + 60 = 410.
@@ -110,16 +110,16 @@
 | Inventory write-downs | 45 | Any reversals |
 | All items | | List of non-operating line items containing them (83(b)(ii)) |
 
-18. **[J]** The case gives no full splits, so none are assumed. Collecting them needs input across departments.
+18. **[J]** The case gives no full splits, so none are assumed.
 
 ## 5. EBITDA, MPMs and the covenant
 
 19. **[J] EBITDA.** Saher defines EBITDA as IAS 1 operating profit plus D&A, 1,845 + 300 = 2,145 (Assignment, p. 6).
     - **Current basis (2,145).** This includes 180 of investment income, so it is not the 118(b) subtotal. It is presumed to be an MPM only if used in written public communications.
     - **Rebuilt basis (1,665 + 300 = 1,965).** This meets 118(b) only if IAS 36 impairments in operating profit are also added back, or there are none. Inventory write-downs (IAS 2) are not added back.
-20. **[J] Adjusted profit after tax** is reported in investor briefings (Assignment, p. 6). The Assignment does not say whether they are written (within B119) or oral (outside it). So **both measures are presumed MPMs only if used in a written public communication**, whether briefing materials, press releases or management commentary (see A5).
+20. **[J] Adjusted profit after tax** is reported in investor briefings (Assignment, p. 6). The Assignment does not say whether they are written (within B119) or oral. So **both measures are presumed MPMs only if used in a written public communication** (briefing materials, press releases or management commentary; see A5).
     - If they are, the B124 presumption applies, and rebuttal looks unlikely because both measures are prominent and EBITDA also drives the covenant (B125–B126).
-    - Table 4 uses operating profit as the comparable subtotal for EBITDA. The alternative is profit before financing and income taxes (123(c)).
+    - Table 4 uses operating profit as the comparable subtotal for EBITDA. Alternatives are profit before financing and income taxes, or the 118(b) subtotal (123(c)).
     - The adjusted profit calculation is **incomplete** until the tax effect of the gain is determined.
 
 **Table 4: MPM reconciliations, required if the measures qualify (tax and NCI effects by method only)**
@@ -158,7 +158,7 @@
 
 ## 7. Action plan
 
-**Table 7 [Rec]: Proposed actions (roles are suggestions, not Saher's structure)**
+**Table 7 [Rec]: Proposed actions (suggested roles)**
 
 | # | Action | Role | By |
 |---|---|---|---|
@@ -193,7 +193,7 @@
 6. Any IASB view on adding back only depreciation and amortisation.
 7. Any IASB decision on the agenda decision after May 2026.
 8. The split of the 70, and whether Saher meets each Sindh Act's criteria.
-9. Briefing format, and other written uses of the measures (A5).
+9. Briefing format and audience, and other written uses (A5).
 
 ## References
 
@@ -219,5 +219,10 @@
 | 18 | Accounting newsletter Q4 2025 (corroborates the S.R.O.) | KPMG Pakistan, Jan 2026 | p. 12 | https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf |
 | 19 | IAS 19 *Employee Benefits* (2026 Issued) | IASB | 4(b), 8, 23 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html |
 | 20 | IFRIC Update September 2010: IAS 19, statutory employee profit-sharing (tentative; finalised Nov 2010) | IFRS IC | that item | https://www.ifrs.org/content/dam/ifrs/news/updates/ifrs-ic/2010/september2010ifricupdate.pdf |
+| 20a | Agenda decision: IAS 19, statutory employee profit-sharing arrangement (final) | IFRS IC, Nov 2010 | whole decision | https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2010/ias-19-november-2010.pdf |
 | 21 | Sindh Companies Profits (Workers' Participation) Act, 2015 (Sindh Act XVIII of 2016) | Government of Sindh | ss.1(2), 2(b), 3(1)(b), 12; Schedule paras 1, 4–5 | https://sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000170.pdf |
+| 21a | Amendments: Sindh Act XXIII of 2017; Sindh Act XIV of 2022 ("worker" includes contract workers; SRB collection). Sections cited in ¶17 unchanged | Government of Sindh | as stated | https://sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000005.pdf ; https://www.sindhlaws.gov.pk/setup/publications/PUB-22-000067.pdf |
 | 22 | Sindh Workers Welfare Fund Act, 2014 (Sindh Act XXXIII of 2015), as enacted | Provincial Assembly of Sindh (copy hosted by Sindh Human Rights Commission) | ss.1, 2(g), 5(1), 8, 20 | https://www.shrc.org.pk/downloads/laws/Sindh/08-Sindh-Workers-Welfare-Fund-Act-2014.pdf |
+| 22a | Amendments: Sindh Act XV of 2022 (inserts s.2(g)(vi-a), establishments under the Sindh Shops and Commercial Establishment Act, 2015; amends ss.2(l), 5); Sindh Act XXVI of 2026 (s.3 only). The 2% rate in s.5(1) is unchanged | Government of Sindh; SRB consolidated copy | as stated | https://www.sindhlaws.gov.pk/setup/publications/PUB-22-000066.pdf ; https://www.srb.gos.pk/srb/wp-content/uploads/2020/07/ARM-7.pdf ; https://www.sindhlaws.gov.pk/Setup/Publications_SindhCode/PUB-NEW-26-000097.pdf |
+| 22b | Sindh Workers Welfare Fund Act, 2014, official consolidated text (not opened in full from this environment) | Government of Sindh, Sindh Code | amendment footnotes | https://www.sindhlaws.gov.pk/DownloadDocument.aspx?Lang=EN&PubID=PUB-NEW-26-000098 |
+| 23 | IFRIC Update November 2026: "MPM – Public Communications (IFRS 18)", Agenda Paper 9; final in the December 2026 addendum (IASB did not object) | IFRS IC, Nov–Dec 2026 | that item | https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/ |

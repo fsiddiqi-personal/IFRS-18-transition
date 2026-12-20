@@ -165,3 +165,29 @@ The Sindh Acts' **territorial jurisdiction** (whole of Sindh; federal laws repea
 - **Word count:** paper 2,608 (content) and 2,999 (plain); manual 3,863 (content, primary).
 - **Grades:** unchanged at 9.5 in all areas.
 - **Word file regenerated** and re-verified.
+
+## Part G – Draft 6: targeted amendments approved by Faisal (20 Dec 2026)
+
+**Amendments** (each verified in the primary source; see `final-verification-list.md`):
+1. ¶13: confidential presentations to a few identifiable investors are not public communications (IFRIC agenda decision, final December 2026).
+2. ¶14: function-line qualitative description (82(b)).
+3. ¶20: the 118(b) subtotal added as an eligible comparator (123(c)). Operating profit is still used; D1 is still open.
+4. References: 20a (2010 final decision); 21a and 22a (Sindh amendments); 22b (consolidated WWF text, not opened in full); 23 (IFRIC November 2026).
+
+**Offsets (meaning unchanged):**
+- ¶18: deleted "Collecting them needs input across departments."
+- Table 7 caption: "(suggested roles)".
+- Six small rewordings: ¶6, ¶8, ¶9, ¶16, ¶20 and unverified item 9 ("briefing format and audience").
+
+**Preserved:** every financial amount (body number diff: only "118", "82", "2026" and the draft number added; nothing removed), all conclusions, all open decisions D1–D4, and A1–A6.
+
+**Checks:**
+- Word count: 2,608 (content rule) and 2,999 (plain), both ≤ 3,000.
+- Validator: 0 unmatched amounts against Draft 5 and the Assignment.
+- Manual vs paper: 0 numeric, 0 text and 0 structural issues.
+- All 10 checks still pass. Grades are unchanged at 9.5: these amendments close the gaps the manual review identified, and no grade had depended on them.
+
+**Word file regenerated:**
+- 10 pages; validation passed.
+- Text comparison: only the 'URL' column heading and the title-page kicker differ; no numbers missing.
+- 29 of 29 URLs hyperlinked.
