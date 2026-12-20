@@ -3,16 +3,22 @@
 Draft assessed: `paper/ifrs18-paper.md` (Draft 4, 20 December 2026).
 Assessed against: `briefs/paper-brief.md`, CFO decisions E1–E8, the round 2 and round 3 instructions, the independent review (`research/paper-independent-review.md`) and the response (`research/paper-independent-review-response.md`).
 
-**Re-run evidence.**
-- Arithmetic (code): 1,665 / 1,920 / 1,510 / 1,060; 2,145; 1,030 before the tax effect; 5.23x / 4.79x; 1,640; 505 / 325; 23.5% / 16.5%; +220 / +175 / −395. All unchanged.
-- Word count (`research/wordcount.py`, reproducible):
+**Re-run evidence (final refinement).**
+- Arithmetic (code), unchanged: 1,665 / 1,920 / 1,510 / 1,060; 2,145; 1,030 before the tax effect; 5.23x / 4.79x; 1,640; 505 / 325; +220 / +175 / −395. New: A3 sensitivity, 1,510 + 70 = 1,580.
+- Word count (`research/wordcount.py`):
 
 | Measure | Content rule | Plain `wc -w` |
 |---|---:|---:|
-| Total document | 2,964 | 3,471 |
-| Excluding references | **2,601** | **2,991** |
-| Excluding references and tables | 2,032 | — |
-| Main narrative | 1,929 | — |
+| Total document | 2,969 | — |
+| Excluding references | **2,606** | **2,995** |
+| Excluding references and tables | 2,050 | — |
+| Main narrative | 1,947 | — |
+
+**Changes in the final refinement.**
+- The decisions box now states each choice and its trigger (D1–D4) and points to the actions.
+- Assumptions A1–A6 each carry an *If wrong* consequence. A3 is quantified (profit before taxation would be 1,580). A5 covers the briefing format.
+- Both MPMs are conditional on the briefings being written public communications (exec item 4, ¶19–20, Table 4 heading), following IFRS 18.117 and B119.
+- Repetition was cut in ¶5, 9, 13, 14, 15, 17, 18, 21, 22 and 23, and in Table 1 and Table 7. No calculation, citation or qualification was removed.
 
 ## Part A – Pass-or-fail checks (strict binary)
 
@@ -23,11 +29,13 @@ Assessed against: `briefs/paper-brief.md`, CFO decisions E1–E8, the round 2 an
 | 3 | All line items accounted for | Pass | Pass | Pass | Unverified | **Pass** | Table 2 maps every line to its IAS 1 source. ¶16 shows 310 / 95 / 410. Checked against Assignment pp. 6–7. | None |
 | 4 | PBT = 1,510 | Pass | Pass | Pass | Pass | **Pass** | Table 2. Code check. | None |
 | 5 | Profit = 1,060 | Pass | Pass | Pass | Pass | **Pass** | Table 2. | None |
-| 6 | EBITDA, MPM and covenant supported | Pass (def.) | Pass | Pass | Partial | **Pass** | Definitions from Assignment p. 6. Table 4 (incomplete pending tax, stated). Table 5 and ¶22 (≥ 1,640 complies; illustrations only). ¶19–20 (118(b), B124). | Tax effects not quantified, by instruction. |
+| 6 | EBITDA, MPM and covenant supported | Pass (def.) | Pass | Pass | Partial | **Pass** | Definitions from Assignment p. 6. Table 4 (conditional on qualifying; incomplete pending tax). Table 5 and ¶22 (≥ 1,640 complies; illustrations only). ¶19–20 (118(b), B119, B124, conditional on briefing format). | Tax effects not quantified, by instruction. |
 | 7 | SECP notification | Pass | Pass | Pass | Pass | **Pass** | ¶8 cites S.R.O. 2444(I)/2025 from SECP's site. | No Gazette details. |
 | 8 | Periods distinguished | Pass | Pass | Pass | Pass | **Pass** | Table 1, ¶1–2, ¶6. | None |
 | 9 | References and unverified list | Pass | Pass | Pass | Pass | **Pass** | 18 references (17 primary, plus KPMG as corroboration). Nine unverified matters. | — |
-| 10 | Word count | Pass (marg.) | Pass | Pass | **Fail** | **Pass** | 2,601 (content rule) and 2,991 (plain), excluding only the bibliography. | Plain-count margin is 9 words, so any addition needs a cut. |
+| 10 | Word count | Pass (marg.) | Pass | Pass | **Fail** | **Pass** | 2,606 (content rule) and 2,995 (plain), excluding only the bibliography. | Plain-count margin is 5 words. The content-rule margin is 394. |
+
+**Check totals:** R1 9/10; R2 10/10; R3 10/10; **independent review 5 Pass, 3 Partial, 1 Unverified, 1 Fail**; final 10/10.
 
 **Earlier rounds' check 10 passes were based on excluding tables (decision 4.6).** Under the stricter reading now instructed, excluding only the bibliography, Draft 3 would have **failed** at about 4,107 words. The independent review was right.
 
@@ -39,7 +47,7 @@ Assessed against: `briefs/paper-brief.md`, CFO decisions E1–E8, the round 2 an
 | 2. Completeness | 8.5 | 9.5 | 9.5 | 8.0 | **9.5** |
 | 3. Financial analysis | 8.5 | 9.5 | 9.5 | 9.0 | **9.5** |
 | 4. Citation quality | 7.5 | 9.0 | 9.5 | 8.0 | **9.5** |
-| 5. CFO usefulness | 8.0 | 9.5 | 9.5 | 9.0 | **9.0** |
+| 5. CFO usefulness | 8.0 | 9.5 | 9.5 | 9.0 | **9.5** |
 
 ### 1. Technical accuracy – 9.5
 - **Evidence.**
@@ -75,29 +83,21 @@ Assessed against: `briefs/paper-brief.md`, CFO decisions E1–E8, the round 2 an
   - No Gazette reference for the S.R.O.
   - Sources were read through a tool that returns extracts. Faisal should spot-check the key pinpoints himself, as the brief requires.
 
-### 5. CFO usefulness – 9.0 (lower than R3)
-- **Why lower.** To meet the stricter word count, the paper was compressed:
-  - labels shortened to [R], [F], [C], [J], [Rec];
-  - decisions D1–D4 reduced to bare phrases;
-  - the "effect if wrong" column dropped;
-  - action-plan cells shortened;
-  - the *In short* lines removed.
-
-  Accuracy is intact, but the paper is harder for a CFO to scan than Draft 3.
-- **To reach 9.5.**
-  - Add one short clause to each decision (for example, "D1: align EBITDA with 118(b), or disclose it as an MPM").
-  - Restore a compact "effect if wrong" note for A2–A5.
-
-  That needs about 40 words, offset by cuts elsewhere. This is left for Faisal's decision, given the 9-word margin on the plain count.
+### 5. CFO usefulness – 9.5 (was 9.0 before the final refinement)
+- **Evidence.**
+  - The decisions box (D1–D4) now states each choice and why it is needed now, and links to Table 7.
+  - Every material assumption carries an explicit *If wrong* consequence. The key one (A3) is quantified.
+  - The MPM conditionality is visible in the executive summary.
+  - The [Rec] action table has roles and dates.
+- **Remaining.** The short labels ([R], [F], [C], [J], [Rec]) and dense tables still demand close reading. Investor-briefing guidance is brief (Action 11). These are acceptable within the word limit.
 
 ## Part C – Conclusion
 
-- 10 of 10 checks pass. Four areas are at 9.5 and **CFO usefulness is at 9.0**. That is an honest consequence of fitting the paper within 3,000 words including tables. Round 3's 9.5 relied on excluding tables.
-- The independent review produced real improvements:
-  - the word-count correction;
-  - the 2024 Fourth Schedule amendments, including a new Item VII mapping task;
-  - the IAS 7.34B–34D explanation;
-  - clearer pinpoints.
-
-  Two findings were rejected because the Assignment answers them (listing status, p. 5; cash flow classifications, p. 6).
-- Open for Faisal's decision: whether to make the roughly 40-word CFO usefulness improvement, with matching cuts.
+- 10 of 10 checks pass, and all five areas are at 9.5 after the final refinement. CFO usefulness moved from 9.0 to 9.5 because of the specific changes listed above, not by adjustment.
+- The independent review's check results are now correctly recorded: 5 Pass, 3 Partial, 1 Unverified, 1 Fail.
+- Finding 8 is now fully accepted. The Assignment does not establish written public communications, so both MPMs are conditional.
+- **Residual risks.**
+  - The plain-count margin is only 5 words.
+  - WWF classification is unsettled.
+  - Gazette details are not found.
+  - Sources were read through a tool that returns extracts, so personal verification against `research/paper-personal-verification.md` is required before submission.

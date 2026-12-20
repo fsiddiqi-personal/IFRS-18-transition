@@ -15,7 +15,7 @@ Context: the reviewer was deliberately given only the paper brief and Draft 3, w
 | 5 | Existing cash flow classifications unsupported | Medium | **Rejected in substance; citation added** |
 | 6 | Pinpoint precision for regulatory sources | Medium | **Partially accepted** |
 | 7 | IFRS 18.83 data requirements | Medium | **Partially accepted** |
-| 8 | Adjusted PAT MPM explanation | Medium | **Partially accepted** |
+| 8 | Adjusted PAT MPM explanation | Medium | **Accepted** (revised) |
 | 9 | Saher's listing status | Medium | **Rejected** |
 
 ## Finding 1 – Word count: ACCEPTED
@@ -103,14 +103,15 @@ The substantive paper, including table content and excluding the bibliography, i
 - **Accepted.** Table 3 is retitled "Transition data required for the IFRS 18.83 note", with columns for "Available (Assignment p. 6)" and "Still to obtain". ¶18 states that collecting the splits needs input across departments. Action 4 assigns it.
 - **Not accepted as new.** Draft 3 already listed each gap and did not treat IAS 36 as nil. No figures were invented.
 
-## Finding 8 – Adjusted PAT as an MPM: PARTIALLY ACCEPTED
+## Finding 8 – Adjusted PAT as an MPM: ACCEPTED (revised from "partially accepted")
 
-- **Accepted.**
-  - Table 4 and ¶20 now say the calculation is **incomplete** until the tax effect of the gain is determined.
-  - ¶20 grounds MPM status in the case: Saher reports the measure in investor briefings (Assignment p. 6). That triggers the B124 presumption.
-  - ¶13 sets out the rebuttal test (B124–B126).
-  - The open point is flagged: whether the briefings are written (B119) or oral.
-- **Rejected.** The suggestion that the paper assumed every adjusted measure is an MPM. It reasons from the definition (117), the scope of public communications (B119) and the presumption (B124).
+- **Revised position.** Assignment p. 6 says that, in its investor briefings, Saher "reports" EBITDA and adjusted profit after tax. It does **not** say whether those briefings are written or oral.
+- **Why that matters.** Under IFRS 18.117 an MPM must be used in public communications outside the financial statements. Public communications include management commentary, press releases and investor presentations, but **exclude oral communications, their transcripts and social media posts** (B119). So the Assignment does not by itself establish qualifying public communications, and my first response overstated it. The reviewer's point that "use in briefings" does not automatically mean MPM status was correct.
+- **Action (Draft 4, final refinement).**
+  - Executive summary item 4, ¶19 and ¶20 now make **both** measures conditional: they are presumed to be MPMs (B124) only if the briefings are written public communications.
+  - Table 4 is headed "required if the measures qualify".
+  - New assumption **A5** ("investor briefings are written") states the consequence if it is wrong: neither measure is an MPM, and no MPM note is needed. Unverified item 9 asks Saher to confirm the format.
+  - The adjusted profit calculation stays marked **incomplete**, pending the tax effect (123(d), B141).
 
 ## Finding 9 – Saher's listing status: REJECTED
 
@@ -126,3 +127,7 @@ The substantive paper, including table content and excluding the bibliography, i
 | 3 | Line items | Unverified | Verified against Assignment pp. 6–7. Pass. |
 | 6 | EBITDA, MPM, covenant | Partial | Findings 2, 8 and 9 addressed. Pass. |
 | 10 | Word count | Fail | Accepted. Now 2,601 (content rule) and 2,991 (plain count), excluding references. Pass. |
+
+## Correction to the reported grading history
+
+The reviewer's check results were: **5 Pass** (checks 4, 5, 7, 8, 9), **3 Partial** (checks 1, 2, 6), **1 Unverified** (check 3) and **1 Fail** (check 10). My earlier chat summary ("3 pass, 1 fail, rest partial or unverified") was wrong. The per-check table above was already correct.
