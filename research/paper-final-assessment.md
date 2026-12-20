@@ -151,3 +151,17 @@ The Exposure Draft (IASB/ED/2026/2) was read directly. ¶17 now cites proposed 6
   - Whether a distributor falls within each Act's scope ("industrial undertaking" / "industrial establishment") is not verified. The Assignment gives a WPPF/WWF charge, so the paper takes the charge as given.
 
 **Word file regenerated** from Draft 5: 9 pages, validator passed, no words or numbers lost, 21 of 21 links active.
+
+## Part F – Clarification (20 Dec 2026, per Faisal)
+
+The Sindh Acts' **territorial jurisdiction** (whole of Sindh; federal laws repealed within Sindh) is now stated separately from **whether Saher meets each Act's applicability criteria**, which is unverified. Saher's Karachi base does not establish applicability.
+
+- **Paper ¶17:** "Within Sindh's territory, provincial Acts replace federal law. Whether Saher meets each Act's applicability criteria is unverified (item 8)."
+- **Unverified item 8:** "whether Saher meets each Sindh Act's criteria".
+- **Manual:** WPPF/WWF note and §11 carry the same qualification.
+- **Research files:** the round 3 assessment and source notes (M8) corrected.
+- **Wording offsets:** "distributed to the company's own workers" became "for the company's workers"; the ICAP citation was shortened. No change of meaning.
+- **Checks:** 10/10 still pass. The validator shows 0 unmatched amounts and 0 text issues (paper self-check and manual vs paper).
+- **Word count:** paper 2,608 (content) and 2,999 (plain); manual 3,863 (content, primary).
+- **Grades:** unchanged at 9.5 in all areas.
+- **Word file regenerated** and re-verified.

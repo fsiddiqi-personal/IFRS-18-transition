@@ -174,3 +174,6 @@ Research date: 20 December 2026. Each item was opened and read online. "Verified
 | M5 | Consolidated Sindh WWF Act (official) | Not retrievable (robots). Search excerpts show amendments by Sindh Act XXI of 2018 and XXVI of 2026 (s.3). Not reviewed. | https://sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000098.pdf |
 | M6 | IFRIC Update September 2010 | IAS 19, statutory employee profit-sharing (10% of profit computed under tax law) "meets the definition in IFRSs of an employee benefit". Tentative; comments to 10 Oct 2010; finalised Nov 2010 (as reproduced with IAS 19). | https://www.ifrs.org/content/dam/ifrs/news/updates/ifrs-ic/2010/september2010ifricupdate.pdf |
 | M7 | Scope caveat | A distributor may or may not be an "industrial undertaking" (WPPF) or an "industrial establishment" (WWF). The Assignment states a WPPF/WWF charge of 70 (p. 7), so it is taken as given. Scope is listed as unverified (Paper item 8). | — |
+
+
+**M8 (correction, 20 Dec 2026):** The Sindh Acts' territorial extent (whole of Sindh; federal laws repealed within Sindh) is distinct from their applicability criteria. Saher's location in Karachi does not establish that either Act applies. Applicability depends on Schedule para 1 (WPPF) and ss.2(g) and 5(1) (WWF), and is unverified.

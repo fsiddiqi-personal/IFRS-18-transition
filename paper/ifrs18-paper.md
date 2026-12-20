@@ -94,7 +94,7 @@
     - **[R]** Only IAS 12 taxes (taxes based on taxable profits), with related exchange differences, go in income taxes (IFRS 18.67; IAS 12.2). Everything else is operating unless another category applies (52).
     - **[F, not final]** A tentative IFRS Interpretations Committee agenda decision (November 2025) barred non-IAS 12 charges from income taxes. It awaits the IASB, which deferred its decision in May 2026.
     - **[F, proposal]** Exposure Draft IASB/ED/2026/2 (comments by 9 April 2027) would move to income taxes government charges that are mutually exclusive with income tax under legislation (proposed 67A–67B, B59A–B59D). It is not in force, and no effective date is set.
-    - **[F]** In Sindh, provincial Acts replace the federal laws. WPPF: 5% of profits into a fund distributed to the company's own workers (Sindh Companies Profits (Workers' Participation) Act, 2015, s.3(1)(b), Schedule para 5, s.12). WWF: 2% of total income into a provincial fund for workers generally (Sindh Workers Welfare Fund Act, 2014, ss.5(1), 8, 20). ICAP's IAS 12 guidance classifies neither (section E2, p. 9).
+    - **[F]** Within Sindh's territory, provincial Acts replace federal law. Whether Saher meets each Act's applicability criteria is unverified (item 8). WPPF: 5% of profits into a fund for the company's workers (Sindh Companies Profits (Workers' Participation) Act, 2015, s.3(1)(b), Schedule para 5, s.12). WWF: 2% of total income into a provincial fund for workers generally (Sindh Workers Welfare Fund Act, 2014, ss.5(1), 8, 20). ICAP's guidance classifies neither (IAS 12 guidance, E2, p. 9).
     - **[J] WPPF** appears to be an IAS 19 employee benefit, so it is operating and not an IAS 12 tax (IAS 19.4(b), 8; IFRIC Update, September 2010, finalised November 2010).
     - **[J] WWF** is not an employee benefit. Whether it is "based on taxable profits" remains unsettled (see A3). Nothing suggests it is mutually exclusive with income tax, so the Exposure Draft as proposed would not apply.
     - **[J] Presentation:** WPPF and WWF differ in nature, so present them separately where material (41–42). The split of the 70 is not given.
@@ -192,7 +192,7 @@
 5. Saher's IAS 36 amounts, splits by function, tax rate and NCI.
 6. Any IASB view on adding back only depreciation and amortisation.
 7. Any IASB decision on the agenda decision after May 2026.
-8. The split of the 70 between WPPF and WWF, and whether Saher is within each Sindh Act's scope.
+8. The split of the 70, and whether Saher meets each Sindh Act's criteria.
 9. Briefing format, and other written uses of the measures (A5).
 
 ## References

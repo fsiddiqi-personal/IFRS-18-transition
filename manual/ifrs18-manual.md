@@ -158,7 +158,7 @@
 
 **Note on WPPF and WWF (Paper ¶17)**
 - **[R]** IAS 19 covers consideration for employee service (IAS 19.8), including benefits required by legislation (IAS 19.4(b)). The cost is an expense, not a distribution (IAS 19.23). Statutory profit-sharing falls within IAS 19 (IFRIC Update, September 2010; finalised November 2010).
-- **[F]** In Sindh, the provincial Acts repeal the federal laws. WPPF: 5% of profits into a fund distributed to the company's own workers (Sindh Companies Profits (Workers' Participation) Act, 2015, s.3(1)(b), Schedule para 5, s.12). WWF: 2% of total income into a provincial fund for workers generally (Sindh Workers Welfare Fund Act, 2014, ss.5(1), 8, 20).
+- **[F]** Within Sindh's territory, the provincial Acts repeal the federal laws. Whether Saher meets each Act's applicability criteria is not verified (Paper item 8). WPPF: 5% of profits into a fund distributed to the company's own workers (Sindh Companies Profits (Workers' Participation) Act, 2015, s.3(1)(b), Schedule para 5, s.12). WWF: 2% of total income into a provincial fund for workers generally (Sindh Workers Welfare Fund Act, 2014, ss.5(1), 8, 20).
 - **[J]** WPPF appears to be an employee benefit in operating. ICAP TR-8's "appropriation of profits" wording is overridden by IAS 19.23. WWF is not an employee benefit, and its IAS 12 status is unsettled (A3).
 
 **Procedure C2 – MPM note (conditional; Paper ¶13, ¶19–20).**
@@ -371,7 +371,7 @@
 - **A5** The investor briefings are written. *If oral:* a measure remains an MPM if used in another written public communication. Otherwise no MPM note is needed.
 - **A6** FY2026 illustrates FY2027. *If wrong:* the actual FY2027 amounts differ.
 
-**Not verified.** Paper items 1–9 carry forward, including the split of the 70 and Saher's scope under each Sindh Act (Paper item 8). New items:
+**Not verified.** Paper items 1–9 carry forward, including the split of the 70 and whether Saher meets each Sindh Act's criteria (Paper item 8). New items:
 10. IFRS 9 basis of the deposits and T-bills (J5).
 11. Amendments to the Sindh WWF Act after 2014 (Sindh Acts XXI of 2018 and XXVI of 2026), which were seen only in search excerpts.
 
