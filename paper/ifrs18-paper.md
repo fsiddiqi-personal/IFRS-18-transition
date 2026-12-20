@@ -11,20 +11,20 @@
 1. **[R]** IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027 (IFRS 18.C1; S.R.O. 2444(I)/2025). Saher's first IFRS 18 year ends **30 June 2028**. FY2027 is the restated comparative (IFRS 18.C2–C3).
 2. **[J]** On FY2026 figures, **operating profit falls from 1,845 to 1,665**. Profit before taxation (1,510) and profit for the year (1,060) are unchanged.
 3. **[C]** If covenant EBITDA followed the new operating profit, illustrative interest cover would fall from **5.23x to 4.79x**, against a minimum of 4.0x. IFRS 18 does not amend the loan agreement.
-4. **[R]** *If* Saher's investor briefings are written public communications, adjusted profit after tax and current-basis EBITDA are presumed to be management-defined performance measures (MPMs). Each would then need a reconciliation and tax effects in one note (IFRS 18.117, 122–123, B119, B124).
+4. **[R]** *If* used in written public communications, adjusted profit after tax and current-basis EBITDA are presumed to be management-defined performance measures (MPMs). Each would then need a reconciliation and tax effects in one note (IFRS 18.117, 122–123, B119, B124).
 
 > **Decisions for the CFO (actions in Table 7)**
 > - **D1 EBITDA:** align it with 118(b), so it is not an MPM, or keep the current basis and disclose it as one.
 > - **D2 Lender:** confirm the covenant basis and obtain written clarification before the FY2028 results.
 > - **D3 Tax method:** choose a B141 method for MPM tax effects.
-> - **D4 Ownership:** appoint a project owner and budget now, because FY2027 is already under way.
+> - **D4 Ownership:** appoint a project owner and budget now; FY2027 has begun.
 
 ## 2. Why, when and Pakistan
 
 5. **[F]** The IASB found profit or loss statements hard to compare, management measures poorly explained and information poorly grouped. Its response is defined subtotals, MPM disclosures and grouping principles. Unchanged IAS 1 requirements move to IFRS 18 and other standards (Project Summary, pp. 2, 4).
 6. **[R]** IFRS 18 is applied retrospectively, without the IAS 8.28(f) quantitative information (IFRS 18.C2). Earlier application is permitted and must be disclosed (C1).
    - **Annual:** the first IFRS 18 financial statements reconcile **each** profit or loss line item of the preceding comparative period to its IAS 1 amount (C3).
-   - **Interim:** first-year interim reports must show the expected IFRS 18 headings and subtotals (C4). They must also give the same line-by-line reconciliations for the comparative quarter and the comparative year-to-date (C5; IAS 34.16A(a), IAS 34.61). The MPM disclosures apply to interim reports too (IAS 34.16A(m)).
+   - **Interim:** first-year interim reports must show the expected IFRS 18 headings and subtotals (C4). They also reconcile each line for the comparative quarter and year-to-date (C5; IAS 34.16A(a), IAS 34.61). The MPM disclosures apply to interim reports too (IAS 34.16A(m)).
    - **Before adoption:** until IFRS 18 is applied, each set of financial statements discloses that it has been issued but not applied, with its likely effect (IAS 8.30).
 7. **[F]** ICAP's Accounting Standards Board recommended adoption from 1 January 2027 after consultations in Karachi, Lahore and Islamabad. The ICAP Council approved this in August 2025 and recommended it to SECP (ICAP, Reports of the Boards 2025, pp. 162–163).
 8. **[R]** S.R.O. 2444(I)/2025, dated 12 December 2025 and issued under sections 510 and 225(1) of the Companies Act, 2017, replaces IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027 (operative paragraph). **[J]** The S.R.O. does not mention earlier application. That silence neither permits nor prohibits it, and we draw no legal conclusion.
@@ -46,7 +46,7 @@
 10. **[R] Categories.** Income and expenses fall into operating, investing, financing, income taxes or discontinued operations (IFRS 18.47).
     - **Investing:** associates, cash and cash equivalents, and assets that generate returns largely independently (53–54).
     - **Financing:** all income and expenses on finance-only liabilities (59–60), plus interest on other liabilities, including leases (61, B53–B54).
-    - **Income taxes:** IAS 12 tax only (67).
+    - **Income taxes:** IAS 12 tax and related exchange differences (67).
     - **Operating:** the residual category (52).
     - **Exchange differences** follow their source item (B65).
 11. **[J]** Different rules apply where investing in assets or financing customers is a main business activity (IFRS 18.49–51). As a distributor, Saher is assumed to have neither.
@@ -89,13 +89,13 @@
     - other expenses, 70 + 25 = 95;
     - finance costs, 350 + 60 = 410.
 
-    Bridge: IAS 1 "operating profit" 1,845, less deposit income and dividends of 180 moved to investing, gives 1,665. The former "other" items are shown separately (B25–B26). Vehicles are operating assets, so their disposal gain is operating. T-bills and deposits are investing whether or not they are cash equivalents.
+    Bridge: IAS 1 "operating profit" 1,845, less deposit income and dividends of 180 moved to investing, gives 1,665. The former "other" items are shown separately (B25–B26). The vehicle gain is operating (operating assets). T-bills and deposits are investing whether or not they are cash equivalents.
 17. **WPPF and WWF.**
-    - **[R]** Only IAS 12 taxes, meaning taxes based on taxable profits, go in income taxes (IFRS 18.67; IAS 12.2). Everything else is operating unless another category applies (52).
-    - **[F, not final]** A tentative IFRS Interpretations Committee agenda decision (November 2025) barred non-IAS 12 charges from income taxes. The Committee concluded in March 2026, subject to the IASB not objecting, and the IASB deferred its decision in May 2026. No final decision was found.
-    - **[F, proposal]** The Exposure Draft *Presentation of Tax Charges that Substitute for Income Taxes* (December 2026; comments by 9 April 2027) would cover only charges paid instead of income tax under legislation. It is not in force.
-    - **[F]** ICAP's May 2024 IAS 12 guidance leaves each levy's calculation to its own statute and does not classify them (section E2, p. 9).
-    - **[J]** We keep both levies in operating, as Saher does today. This is unsettled: Saher should document with its auditors whether either levy is "based on taxable profits" (see A3). Nothing in the case suggests either levy replaces income tax, so the Exposure Draft may not apply, but its final text could differ.
+    - **[R]** Only IAS 12 taxes (taxes based on taxable profits), with related exchange differences, go in income taxes (IFRS 18.67; IAS 12.2). Everything else is operating unless another category applies (52).
+    - **[F, not final]** A tentative IFRS Interpretations Committee agenda decision (November 2025) barred non-IAS 12 charges from income taxes. Its March 2026 conclusion awaits the IASB, which deferred its decision in May 2026.
+    - **[F, proposal]** Exposure Draft IASB/ED/2026/2 (December 2026; comments by 9 April 2027) proposes classifying government charges that directly substitute for income taxes, with related exchange differences, in income taxes (proposed 67A–67B). A charge qualifies only if legislation makes it and income tax mutually exclusive (proposed B59A–B59D). It is not in force, and no effective date has been set.
+    - **[F]** ICAP's May 2024 IAS 12 guidance does not classify either levy (section E2, p. 9).
+    - **[J]** We keep both levies in operating, as today. This is unsettled: Saher should document with its auditors whether either levy is "based on taxable profits" (see A3). Nothing in the case suggests either levy is mutually exclusive with income tax, so the Exposure Draft as proposed would not apply, but its final text could differ.
 
 **Table 3: Transition data required for the IFRS 18.83 note**
 
@@ -106,16 +106,16 @@
 | Employee benefits | 1,150 | Split by function |
 | IAS 36 impairments and reversals | Not given (not assumed nil) | Amounts |
 | Inventory write-downs | 45 | Any reversals |
-| All items | | Amounts outside operating (83(b)(ii)) |
+| All items | | List of non-operating line items containing them (83(b)(ii)) |
 
 18. **[J]** The case gives no full splits, so none are assumed. Collecting them needs input across departments.
 
 ## 5. EBITDA, MPMs and the covenant
 
 19. **[J] EBITDA.** Saher defines EBITDA as IAS 1 operating profit plus D&A, 1,845 + 300 = 2,145 (Assignment, p. 6).
-    - **Current basis (2,145).** This includes 180 of investment income, so it is not the 118(b) subtotal. It is presumed to be an MPM only if the briefings are written public communications.
+    - **Current basis (2,145).** This includes 180 of investment income, so it is not the 118(b) subtotal. It is presumed to be an MPM only if used in written public communications.
     - **Rebuilt basis (1,665 + 300 = 1,965).** This meets 118(b) only if IAS 36 impairments in operating profit are also added back, or there are none. Inventory write-downs (IAS 2) are not added back.
-20. **[J] Adjusted profit after tax** is reported in investor briefings (Assignment, p. 6). The Assignment does not say whether these briefings are written (investor presentations or press releases, within B119) or oral only (outside it). So **both measures are MPMs only if the briefings are written public communications**, and Saher should confirm the format.
+20. **[J] Adjusted profit after tax** is reported in investor briefings (Assignment, p. 6). The Assignment does not say whether they are written (within B119) or oral (outside it). So **both measures are presumed MPMs only if used in a written public communication**, whether briefing materials, press releases or management commentary (see A5).
     - If they are, the B124 presumption applies, and rebuttal looks unlikely because both measures are prominent and EBITDA also drives the covenant (B125–B126).
     - Table 4 uses operating profit as the comparable subtotal for EBITDA. The alternative is profit before financing and income taxes (123(c)).
     - The adjusted profit calculation is **incomplete** until the tax effect of the gain is determined.
@@ -179,7 +179,7 @@
 - **A2** No early adoption. *If wrong:* the Table 1 dates move one year earlier.
 - **A3** WPPF and WWF are not IAS 12 taxes. *If wrong:* 70 moves to income taxes, and profit before taxation rises to 1,580.
 - **A4** Covenant finance costs are 410. *If wrong:* the Table 5 ratios change.
-- **A5** Investor briefings are written. *If wrong:* neither measure is an MPM, and no MPM note is needed.
+- **A5** The investor briefings are written. *If oral:* a measure remains an MPM if used in another written public communication. Otherwise no MPM note is needed.
 - **A6** FY2026 illustrates FY2027. *If wrong:* the actual FY2027 amounts differ.
 
 **Not verified.**
@@ -189,9 +189,9 @@
 4. The loan agreement's terms.
 5. Saher's IAS 36 amounts, splits by function, tax rate and NCI.
 6. Any IASB view on adding back only depreciation and amortisation.
-7. The full Exposure Draft text, and any IASB decision on the agenda decision after May 2026.
+7. Any IASB decision on the agenda decision after May 2026.
 8. Whether the ICAP Council approved the May 2024 guidance.
-9. The format of the investor briefings (A5).
+9. Briefing format, and other written uses of the measures (A5).
 
 ## References
 
@@ -207,7 +207,7 @@
 | 8 | IFRIC Update November 2025: tentative agenda decision "Presentation of Taxes or Other Charges that are Not Income Taxes within the Scope of IAS 12 (IFRS 18)" (Agenda Paper 8) | IFRS IC, Nov 2025 | that item | https://www.ifrs.org/news-and-events/updates/ifric/2025/ifric-update-november-2025/ |
 | 9 | IFRIC Update March 2026: same item, Committee concluded; publication subject to IASB (Agenda Papers 9–9B) | IFRS IC, Mar 2026 | that item | https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-march-2026/ |
 | 10 | IASB Update May 2026: "Presentation of Taxes or Other Charges that Are Not Tax Expenses or Tax Income Applying IAS 12 (IFRS 18)" (Agenda Papers 12A–D) | IASB, May 2026 | that section | https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-may-2026/ |
-| 11 | Exposure Draft *Presentation of Tax Charges that Substitute for Income Taxes*: project and comment pages | IASB, Dec 2026 | stage, scope, deadline | https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/ |
+| 11 | Exposure Draft IASB/ED/2026/2 *Presentation of Tax Charges that Substitute for Income Taxes* | IASB, Dec 2026 | cover p. 1 (deadline); proposed 67A–67B p. 9; B59A–B59D pp. 11–12; effective date p. 13 | https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf |
 | 12 | S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19 | SECP, 12 Dec 2025 | operative paragraph | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?wpdmdl=63251&refresh=6b2680b185b6b1797685425 |
 | 13 | The Companies Act, 2017 (updated 18 Aug 2022), Fourth Schedule | SECP, Aug 2022 | Part I Items I–II p. 353; Item VI(10) p. 357 | https://www.secp.gov.pk/document/the-companies-act-2017/ |
 | 14 | S.R.O. 1278(I)/2024, amendment to Fourth Schedule (new Item VII) | SECP, 15 Aug 2024 | whole notification | https://www.secp.gov.pk/document/notification-amendments-in-the-4th-schedule-to-the-companies-act-2017/?wpdmdl=53134&refresh=6b27da8b805691797773963 |

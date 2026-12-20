@@ -101,3 +101,17 @@ Assessed against: `briefs/paper-brief.md`, CFO decisions E1–E8, the round 2 an
   - WWF classification is unsettled.
   - Gazette details are not found.
   - Sources were read through a tool that returns extracts, so personal verification against `research/paper-personal-verification.md` is required before submission.
+
+## Part D – Additional AI-assisted verification (20 Dec 2026)
+
+A second ChatGPT check (reported by Faisal, AI-assisted, **not personal verification**) confirmed the core IFRS requirements, the Assignment figures, the ICAP report and both 2024 S.R.O.s. It flagged three points, all verified against IFRS 18 and corrected:
+
+1. **IFRS 18.67** also covers related foreign exchange differences. ¶10 and ¶17 were corrected.
+2. **IFRS 18.83(b)(ii)** requires a *list of line items* outside operating, not amounts. Table 3 was corrected.
+3. **Oral briefings** do not by themselves remove MPM disclosures. A measure used in any other written public communication remains an MPM (117, B119). Executive summary item 4, ¶19–20 and A5 were corrected.
+
+The Exposure Draft (IASB/ED/2026/2) was read directly. ¶17 now cites proposed 67A–67B and B59A–B59D, with the "mutually exclusive" test, and Reference 11 points to the PDF with page pinpoints. Unverified item 7 was narrowed accordingly.
+
+**Effect on grades.** Points 1 and 2 were factual misstatements of IFRS 18 that my earlier gradings missed, and point 3 was an overstatement. With them corrected, the checks still pass 10/10. Technical accuracy stays at **9.5**. I do not raise it, and I note that these errors were present when I graded it 9.5 in earlier rounds. Other grades are unchanged.
+
+**Word count after the corrections:** 2,609 (content rule) and 2,998 (plain `wc -w`), excluding references.

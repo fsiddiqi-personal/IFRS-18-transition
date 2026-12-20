@@ -131,3 +131,13 @@ Research date: 20 December 2026. Each item was opened and read online. "Verified
 | I3 | S.R.O. 1511(I)/2024 | 19 Sep 2024, s.507(2). Omits Part I, Item VI(10), the earlier Shariah/Islamic-index disclosures (consolidated Act 2022, p. 357). | https://www.secp.gov.pk/document/notification-regarding-amendments-to-4th-schedule/?wpdmdl=54175&refresh=6b27da8b81e261797773963 |
 | I4 | Word count method | `research/wordcount.py`: a word is a whitespace token containing a letter or digit. Plain `wc -w` also counts table punctuation. The reviewer's 5,047 and 4,705 match plain `wc -w` exactly. | — |
 | I5 | Draft 4 counts | Excluding references: 2,601 (content rule) and 2,991 (plain). Total 2,964 and 3,471. | — |
+
+## J. Additional AI-assisted verification (20 Dec 2026) – not personal verification
+
+| # | Item | Result | Source |
+|---|---|---|---|
+| J1 | ChatGPT second check (reported by Faisal) | Confirmed: core IFRS requirements, Assignment figures, ICAP Reports of the Boards, both 2024 SECP amendments. This is **AI-assisted**, not Faisal's personal verification. | Faisal, chat 20 Dec 2026 |
+| J2 | IFRS 18.67 | Covers IAS 12 tax **and related foreign exchange differences**. The paper had omitted the FX part (¶10, ¶17). Corrected. | A1 |
+| J3 | IFRS 18.83(b)(ii) | Requires a **list of line items** outside operating that include the amounts, not the amounts themselves. Table 3 misstated this. Corrected. | A1 |
+| J4 | MPM and oral briefings | B119 excludes oral communications, but a measure is still an MPM if used in any other written public communication (press releases, management commentary, presentations). A5, ¶19–20 and exec item 4 had implied that oral briefings remove the MPM note. Corrected. | A1 (117, B119) |
+| J5 | Exposure Draft read directly | IASB/ED/2026/2, Dec 2026, comments by 9 Apr 2027 (cover p. 1). Proposed 67A: direct-substitute government charges, with related FX differences, in income taxes. 67B: disclosure of nature, amount and basis; relabelled subtotal (p. 9). Proposed 75(a)(iva): separate line item (p. 10). B59A: charge and income tax must be **mutually exclusive** under legislation (p. 11). B59B: not met if all operations are subject to income tax (p. 12). B59C: assessed at the level where the charge is imposed. B59D: definitions of government and legislation (p. 12). Effective date to be set; retrospective (p. 13). | https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf |

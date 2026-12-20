@@ -28,7 +28,7 @@ All in IFRS 18 (URL above) unless stated otherwise.
 | ☐ | 118(b) wording: "…before depreciation, amortisation and impairments within the scope of IAS 36" (¶13, 19) | 118(b) | **Exact wording**, which decides whether 1,965 is an MPM |
 | ☐ | Single MPM note with non-comparability statement; tax and NCI effects; methods (¶13) | 122, 123(a)–(e), B141–B142 | "single note"; 123(d) |
 | ☐ | "Other" label guidance (¶14, 16) | B25–B26 | Wording |
-| ☐ | Nature disclosures for function presenters, incl. IAS 36 and right-of-use (¶14, Table 3) | 82(a), 83(a)–(b), 84–85 | The 83(a)(i)–(v) list and 83(b)(ii) |
+| ☐ | Nature disclosures for function presenters, incl. IAS 36 and right-of-use (¶14, Table 3) | 82(a), 83(a)–(b), 84–85 | The 83(a)(i)–(v) list, and that 83(b)(ii) requires a **list of line items** |
 | ☐ | Main business activity rules (¶11, A1) | 49–51 | — |
 
 ## C. Other standards
@@ -37,6 +37,7 @@ All in IFRS 18 (URL above) unless stated otherwise.
 |---|---|---|---|---|
 | ☐ | Indirect method starts from operating profit; dividends paid financing; interest and dividends per 34A, or 34B–34D (¶15, Table 6) | IAS 7: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html | 18(b), 33A, 34A–34D, 64 | 34A applies to entities other than those in 34B |
 | ☐ | Issued-not-effective disclosure in FY2027 accounts (¶6, Action 10) | IAS 8: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html | 30 (and 28(f)) | Paragraph numbering in the 2026 edition |
+| ☐ | Income taxes category includes related FX differences (¶10, 17) | IFRS 18 (URL in A) | 67 | The FX wording |
 | ☐ | Income taxes are taxes based on taxable profits (¶17) | IAS 12: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias12.html | 2 | — |
 
 ## D. Pakistan regulatory sources
@@ -56,7 +57,7 @@ All in IFRS 18 (URL above) unless stated otherwise.
 | ☐ | Tentative agenda decision, Nov 2025; comments to 6 Feb 2026 | IFRIC Update Nov 2025: https://www.ifrs.org/news-and-events/updates/ifric/2025/ifric-update-november-2025/ | Item "Presentation of Taxes or Other Charges that are Not Income Taxes within the Scope of IAS 12 (IFRS 18)" | The tentative conclusion |
 | ☐ | Committee concluded Mar 2026; publication subject to IASB not objecting | IFRIC Update Mar 2026: https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-march-2026/ | Same item | The conditional publication wording |
 | ☐ | IASB deferred its decision, May 2026 | IASB Update May 2026: https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-may-2026/ | Section on non-IAS 12 taxes (AP12A–D) | The deferral, and **check for any later IASB decision** |
-| ☐ | Exposure Draft, Dec 2026; comments by 9 Apr 2027; scope limited to substitute charges | https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/ | Project page, and the ED/comment page linked from it | Date, deadline, scope wording |
+| ☐ | Exposure Draft IASB/ED/2026/2, Dec 2026; comments by 9 Apr 2027; proposed 67A–67B and B59A–B59D (mutually exclusive test) | https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf | Cover p. 1; p. 9 (67A–67B); pp. 11–12 (B59A–B59D); p. 13 (effective date) | Deadline, the "mutually exclusive" condition, no effective date set |
 
 ## F. Case figures (Assignment PDF)
 
@@ -71,3 +72,12 @@ All in IFRS 18 (URL above) unless stated otherwise.
 1. ☐ Run `python3 research/wordcount.py paper/ifrs18-paper.md`. Excluding references, the result should be at or below 3,000 (currently 2,606 by the content rule; 2,995 by plain `wc -w`).
 2. ☐ If any check in A–F fails, tell me the item, and I will correct the paper and the could-not-verify list.
 3. ☐ Commit this checklist, with the ticks, so your verification is visible in the history.
+
+## H. Record of AI-assisted verification (separate from your personal checks)
+
+| Date | By | Scope | Outcome |
+|---|---|---|---|
+| 20 Dec 2026 | ChatGPT (second check, as reported by you) | Core IFRS requirements, Assignment figures, ICAP report, both 2024 S.R.O.s | Confirmed. It flagged three points, all corrected: IFRS 18.67 FX, 83(b)(ii) list, MPM with oral briefings. |
+| 20 Dec 2026 | Claude | Exposure Draft IASB/ED/2026/2, read directly (67A–67B, B59A–B59D) | Confirmed. ¶17 and Reference 11 updated. |
+
+AI-assisted checks do not replace the ☐ ticks above, which record **your own** verification.
