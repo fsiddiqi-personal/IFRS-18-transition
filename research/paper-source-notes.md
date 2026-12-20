@@ -151,3 +151,14 @@ Research date: 20 December 2026. Each item was opened and read online. "Verified
 | K3 | IFRS 18 B80–B85 | B80: nature vs function factors. B82: labelling when mixed. B83: consistency. B84: amounts may include capitalised amounts; for 83(b), a qualitative explanation identifying the assets is required. B85: aggregation. | A1 |
 | K4 | IFRS 18 B45–B49 | B46–B47: debt and equity investment income is investing. B48: PP&E used together does not generate an independent return. B49: income on such assets is operating. | A1 |
 | K5 | IAS 7.20, 31, 35–36 | Para 20 lists the indirect-method adjustments (a)–(d). Para 31: interest and dividends presented separately and classified consistently. Paras 35–36: tax cash flows operating unless specifically identified. | A2 |
+
+## L. WPPF and WWF vs IAS 19 (manual round 2, 20 Dec 2026)
+
+| # | Point | Finding | Source |
+|---|---|---|---|
+| L1 | IAS 19 scope and definition | 8: employee benefits = all consideration for service. 4(b): includes benefits under legislative requirements. 19, 21–23: profit-sharing recognised when there is a legal or constructive obligation; cost is an expense, not a distribution of profit. | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html |
+| L2 | IFRIC agenda decision (Nov 2010, reproduced with IAS 19) | A statutory 10% employee profit-sharing arrangement calculated under tax law meets the definition of an employee benefit and is accounted for under IAS 19, not by analogy to IAS 12 or IAS 37. | Same |
+| L3 | WPPF statute | Companies Profits (Workers' Participation) Act 1968: s.3(1)(b) pay 5% of profits into the Fund; s.2(f) worker definition; Schedule para 3 eligibility; para 5(a) 100% of the Fund's annual income distributed to workers; excess over cap to the Workers' Welfare Fund (para 4(d)). The copy read appears to be the Punjab version. Sindh has its own 2015 Act (LexisNexis summary), which was not read. | http://nasirlawsite.com/laws/profits.htm (unofficial) |
+| L4 | WWF statute | Workers' Welfare Fund Ordinance 1971, s.4: 2% of total income (threshold Rs 500,000) paid to the Fund, which provides housing and other facilities for workers generally. Sindh WWF Act 2014 exists, not read. | https://khalidzafar.com/?p=471 (unofficial summary) |
+| L5 | ICAP TR-8 | WPPF is 5% of profit before charging WPPF, as per audited accounts. Describes it as "in the nature of an appropriation of profits", which conflicts with IAS 19.23. No ICAP release on WWF or WPPF classification was found. | https://www.icap.org.pk/files/per/members/handbook/Part_V_Accounting.pdf |
+| L6 | Conclusion (judgement) | WPPF appears to be an IAS 19 employee benefit (operating; within the 83(a)(iii) total; not IAS 12). WWF is not an employee benefit; IAS 12 status unsettled; base = total income. **Raised with Faisal as a possible Paper issue (A3 sensitivity; Table 3 employee benefits; combined line).** | — |

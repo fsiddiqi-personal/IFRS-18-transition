@@ -16,18 +16,33 @@ ASSIGNMENT = {"18,000","14,400","3,600","1,350","620","310","140","40","30","100
               "1,845","410","350","60","75","1,510","450","1,060","280","20","1,150","45","300",
               "395","135","2,145","4"}
 MONTHS = r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*"
+REF_COLS = {"Basis", "Ref", "#", "Pinpoints", "Codes", "Procedure"}
+def blank_ref_columns(text):
+    out, header = [], None
+    for line in text.splitlines():
+        if line.lstrip().startswith("|"):
+            cells = line.strip().strip("|").split("|")
+            if header is None: header = [c.strip() for c in cells]
+            elif not set(line.strip()) <= set("|-: "):
+                cells = [("" if k < len(header) and header[k] in REF_COLS else c) for k, c in enumerate(cells)]
+            line = "|" + "|".join(cells) + "|"
+        else:
+            header = None
+        out.append(line)
+    return "\n".join(out)
 def strip_refs(text):
+    text = blank_ref_columns(text)
     text = text[:text.find("## References")] if "## References" in text else text
     text = re.sub(r"Paper items 1–9", " ", text)
-    early = [r"(?i)\bstep\s+\d+", r"\bDraft\s+\d+", r"\(\d{2,3}(?=[,;(])", r"\b\d{2,3}(–\d{2,3})?(?=,\s*B\d)", r",\s*\d{2}\)", r"(?i)\bthe\s+\d{2,3}\s+(disclosure|items|note)", r"(?<=; )\d{2,3}–\d{2,3}"]
+    early = [r"\(([A-C]?\d{1,3}(–[A-C]?\d{1,3})?)(,\s+[A-C]?\d{1,3}(–[A-C]?\d{1,3})?)+\)", r"\bsections?\s+\d+(–\d+)?", r"\b\d{1,2}\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b", r"\bTR-\d+", r"\bs\.\d+(\(\d+\))*(\([a-z]\))?", r"\bparas?\s+\d+(–\d+)?", r"\bTables\s+\d+(–\d+)?", r"\(xii\)", r"\b\d{2}[A-D]\b", r"\b\d{2,3}(–\d{2,3})?(?= (data|items|totals|note|disclosure))", r"\(\d{1,3}(,\s+\d{1,3})+\)", r"\bsubject to \d+ and \d+", r"\bIAS 19\.\d+(\([a-z]\))?(,\s+\d+)?", r"(?i)\bstep\s+\d+", r"\bDraft\s+\d+", r"\(\d{2,3}(?=[;(]|,\s)", r"\b\d{2,3}(–\d{2,3})?(?=,\s+B\d)", r",\s+\d{2}\)", r"(?i)\bthe\s+\d{2,3}\s+(disclosure|items|note)", r"(?<=; )\d{2,3}–\d{2,3}"]
     for p in early: text = re.sub(p, " ", text)
     pats = [r"\b\d{1,2}\s+" + MONTHS + r"\s+\d{4}", MONTHS + r"(\s*\d{4}|–" + MONTHS + r"\s*\d{4})",
             r"\bFY\d{4}", r"\bQ[1-4]\b", r"\b20(2[4-9])\b",
             r"(IFRS|IAS)\s*\d+(\.[0-9A-Z]+[A-Z]?(\([a-z0-9]+\))*(–[0-9A-Z]+)?)?",
-            r"\bS\.R\.O\.\s*\d+\(I\)/\d{4}", r"\bpp?\.\s*\d+(–\d+)?", r"¶\s*\d+(–\d+)?(,\s*\d+(–\d+)?)*",
+            r"\bS\.R\.O\.\s*\d+\(I\)/\d{4}", r"\bpp?\.\s*\d+(–\d+)?", r"¶\s*\d+(–\d+)?(,\s+¶?\d+(–\d+)?)*",
             r"\b(Table|Item|Phase|Paper items?)\s+[0-9IVX]+(–\d+)?", r"\b[ABCDJGEF]\d+(\.\d+)?(–[A-Z]?\d+)?\b",
             r"\b\d{2,3}(\([a-z0-9]+\))+(–\d+(\([a-z]+\))?)?", r"\b\d{2,3}–\d{2,3}\b", r"\b(4\.5|1\.3|2026/2)\b",
-            r"\bv1\.3\b", r"\b\d{2,3},\s*\d{2,3}(?=[),;])", r"items? \d+–\d+", r"\b30%", r"^#+\s*\d+\.", r"\bsection\s+\d+", r"\(\d{2,3}\)", r"paragraphs?\s+\d+\s+and\s+\d+", r"\bthe\s+\d{2,3}\s+(disclosure|items|note)", r"\b\d{2,3}(–\d{2,3})?(?=,\s*B\d)", r"(?<=IAS 7\.20\(d\), )\d+", r"(?<=\(IAS 7\.)\d+"]
+            r"\bv1\.3\b", r"\b\d{2,3},\s\d{2,3}\b(?=[),;])", r"items? \d+–\d+", r"\b30%", r"^#+\s*\d+\.", r"\bsection\s+\d+", r"\(\d{2,3}\)", r"paragraphs?\s+\d+\s+and\s+\d+", r"\bthe\s+\d{2,3}\s+(disclosure|items|note)", r"\b\d{2,3}(–\d{2,3})?(?=,\s+B\d)", r"(?<=IAS 7\.20\(d\), )\d+", r"(?<=\(IAS 7\.)\d+"]
     for p in pats: text = re.sub(p, " ", text, flags=re.M)
     return text
 def numbers(text):
@@ -38,7 +53,8 @@ def numbers(text):
     return [n.rstrip(",") for n in out]
 # Derived amounts approved by arithmetic (formula recorded in the consistency register)
 DERIVED = {"255"}  # 75 + 140 + 40 investing total
-paper_nums = set(numbers(pap)) | ASSIGNMENT | DERIVED
+STATUTORY_RATES = {"2%", "5%"}  # WWF 2% of total income; WPPF 5% of profits (statutes, not Saher amounts)
+paper_nums = set(numbers(pap)) | ASSIGNMENT | DERIVED | STATUTORY_RATES
 man_nums = numbers(man)
 unknown = sorted({n for n in man_nums if n not in paper_nums}, key=lambda s: float(s.replace(",", "").rstrip("x%")))
 print("amount tokens in manual:", len(man_nums), "| distinct:", len(set(man_nums)))

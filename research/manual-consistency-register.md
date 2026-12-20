@@ -1,23 +1,25 @@
-# Consistency register – Manual (Draft 1) vs approved Paper
+# Consistency register – Manual (Draft 2) vs approved Paper
 
 Automated check: `python3 research/consistency_check.py manual/ifrs18-manual.md paper/ifrs18-paper.md`.
-The script classifies numbers as dates, references, numbering or amounts. Every amount must appear in the Paper or the Assignment figure list, or be an approved derived amount (below). Draft 1 result: **0 unmatched amounts** (80 amount tokens). A test run with planted errors (1,675 and +230) flagged both. **This check does not replace the substantive review in sections B–E.**
+The script classifies numbers as dates, references, numbering or amounts. Every amount must appear in the Paper or the Assignment figure list, or be an approved derived amount (below). Draft 2 result: **0 unmatched amounts** (78 amount tokens). The validator is now table-aware (it ignores Basis, Ref, #, Codes and Procedure columns) and excludes statute years, statutory rates (2%, 5%) and IAS 19 references.
+
+A defect found in round 2 is fixed: a list-reference pattern had been swallowing bracketed amounts such as (1,350). The planted-error test now flags all of 18,500, (1,305) and +230. The validator also returns 0 unmatched on the Paper itself. **This check does not replace the substantive review in sections B–E.**
 
 ## A. Figures (Rs million, FY2026 illustrative)
 
 | Figure | Source | Paper location | Manual location |
 |---|---|---|---|
-| Revenue 18,000; cost of sales (14,400); gross profit 3,600 | Assignment pp. 6–7 | Table 2 | Tables 3, 4 |
+| Revenue 18,000; cost of sales (14,400) | Assignment pp. 6–7 | Table 2 | Table 3 |
 | Distribution (1,350); administrative (620) | Assignment p. 6 | Table 2 | Tables 3, 4 |
 | Other income 310 = 140 + 40 + 30 + 100 | Assignment p. 7 | Table 2, ¶16 | Tables 3, 4 |
 | Other expenses (95) = (70) + (25) | Assignment p. 7 | Table 2, ¶16 | Tables 3, 4 |
 | Finance costs (410) = (350) + (60) | Assignment p. 7 | Table 2, ¶16 | Tables 3, 4 |
 | Associate 75; taxation (450) | Assignment p. 7 | Table 2 | Tables 3, 4 |
 | IAS 1 operating profit 1,845 → IFRS 18 operating profit 1,665 (−180) | Paper | ¶2, ¶16, Table 2 | Table 4 |
-| Investing total 255 (75 + 140 + 40) | **Derived** (arithmetic; not printed in Paper's final text) | implied by Table 2 (1,920 − 1,665) | Table 4 |
+| Investing total 255 (75 + 140 + 40) | **Derived** (arithmetic; not printed in Paper's final text) | implied by Table 2 (1,920 − 1,665) | Removed in Draft 2 (Table 3 shows the lines instead) |
 | Profit before financing and income taxes 1,920 | Paper | Table 2 | Table 4, glossary |
 | PBT 1,510; profit 1,060 | Assignment p. 7 | Table 2 | Table 4 |
-| D 280, A 20, employee benefits 1,150, write-downs 45 | Assignment p. 6 | Table 3 | Table 5 |
+| D 280, A 20, employee benefits 1,150, write-downs 45 | Assignment p. 6 | Table 3 | Tables 4, 7 (D&A, vehicle gain 30 in cash flow template) |
 | EBITDA 2,145 = 1,845 + 300; rebuilt 1,965 | Assignment p. 6; Paper | ¶19, Table 4 | C2, Table 6, glossary |
 | Adjusted PAT 1,030 + tax effect (incomplete) | Paper | ¶20, Table 4 | Table 6 |
 | Interest cover 5.23x / 4.79x; 1,640; 505 / 325 | Paper | Table 5, ¶22 | Not repeated (A4 points to Paper Table 5) |
@@ -54,3 +56,14 @@ Paper unverified items 1–9 are carried in Manual section 11. New item 10: IFRS
 1. **IFRS 18.75(b)(i) observation (not a material Paper issue).** IFRS 18 lists interest revenue calculated using the effective interest method as a required line item, subject to paras 19 and 23. The case does not give the IFRS 9 measurement basis of the deposits and T-bills, so the label "Profit on bank deposits and T-bills" cannot be confirmed or rejected. No amount, category or conclusion in the Paper changes, because the line is investing under 53(b)/(c) either way. The manual handles this as procedure A1 step 4, judgement J5 and assumption A3.4. Raised with Faisal for information. No Paper change made.
 2. Manual-only requirements added (cited, all verified): IAS 7.20, 31, 35–36; IAS 8.31; IFRS 18 B84, B48, 75(b)(i), 19, 23. None conflicts with the Paper.
 3. Table 9 (interim comparative periods) applies C5 to Saher's quarters. This is consistent with Paper ¶6 and Table 1.
+
+## F. Draft 2 changes affecting consistency
+
+| Change | Paper position | Manual Draft 2 | Status |
+|---|---|---|---|
+| Table 3 rebuilt per IFRS 18 line (C3 template) | Table 2 (same lines and amounts) | Table 3 | Consistent |
+| Cash flow template (Table 7) using 1,665, 280, 20, (30) | Not in Paper (Paper does not restate the full cash flow) | Table 7; other lines "obtain" | Consistent extension; no new figures |
+| Timetable: Q3 restated Apr 2027, Q4 Jul 2027 | Table 7 action 3 "Q3–Q4 on close" | Table 2 | Now consistent (Draft 1 was not) |
+| **WPPF as IAS 19 employee benefit (J2a)** ⚑ | Silent. A3 treats WPPF and WWF together; Table 3 shows employee benefits 1,150 "available". | Conditional: 83 employee benefits = 1,150 + WPPF portion if J2a; A3 flagged | **Raised with Faisal. Paper unchanged pending decision.** |
+| **A3 sensitivity (PBT 1,580)** ⚑ | Assumes all 70 moves if A3 wrong | Paper text retained, plus a flag that only the WWF portion could move | **Raised. Possible overstatement in Paper.** |
+| **Combined "WPPF and WWF" line** ⚑ | Table 2 single line | A1 step 5 asks to consider splitting (41–42) | **Raised. Presentation judgement.** |

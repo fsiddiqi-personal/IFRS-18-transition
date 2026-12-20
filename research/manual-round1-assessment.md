@@ -3,7 +3,7 @@
 Assessed: `manual/ifrs18-manual.md` (Draft 1), against `briefs/manual-brief.md`, decisions 6.1–6.7, the Assignment (pp. 7–8) and the approved Paper.
 Method: strict binary checks; a walk-through from a financial controller's point of view of every procedure; re-performance of every calculation; a citation spot-check against the research notes; the automated numeric check (0 unmatched); and a substantive review of whether each number is *used correctly*.
 
-**Correction to my draft-completion message:** the draft contains **9 procedures** (G1, A1, B1, C1–C4, D1, E1, F1), not 14 as I reported.
+**Correction to my draft-completion message:** the draft contains **10 procedures** (G1, A1, B1, C1–C4, D1, E1, F1), not 14 as I reported. *(Amended in round 2: this note originally said 9, which was also wrong.)*
 
 **Word count:** 3,598 (content rule, primary) and 4,448 (plain `wc -w`, for information), excluding references. Both are within the 3,000–4,500 range.
 

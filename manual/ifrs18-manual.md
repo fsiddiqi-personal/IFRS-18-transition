@@ -1,241 +1,264 @@
 # IFRS 18 Transition Manual – Saher Distributors Limited
 
-**For:** Financial controller and financial reporting staff · **Date:** December 2026 · Draft 1
+**For:** Financial controller and financial reporting staff · **Date:** December 2026 · Draft 2
 
-> Saher is fictional. Figures are the FY2026 amounts in the ICAP assignment brief, pp. 5–7 ("Assignment"), used **only as worked examples**. FY2027 amounts and ledger codes are left blank for the team to complete. Conclusions follow the approved paper (`paper/ifrs18-paper.md`, "Paper").
+> Saher is fictional. FY2026 figures from the ICAP assignment brief, pp. 5–7 ("Assignment"), are **worked examples only**. FY2027 amounts and ledger codes are left blank. Conclusions follow the approved paper (`paper/ifrs18-paper.md`, "Paper"). Items marked **⚑** are raised with the CFO and pending decision.
 
 **Labels:** **[R]** requirement in force · **[Rec]** recommended procedure · **[J]** judgement carried from the Paper · **[F]** sourced fact. Bare numbers in citations are IFRS 18 paragraphs.
 
 ## 0. How to use this manual
 
-1. Work through Phases A–F in order. Each procedure uses the same headings: Objective · Requirement · Responsible · Inputs · Steps · Outputs · Review control · Evidence.
-2. Do not reopen conclusions set in the Paper. If facts contradict an assumption (A1–A6, section 11), raise it with the financial controller, who escalates to the CFO.
-3. Roles are proposals, not Saher's existing structure:
-   - **CFO:** approves decisions D1–D4 and phase sign-offs.
-   - **FC (financial controller):** reviews every output.
-   - **RL (reporting lead):** prepares.
-   - **TL (treasury lead), LA (legal adviser), TA (tax adviser), CS (company secretary), IR (investor relations lead):** specialist input.
-   - **AC (audit committee):** oversight. The external auditor is consulted on judgements.
+1. Complete Phases A–F in order. Every procedure states: Objective · Requirement · Responsible · Inputs · Steps · Outputs · Review control · Evidence.
+2. Do not reopen Paper conclusions. If facts contradict an assumption (section 11), the FC escalates to the CFO.
+3. Proposed roles: **CFO** approves D1–D4 and sign-offs; **FC** (financial controller) reviews; **RL** (reporting lead) prepares; **TL** (treasury), **LA** (legal adviser), **TA** (tax adviser), **CS** (company secretary) and **IR** (investor relations) give specialist input; the **AC** (audit committee) oversees, and the external auditor is consulted on judgements.
 
-## 1. Governance, decisions and judgement log
+## 1. Decisions and judgements
 
-**Table 1: Decisions and judgements to resolve (from Paper ¶1 box, ¶11, ¶16–17, ¶19–22)**
+**Table 1: Decision and judgement log (dates in Table 2)**
 
-| Ref | Item | Paper position | Owner | Needed by |
-|---|---|---|---|---|
-| D1 | EBITDA definition: align with 118(b), or keep the current basis as an MPM | Open (Paper ¶19) | CFO, IR | May 2027 |
-| D2 | Lender: confirm covenant basis; obtain written clarification | Open (Paper ¶21–22) | TL, LA | Apr 2027 |
-| D3 | Tax-effect method for MPMs (B141) | Open (Paper ¶13) | CFO, TA | May 2027 |
-| D4 | Project owner and budget | Open | CFO | Jan 2027 |
-| J1 | No specified main business activity (A1) | Assumed (Paper ¶11) | RL, FC | Feb 2027 |
-| J2 | WPPF and WWF in operating (A3) | Unsettled (Paper ¶17) | RL, TA | Apr 2027 |
-| J3 | Briefing format, and other written uses of the measures (A5) | Unknown (Paper ¶20) | IR | Feb 2027 |
-| J4 | Comparable subtotal for EBITDA: operating profit, or profit before financing and income taxes | Operating profit used (Paper ¶20) | FC | May 2027 |
-| J5 | IFRS 9 measurement basis of deposits and T-bills (see A3.4) | Not in case | RL | Feb 2027 |
+| Ref | Item | Position (Paper ¶) | Owner |
+|---|---|---|---|
+| D1 | EBITDA: align with 118(b), or keep the current basis as an MPM | Open (¶19) | CFO, IR |
+| D2 | Lender: confirm covenant basis in writing | Open (¶21–22) | TL, LA |
+| D3 | MPM tax-effect method (B141) | Open (¶13) | CFO, TA |
+| D4 | Project owner and budget | Open (exec box) | CFO |
+| J1 | No specified main business activity (A1) | Assumed (¶11) | RL |
+| J2a | WPPF: IAS 19 employee benefit? ⚑ | Indicated, see C1 note | RL, TA |
+| J2b | WWF: IAS 12 income tax? (A3) | Unsettled (¶17) | RL, TA |
+| J3 | Are the measures used in written public communications? (A5) | Unknown (¶20) | IR |
+| J4 | Comparable subtotal for EBITDA | Operating profit used (¶20) | FC |
+| J5 | IFRS 9 basis of deposits and T-bills (75(b)(i)) | Not in case | RL |
+| J6 | Aggregation and labels of operating lines (19, 23, 41–43, B25–B26) | Paper shows items separately (¶16) | RL |
 
-**[Rec] Procedure G1 – Judgement documentation.**
-- **Responsible:** RL prepares, FC reviews, CFO approves.
+**[Rec] Procedure G1 – Judgement and decision documentation.**
+- **Objective:** an auditable record for each J and D item.
+- **Requirement:** the cited paragraph for each item.
+- **Responsible:** RL drafts, FC reviews, CFO approves.
 - **Inputs:** Table 1; the Paper; the auditor's views.
 - **Steps:**
-  1. Open a judgement memo for each J item, stating facts, the requirement cited, options and the conclusion.
-  2. Record each D decision with its date and approver.
-  3. Share the memos with the auditor before the Q1 FY2028 dry run.
-- **Outputs:** signed memos.
-- **Review control:** FC checks each memo against the cited paragraph. The CFO signs.
-- **Evidence:** memo file, approval log.
+  1. Write a memo for each J item: facts, requirement, options, conclusion, effect on figures.
+  2. Log each D decision with its date and approver.
+  3. Share the memos with the auditor before the June 2027 dry run, and review them quarterly.
+- **Outputs:** signed memos; decision log.
+- **Review control:** FC checks each conclusion against the cited paragraph. The CFO signs.
+- **Evidence:** memo file and approval log.
 
 ## 2. Transition timetable
 
-**[R]** First IFRS 18 year: periods beginning on or after 1 January 2027 (IFRS 18.C1; S.R.O. 2444(I)/2025), which for Saher is **FY2028 (1 Jul 2027 – 30 Jun 2028)**. FY2027 is restated (C2–C3). Interim reports in the first year need C4 headings and C5 reconciliations (IAS 34.61). Dates assume no early adoption (A2).
+**[R]** IFRS 18 applies from periods beginning on or after 1 January 2027 (C1; S.R.O. 2444(I)/2025), which for Saher means **FY2028 (1 Jul 2027 – 30 Jun 2028)**. FY2027 is restated (C2–C3). First-year interim reports need C4 headings and C5 reconciliations (IAS 34.61). Dates assume no early adoption (A2).
 
-**Table 2: Timetable (milestones follow Paper Table 7)**
+**Table 2: Timetable (aligned to Paper Table 7)**
 
 | When | Milestone | Procedure | Owner |
 |---|---|---|---|
 | Jan 2027 | Project owner and budget (D4) | G1 | CFO |
-| Feb 2027 | Ledger mapping and judgement memos; first AC and auditor briefing | A1, G1 | RL, FC, CFO |
-| Mar 2027 | Restate Q1–Q2 FY2027; collect expense-by-nature data; map Item VII | B1, C1, C4 | RL |
-| Apr 2027 | Loan review and lender contact (D2); WPPF/WWF memo (J2) | G1 | TL, LA, TA |
-| May 2027 | EBITDA definition and tax method (D1, D3); draft MPM note | C2 | CFO, IR |
-| Jun 2027 | Dry run of the Q1 FY2028 interim template | E1 | RL, FC |
-| Jul–Sep 2027 | Restate Q3–Q4 FY2027 on close; FY2027 annual accounts under IAS 1 with IAS 8.30 note | B1, C3 | RL |
-| Quarter to 30 Sep 2027 | **First IFRS 18 interim (Q1 FY2028):** C4 headings, C5 reconciliation for Q1 FY2027 | E1 | RL, FC |
-| Quarters to 31 Dec 2027 and 31 Mar 2028 | Interim reports: C5 reconciliations for the comparative quarter and year-to-date | E1 | RL, FC |
-| Year to 30 Jun 2028 | **First IFRS 18 annual accounts:** C3 reconciliation for FY2027 | B1, C1–C2, D1 | RL, FC, CFO |
-| Ongoing | Monitor the IASB on non-IAS 12 taxes (Exposure Draft comments due 9 Apr 2027) | G1 | TA |
+| Feb 2027 | Ledger mapping and aggregation decisions (J6); memos J1, J3, J5; AC and auditor briefing | A1, G1 | RL, FC, CFO |
+| Mar 2027 | Restate Q1–Q2 FY2027; collect 83 data; map Item VII | B1, C1, C4 | RL |
+| Apr 2027 | Restate Q3 FY2027 (closed 31 Mar); loan review and lender (D2); WPPF/WWF memos (J2a, J2b) | B1, G1 | RL, TL, LA, TA |
+| May 2027 | EBITDA and tax method (D1, D3); draft MPM note | C2 | CFO, IR |
+| Jun 2027 | Dry run of the Q1 FY2028 template on restated Q3 FY2027 | E1 | RL, FC |
+| Jul 2027 | Restate Q4 FY2027 (closed 30 Jun); complete FY2027 restatement | B1 | RL |
+| FY2027 annual accounts | Prepared under IAS 1, with IAS 8.30 note *(statutory)* | C3 | RL, FC |
+| Quarter to 30 Sep 2027 | **First IFRS 18 interim (Q1 FY2028)** *(statutory)* | E1 | RL, FC, CFO |
+| Quarters to 31 Dec 2027 and 31 Mar 2028 | Interim reports with C5 reconciliations *(statutory)* | E1 | RL, FC, CFO |
+| Year to 30 Jun 2028 | **First IFRS 18 annual accounts**, with C3 reconciliation *(statutory)* | B1, C1–C2, D1 | RL, FC, CFO |
+| To 9 Apr 2027, then ongoing | Monitor the Exposure Draft and the IASB agenda decision on non-IAS 12 taxes | G1 | TA |
 
-## 3. Phase A – Classification mapping
+**Q4:** the Q4 FY2027 restatement is **internal**. It completes the C3 annual comparative and is not an IAS 34 report. Statutory C5 reconciliations apply to the Q1–Q3 FY2028 interims (Table 9).
 
-**[R]** Categories: operating (residual, 52), investing (53–54, B45–B49), financing (59–61, B53–B54), income taxes (67, including related exchange differences), discontinued operations (47). Exchange differences follow their source item (B65).
+## 3. Phase A – Mapping and presentation
 
-**Procedure A1 – Map every line and component.**
-- **Objective:** assign each profit or loss component an IFRS 18 category and line.
+**[R]** Categories: operating, the residual (52); investing (53–54, B45–B49); financing (59–61, B53–B54); income taxes, meaning IAS 12 tax and related exchange differences (67). Other exchange differences follow their source item (B65). Required subtotals are set by 69–72. Add line items where needed for a useful structured summary (24). A listed line item may be omitted if not needed or immaterial (19, 23).
+
+**Procedure A1 – Map, aggregate and label.**
+- **Objective:** a category, line and label for every profit or loss component.
+- **Requirement:** as above; 41–43 and B25–B26 for aggregation and labels.
 - **Responsible:** RL prepares, FC reviews.
-- **Inputs:** trial balance; Table 3; judgement memos J1, J2, J5.
+- **Inputs:** trial balance; Table 3; memos J1, J2a, J2b, J5, J6.
 - **Steps:**
   1. List every ledger account behind each IAS 1 line.
   2. Tag each account with category, IFRS 18 line and basis (Table 3).
-  3. Split mixed accounts (for example "other income") into single-category accounts.
-  4. For deposits and T-bills (J5), confirm the IFRS 9 measurement basis. Interest revenue calculated using the effective interest method is a required line item (75(b)(i)), unless paragraphs 19 and 23 apply. Label the line accordingly. Its category stays investing either way (53(b)–(c)).
-  5. Confirm the totals agree to the trial balance.
-- **Outputs:** completed Table 3 with account codes.
-- **Review control:** FC re-performs the mapping for a sample of accounts and checks that the category totals reconcile to profit before taxation.
+  3. Split mixed accounts, such as "other income", into single-category accounts.
+  4. Deposits and T-bills: confirm the IFRS 9 basis (J5). Interest revenue calculated using the effective interest method is a required line (75(b)(i)), subject to 19 and 23. Set the label. The category stays investing (53(b)–(c)).
+  5. Aggregation (J6): group only items that share characteristics, split dissimilar material items (41–42), and use "other" as a last resort (B25–B26). ⚑ WPPF (employee benefit, J2a) and WWF (levy, J2b) differ, so consider separate lines once the split of the 70 is known.
+  6. Prove that the category totals equal profit before taxation.
+- **Outputs:** completed Table 3; aggregation memo (J6).
+- **Review control:** FC re-performs a sample of account tags and the step 6 proof.
 - **Evidence:** signed mapping file.
 
-**Table 3: Mapping table (FY2026 worked example; account codes to be completed)**
-
-| IAS 1 line | Component | FY2026 Rs m | IFRS 18 line | Category | Basis | Account codes |
-|---|---|---:|---|---|---|---|
-| Revenue | Sales to retailers and wholesalers | 18,000 | Revenue | Operating | 52 | |
-| Cost of sales | Purchases, freight-in, warehouse, write-downs 45 | (14,400) | Cost of sales | Operating | 52, 82(a) | |
-| Distribution costs | Fleet, sales staff, vehicle depreciation | (1,350) | Distribution costs | Operating | 52 | |
-| Administrative expenses | Head office, rent, IT, software amortisation | (620) | Administrative expenses | Operating | 52 | |
-| Other income | Bank deposits and T-bills | 140 | Profit on bank deposits and T-bills (see A1 step 4) | Investing | 53(b)/(c) | |
-| Other income | Dividends from listed shares | 40 | Dividend income | Investing | 53(c) | |
-| Other income | Gain on disposal of delivery vehicles | 30 | Gain on disposal of delivery vehicles | Operating | 52, B48 | |
-| Other income | Scrap sales | 100 | Scrap sales | Operating | 52 | |
-| Other expenses | WPPF and WWF | (70) | WPPF and WWF | Operating (J2) | 52, 67 | |
-| Other expenses | Exchange loss on foreign supplier payable | (25) | Exchange loss on supplier payable | Operating | B65 | |
-| Finance costs | Interest on running finance and term loan | (350) | Interest on borrowings | Financing | 59–60 | |
-| Finance costs | Interest on lease liabilities | (60) | Interest on lease liabilities | Financing | 61, B54 | |
-| Share of profit of associate | 30% logistics associate | 75 | Share of profit of associate | Investing | 53(a), 75(a)(iii) | |
-| Taxation | | (450) | Taxation | Income taxes | 67 | |
-
-**[R]** The required subtotals are operating profit, profit before financing and income taxes, and profit or loss (69–72). "Other" is used only when no more informative label exists (B25–B26).
-
-## 4. Phase B – Restating the comparative year
+## 4. Phase B – Restatement and C3 reconciliation
 
 **Procedure B1 – Restate FY2027 and prepare the C3 reconciliation.**
-- **Objective:** present FY2027 under IFRS 18 and reconcile each line to its IAS 1 amount.
-- **Requirement:** retrospective application (C2); line-by-line reconciliation for the preceding comparative period (C3).
+- **Objective:** FY2027 presented under IFRS 18, with each line reconciled to its IAS 1 amount.
+- **Requirement:** retrospective application (C2). For each line item in the statement of profit or loss, reconcile the restated IFRS 18 amount to the amount previously presented under IAS 1 (C3). Other periods are optional (C6).
 - **Responsible:** RL prepares, FC reviews, CFO approves.
-- **Inputs:** FY2027 trial balance by quarter; the mapping file from A1.
+- **Inputs:** FY2027 quarterly trial balances; the A1 mapping; the published FY2027 IAS 1 accounts.
 - **Steps:**
-  1. Apply the A1 mapping to each FY2027 quarter as it closes. Q1–Q2 are restated by March 2027 (Table 2).
-  2. Build the IFRS 18 statement in the Table 4 layout.
-  3. Prepare the C3 reconciliation: for each IAS 1 line, show the amount under IAS 1, the amounts reclassified, and the resulting IFRS 18 lines.
-  4. Check that profit before taxation and profit for the year are unchanged, since there is no recognition or measurement change.
-  5. Retain the quarterly splits for the interim reconciliations (E1).
-- **Outputs:** restated FY2027 statement; C3 reconciliation; quarterly workpapers.
-- **Review control:** FC agrees the IAS 1 column to the published FY2027 accounts and checks that each row's reclassified amounts sum to its IAS 1 amount.
-- **Evidence:** reconciliation workpaper with sign-offs.
+  1. Restate each quarter on the Table 2 dates.
+  2. Complete the FY2027 columns of Table 3 for each IFRS 18 line, showing the IAS 1 line it was previously included in, with that line's amount.
+  3. Prove that the amounts from each IAS 1 line sum to that line's IAS 1 amount.
+  4. Compare restated profit before taxation and profit for the year with IAS 1. On the FY2026 illustration they are unchanged (Paper ¶2, [J]). Investigate and document any difference.
+  5. Keep the quarterly and year-to-date splits for E1.
+  6. Draft the C3 note: one row per IFRS 18 line, giving the restated amount and "previously included in [IAS 1 line] ([amount])".
+- **Outputs:** restated FY2027 statement; C3 reconciliation note; quarterly workpapers.
+- **Review control:** FC agrees the IAS 1 amounts to the published accounts, re-performs the step 3 proof, and checks that subtotals equal 70–72.
+- **Evidence:** signed reconciliation workpaper.
 
-**Table 4: Worked example – C3-style reconciliation (FY2026 illustrative; FY2027 column to be completed)**
+**Table 3: Mapping and C3 reconciliation template (FY2026 worked example; FY2027 and codes to be completed)**
 
-| IAS 1 line | IAS 1 amount | Reclassified to IFRS 18 line (category) | FY2026 illustrative | FY2027 |
-|---|---:|---|---:|---:|
-| Revenue | 18,000 | Revenue (operating) | 18,000 | |
-| Cost of sales | (14,400) | Cost of sales (operating) | (14,400) | |
-| Distribution costs | (1,350) | Distribution costs (operating) | (1,350) | |
-| Administrative expenses | (620) | Administrative expenses (operating) | (620) | |
-| Other income | 310 | Scrap sales 100 and gain on vehicles 30 (operating); deposits and T-bills 140 and dividends 40 (investing) | 310 | |
-| Other expenses | (95) | WPPF and WWF (70) and exchange loss (25) (operating) | (95) | |
-| **"Operating profit" (IAS 1)** | **1,845** | **Operating profit (IFRS 18): 1,845 − 180** | **1,665** | |
-| Finance costs | (410) | Interest on borrowings (350) and leases (60) (financing) | (410) | |
-| Share of associate | 75 | Share of profit of associate (investing) | 75 | |
-| — | — | **Profit before financing and income taxes: 1,665 + 255** | **1,920** | |
-| **Profit before taxation** | **1,510** | **Unchanged** | **1,510** | |
-| Taxation | (450) | Taxation (income taxes) | (450) | |
-| **Profit for the year** | **1,060** | **Unchanged** | **1,060** | |
+| IFRS 18 line | Category | Basis | FY2026 restated | Previously in IAS 1 line (FY2026 amount) | FY2027 restated | Codes |
+|---|---|---|---:|---|---:|---|
+| Revenue | Operating | 52 | 18,000 | Revenue (18,000) | | |
+| Cost of sales (incl. write-downs 45) | Operating | 52, 82(a) | (14,400) | Cost of sales (14,400) | | |
+| Distribution costs | Operating | 52 | (1,350) | Distribution costs (1,350) | | |
+| Administrative expenses | Operating | 52 | (620) | Administrative expenses (620) | | |
+| Scrap sales | Operating | 52 | 100 | Other income (310) | | |
+| Gain on disposal of delivery vehicles | Operating | 52, B48 | 30 | Other income (310) | | |
+| WPPF and WWF ⚑ | Operating | 52, 67 | (70) | Other expenses (95) | | |
+| Exchange loss on supplier payable | Operating | B65 | (25) | Other expenses (95) | | |
+| **Operating profit** | | 70 | **1,665** | IAS 1 "operating profit" (1,845) | | |
+| Share of profit of associate | Investing | 53(a), 75(a)(iii) | 75 | Share of profit of associate (75) | | |
+| Profit on bank deposits and T-bills (J5) | Investing | 53(b)/(c) | 140 | Other income (310) | | |
+| Dividend income | Investing | 53(c) | 40 | Other income (310) | | |
+| **Profit before financing and income taxes** | | 71 | **1,920** | — (new subtotal) | | |
+| Interest on borrowings | Financing | 59–60 | (350) | Finance costs (410) | | |
+| Interest on lease liabilities | Financing | 61, B54 | (60) | Finance costs (410) | | |
+| **Profit before taxation** | | | **1,510** | Profit before taxation (1,510) | | |
+| Taxation | Income taxes | 67 | (450) | Taxation (450) | | |
+| **Profit for the year** | | 72 | **1,060** | Profit for the year (1,060) | | |
 
-## 5. Phase C – New and changed notes
+**Step 3 proof (FY2026):** other income 100 + 30 + 140 + 40 = 310. Other expenses 70 + 25 = 95. Finance costs 350 + 60 = 410. Operating profit 1,845 − 180 = 1,665.
 
-**Procedure C1 – Expense-by-nature note (IFRS 18.83).**
-- **Requirement:** a function presenter discloses, in one note, totals for depreciation (including right-of-use), amortisation, employee benefits, IAS 36 impairment losses and reversals, and inventory write-downs and reversals. Each total is split by operating line item, and line items outside operating that include such amounts are listed (83(a)–(b); 84–85). Where amounts differ from the expense for the period, for example because some are capitalised, a qualitative explanation identifying the assets is required (B84).
-- **Responsible:** RL prepares with cost-centre owners; FC reviews.
-- **Inputs:** fixed asset, intangible, lease and payroll subledgers; impairment workings; inventory provision workings.
+## 5. Phase C – Notes
+
+**Procedure C1 – Expense-by-nature note (83).**
+- **Objective:** the single note required for a function presenter.
+- **Requirement:** totals for depreciation (including right-of-use), amortisation, employee benefits, IAS 36 impairments and inventory write-downs, with any reversals. For each total, the amount in each operating line item, and a list of non-operating line items that contain it (83(a)–(b), 84–85). Where amounts differ from the expense for the period, for example because some are capitalised, a qualitative explanation identifying the assets (B84).
+- **Responsible:** RL prepares with cost-centre owners and TA; FC reviews.
+- **Inputs:** fixed asset, intangible, lease and payroll subledgers; WPPF computation; impairment and inventory provision workings.
 - **Steps:**
-  1. Extract each total by cost centre.
-  2. Map cost centres to cost of sales, distribution and administrative expenses.
-  3. Identify any amounts in non-operating lines.
-  4. Record IAS 36 amounts, entering "nil" only after confirming there are none.
-  5. Draft the explanation required by B84.
-- **Outputs:** completed Table 5.
-- **Review control:** FC agrees each total to its subledger and checks that the function splits sum to the totals.
-- **Evidence:** extraction reports.
+  1. Extract each total by cost centre and map it to the IFRS 18 line items in Table 4.
+  2. Employee benefits: start from the 1,150 inside the function lines (Assignment p. 6). ⚑ If WPPF is an IAS 19 employee benefit (J2a), add the WPPF portion of the 70, presented in the "WPPF and WWF" line. The case gives no split of the 70, and does not show that any of it is inside the 1,150. Do not treat the WWF portion as an employee benefit (see note).
+  3. Record IAS 36 amounts. Enter "nil" only after confirming there are none.
+  4. List any non-operating lines that contain these items.
+  5. Draft the B84 explanation where needed.
+- **Outputs:** completed Table 4.
+- **Review control:** FC agrees totals to subledgers and checks that the line splits sum to the totals.
+- **Evidence:** extraction reports; WPPF computation.
 
-**Table 5: Template – expense-by-nature note (FY2026 totals from Assignment p. 6; splits not given)**
+**Table 4: Expense-by-nature template (FY2026 totals per Assignment p. 6; splits to obtain)**
 
-| Item | Total FY2026 | Cost of sales | Distribution | Administrative | Lines outside operating (list) |
-|---|---:|---:|---:|---:|---|
-| Depreciation (incl. right-of-use) | 280 | | | | |
-| Amortisation | 20 | | | | |
-| Employee benefits | 1,150 | | | | |
-| IAS 36 impairments and reversals | not given | | | | |
-| Inventory write-downs and reversals | 45 (write-downs) | | | | |
+| Item | Total | Cost of sales | Distribution | Admin | WPPF and WWF line | Non-operating lines (list) |
+|---|---:|---:|---:|---:|---:|---|
+| Depreciation (incl. right-of-use) | 280 | | | | | |
+| Amortisation | 20 | | | | | |
+| Employee benefits ⚑ | 1,150 + WPPF portion (if J2a) | | | | WPPF portion | |
+| IAS 36 impairments and reversals | obtain | | | | | |
+| Inventory write-downs and reversals | 45 + reversals (obtain) | | | | | |
 
-**[J]** The case locates some items (vehicle depreciation in distribution, software amortisation in administration, write-downs in cost of sales) but gives no full splits. None are assumed (Paper ¶18).
+**Note on WPPF and WWF (J2a, J2b) ⚑**
+- **[R]** IAS 19 covers consideration for employee service (IAS 19.8), including benefits required by legislation (IAS 19.4(b)). Profit-sharing costs are expenses, not distributions (IAS 19.19, 23). An IFRIC agenda decision reproduced with IAS 19 (November 2010) treats statutory employee profit-sharing as an IAS 19 employee benefit.
+- **[F]** WPPF is a 5% profit contribution to a fund whose income goes to the company's workers (WPPF Act, s.3(1)(b); Schedule para 5). WWF is a 2% levy on total income, paid to a fund for workers generally (WWF Ordinance, s.4).
+- **[J]** WPPF appears to be an IAS 19 employee benefit in operating. ICAP TR-8 calls it "in the nature of an appropriation of profits", but IAS 19.23 prevails. WWF is not an employee benefit, and whether it is an IAS 12 tax is unsettled (Paper ¶17). Which statute applies (federal or Sindh) is not verified.
 
 **Procedure C2 – MPM note (conditional; Paper ¶13, ¶19–20).**
-- **Requirement:** an MPM is a subtotal used in public communications that conveys management's view and is not listed in 118 (117). Oral communications are excluded (B119). Use creates a rebuttable presumption (B124–B126). All MPMs go in one note with a non-comparability statement (122). For each MPM: description, calculation, reconciliation to the most directly comparable subtotal, and the tax and NCI effect of each reconciling item, with the method used (123, B141–B142).
-- **Responsible:** IR identifies uses (J3); RL drafts; TA supplies the tax effects; FC reviews; CFO approves D1 and D3.
-- **Inputs:** all written investor materials (presentations, press releases, management commentary); D1, D3.
+- **Objective:** identify MPMs and prepare the 122–123 note, or document that none exist.
+- **Requirement:** see Paper ¶13. In short: the MPM definition, including "neither listed in 118 nor required by IFRS Accounting Standards" (117); oral communications excluded (B119); the rebuttable presumption (B124–B126); a single note (122); and the reconciliation with tax and NCI effects (123, B141–B142). It also applies to interim reports (IAS 34.16A(m)).
+- **Responsible:** IR inventories communications (J3); RL drafts; TA computes tax effects; FC reviews; CFO approves D1 and D3.
+- **Inputs:** all written investor materials (presentations, press releases, management commentary); D1, D3, J4.
 - **Steps:**
-  1. Inventory every written public communication and the subtotals it uses.
-  2. Test each subtotal against 117–118. An EBITDA rebuilt as operating profit plus D&A (1,965) meets 118(b) only if IAS 36 impairments are also added back, or there are none.
-  3. For each qualifying MPM, complete Table 6.
-  4. If neither measure appears in any written public communication, record that conclusion. No MPM note is then required (A5).
-- **Outputs:** MPM note, or a documented nil conclusion.
-- **Review control:** FC traces each reconciling amount to the ledger. The CFO confirms the description reflects management's view.
+  1. Inventory the subtotals used in written public communications.
+  2. Test each against 117–118. A rebuilt EBITDA (1,965) meets 118(b) only if IAS 36 impairments are also added back, or there are none.
+  3. Complete Table 5 for each MPM.
+  4. If no measure appears in a written public communication, document a nil conclusion (A5).
+- **Outputs:** MPM note, or nil memo.
+- **Review control:** FC traces amounts to the ledger. The CFO confirms the descriptions.
 - **Evidence:** communications inventory; note workpaper.
 
-**Table 6: Template – MPM reconciliation (FY2026 illustrative; tax and NCI to be determined)**
+**Table 5: MPM reconciliation template (FY2026 illustrative)**
 
-| MPM | Reconciling item | Rs m | Tax effect (method per D3) | NCI effect |
+| MPM | Reconciling item | Rs m | Tax effect (D3 method) | NCI effect |
 |---|---|---:|---|---|
 | EBITDA (current basis) | Operating profit (IFRS 18) | 1,665 | — | — |
-| | + Depreciation / + amortisation | 280 / 20 | | |
-| | + Deposit and T-bill income / + dividends | 140 / 40 | | |
+| | + Depreciation / amortisation | 280 / 20 | obtain | if any |
+| | + Deposit and T-bill income / dividends | 140 / 40 | obtain | if any |
 | | **EBITDA** | **2,145** | | |
 | Adjusted profit after tax | Profit for the year | 1,060 | — | — |
-| | − Gain on disposal of vehicles | (30) | tax attributed to gain | |
+| | − Gain on disposal of vehicles | (30) | tax attributed to gain (obtain) | if any |
 | | **Adjusted profit after tax** | **1,030 + tax effect (incomplete)** | | |
 
 **Procedure C3 – IAS 8.30 note in the FY2027 accounts.**
-- **Requirement:** until IFRS 18 is applied, disclose that it has been issued but not applied, with known or reasonably estimable information on its likely effect (IAS 8.30; items to consider in IAS 8.31).
-- **Responsible:** RL drafts, FC reviews.
+- **Objective:** disclose the pending standard.
+- **Requirement:** state that IFRS 18 has been issued but not applied, with known or reasonably estimable information on its likely effect (IAS 8.30). IAS 8.31 lists items to consider.
+- **Responsible:** RL drafts, FC reviews, CFO approves.
+- **Inputs:** B1, C1, C2 and D1 workpapers.
 - **Steps:**
-  1. State the standard, its effective date (C1) and the date Saher will apply it (A2).
-  2. Describe the expected effects, based on the B1 workpapers: new subtotals, reclassification of investment income, the MPM note (if C2 applies), and the cash flow reclassification.
+  1. Draft using the template below.
+  2. Fill in the blanks only from the workpapers.
   3. State any effect that is not yet reasonably estimable.
-- **Review control:** FC checks consistency with the B1 and D1 workpapers.
+- **Template:** "IFRS 18, notified by SECP for annual periods beginning on or after 1 January 2027, replaces IAS 1. The Company will apply it from 1 July 2027, restating FY2027. It introduces operating, investing and financing categories and new subtotals. Restated FY2027 operating profit would be Rs [__] million (as presented: Rs [__] million). Interest and dividend cash flows will be reclassified. [MPM effects: __]."
+- **Outputs:** approved note.
+- **Review control:** FC agrees each amount to the B1 and D1 workpapers.
+- **Evidence:** note with tie-out.
 
 **Procedure C4 – Fourth Schedule Item VII mapping.**
-- **Requirement:** Saher is listed (Assignment p. 5). Fourth Schedule disclosures are in addition to IFRS (Companies Act, 2017, Fourth Schedule, Part I, Items I–II, p. 353). S.R.O. 1278(I)/2024 inserted Item VII, Shariah-screening disclosures for listed companies whose core business is not Shariah non-permissible. These cover splits of income and expenses, including revenue from Shariah-compliant segments, gains, dividends and associate profits on compliant investments, profit on compliant deposits, exchange gains, and a breakdown of other income. **[J]** Item VII probably applies (Paper ¶9).
-- **Responsible:** RL prepares, CS confirms applicability, FC reviews.
+- **Objective:** keep the Item VII disclosures consistent with the new lines.
+- **Requirement:** Saher is listed (Assignment p. 5), and Fourth Schedule disclosures are in addition to IFRS (Fourth Schedule, Part I, Items I–II, p. 353). S.R.O. 1278(I)/2024 inserted Item VII (Shariah-screening disclosures). Sub-items are cited by content, because the notification numbers "(xii)" twice. **[J]** Item VII probably applies (Paper ¶9).
+- **Responsible:** CS confirms applicability; RL prepares; FC reviews.
+- **Inputs:** Item VII text; Table 3; Islamic and conventional financing records.
 - **Steps:**
-  1. CS confirms that Item VII applies.
-  2. Because the IFRS 18 statement has no "other income" line, map each Item VII income disclosure to its new IFRS 18 line (Table 7).
-  3. Footnote the note to the IFRS 18 lines.
-- **Review control:** FC agrees the Item VII totals to the IFRS 18 statement.
+  1. CS confirms Item VII applies.
+  2. Map each Item VII income and expense disclosure to its IFRS 18 line (Table 6).
+  3. Cross-reference the note to those lines.
+- **Outputs:** Item VII note mapped to IFRS 18 lines.
+- **Review control:** FC agrees the Item VII amounts to the IFRS 18 statement.
+- **Evidence:** mapping workpaper.
 
-**Table 7: Item VII income disclosures mapped to IFRS 18 lines (FY2026 lines)**
+**Table 6: Item VII disclosures mapped to IFRS 18 lines**
 
 | Item VII disclosure (S.R.O. 1278(I)/2024) | IFRS 18 line (category) |
 |---|---|
 | Revenue from Shariah-compliant segments | Revenue (operating) |
 | Profit on Shariah-compliant deposits | Profit on bank deposits and T-bills (investing) |
-| Dividends and gains on compliant investments | Dividend income (investing) |
-| Share of associate profit | Share of profit of associate (investing) |
-| Exchange gains | Exchange loss on supplier payable (operating), if applicable |
-| Breakdown of other income | Scrap sales and gain on vehicles (operating); deposit income and dividends (investing) |
+| Dividends and gains on compliant investments; associate profits | Dividend income; share of profit of associate (investing) |
+| Exchange gains | Exchange line (operating), if any gain |
+| Breakdown of other income | Scrap sales, vehicle gain (operating); deposit income, dividends (investing) |
+| Profit paid on Islamic-mode financing; interest on conventional loans | Interest on borrowings (financing) |
 
 ## 6. Phase D – Cash flow statement
 
-**[R]** The indirect method starts from operating profit (IAS 7.18(b)). Adjustments cover working-capital changes, non-cash items, operating items with investing or financing cash effects, and operating cash flows whose income or expense is outside operating (IAS 7.20). Interest and dividends received and paid are each presented separately and classified consistently (IAS 7.31). Dividends paid are financing (IAS 7.33A). Without a specified main business activity, interest paid is financing, and interest and dividends received are investing (IAS 7.34A). Income tax paid is operating unless specifically identified with investing or financing (IAS 7.35–36).
+**[R]** Start from operating profit (IAS 7.18(b)) and adjust for working capital, non-cash items, operating items with investing or financing cash effects, and operating cash flows such as tax whose expense is outside operating (IAS 7.20(a)–(d)). Present interest and dividends separately and consistently (IAS 7.31). Dividends paid are financing (IAS 7.33A). Interest paid is financing, and interest and dividends received are investing (IAS 7.34A, assuming A1). Tax paid is operating unless specifically identified (IAS 7.35–36).
 
 **Procedure D1 – Rebuild the cash flow statement.**
+- **Objective:** an IAS 7-compliant statement for FY2027 (restated) and FY2028.
+- **Requirement:** IAS 7 paragraphs above.
 - **Responsible:** RL prepares, FC reviews.
-- **Inputs:** the restated statement from B1; cash flow workpapers.
+- **Inputs:** restated statement (B1); fixed asset register (disposal proceeds); working-capital schedules; tax payments; interest and dividend cash records.
 - **Steps:**
-  1. Change the starting line from profit before taxation to operating profit.
-  2. Remove the reconciling adjustments for finance costs, investment income and the associate, which are no longer inside the starting figure.
-  3. Reclassify interest and dividend cash flows (Table 8).
-  4. Add income tax paid as an operating cash flow (IAS 7.20(d), 35).
-  5. Confirm the net change in cash is unchanged.
-- **Review control:** FC checks the reclassification nets to zero and agrees cash to bank reconciliations.
+  1. Start from operating profit (Table 7).
+  2. Add back non-cash items, such as depreciation and amortisation, and unrealised exchange differences in operating (20(b)).
+  3. Deduct the vehicle disposal gain. The proceeds are an investing cash flow (20(c)).
+  4. Adjust for working-capital changes (20(a)).
+  5. **Deduct income tax paid** as an operating cash flow, because tax expense is outside operating profit (20(d), 35).
+  6. Present interest paid in financing, and interest and dividends received in investing (34A, 33A).
+  7. Confirm the net change in cash is unchanged from the IAS 1-basis statement.
+- **Outputs:** restated cash flow statement.
+- **Review control:** FC checks that the reclassification nets to zero and agrees cash to bank reconciliations.
+- **Evidence:** cash flow workpaper.
 
-**Table 8: Worked example – reclassification (FY2026; classifications today per Assignment p. 6)**
+**Table 7: Indirect-method template (FY2026 where given)**
+
+| Line | FY2026 |
+|---|---:|
+| Operating profit (Table 3) | 1,665 |
+| Depreciation and amortisation (Assignment p. 6) | 280 + 20 |
+| Gain on disposal of vehicles (Assignment p. 7) | (30) |
+| Unrealised exchange differences; other non-cash items | obtain |
+| Working-capital changes | obtain |
+| Income tax paid | obtain |
+| **Cash from operating activities** | to complete |
+
+**Table 8: Reclassification of interest and dividends (classifications today per Assignment p. 6)**
 
 | Cash flow | Today | IFRS 18 | Operating | Investing | Financing |
 |---|---|---|---:|---:|---:|
@@ -245,24 +268,26 @@
 | Dividends paid 300 | Financing | Financing (IAS 7.33A) | – | – | – |
 | **Effect** | | | **+220** | **+175** | **(395)** |
 
-**[J]** This is presentation only, and actual cash is unchanged (Paper ¶23). Brief lenders and investors so the +220 is not read as better cash generation.
+**[J]** This is presentation only, and actual cash is unchanged (Paper ¶23).
 
-## 7. Phase E – Quarterly reports
+## 7. Phase E – Interim reports
 
-**Procedure E1 – First-year interim reports (Q1–Q3 FY2028).**
-- **Requirement:** present each heading Saher expects to use under IFRS 18 and the required subtotals (C4). As part of IAS 34.16A(a), reconcile each profit or loss line for the comparative periods immediately before the current period and the cumulative current period (C5; IAS 34.61). Include the MPM disclosures, if any (IAS 34.16A(m)).
+**Procedure E1 – First-year IAS 34 interim reports (Q1–Q3 FY2028).**
+- **Objective:** compliant condensed interim reports in the first IFRS 18 year.
+- **Requirement:** expected IFRS 18 headings and subtotals (C4); line-by-line reconciliations for the comparative quarter and the comparative year-to-date, within IAS 34.16A(a) (C5; IAS 34.61); MPM disclosures, if any (IAS 34.16A(m)).
 - **Responsible:** RL prepares, FC reviews, CFO approves, AC is briefed.
-- **Inputs:** quarterly FY2027 workpapers from B1; the MPM note from C2.
+- **Inputs:** B1 quarterly and year-to-date workpapers; C2 note; D1 template.
 - **Steps:**
-  1. Use the IFRS 18 statement layout from the first quarter.
-  2. For each quarter, prepare two reconciliations: the comparative quarter, and the comparative year-to-date.
-  3. Update the MPM reconciliation for the period.
-  4. Apply the IAS 7 classifications (D1).
-  5. Run the June 2027 dry run on Q3 FY2027 data.
+  1. Adopt the IFRS 18 layout from Q1 FY2028.
+  2. Prepare both reconciliations required in Table 9, in the Table 3 format.
+  3. Update the MPM reconciliation.
+  4. Apply the D1 classifications.
+  5. Use the June 2027 dry run to correct the templates.
 - **Outputs:** Q1–Q3 FY2028 interim reports.
-- **Review control:** FC checks that each reconciliation agrees to the published FY2027 interim reports.
+- **Review control:** FC agrees each reconciliation to the published FY2027 interim reports.
+- **Evidence:** interim reconciliation workpapers.
 
-**Table 9: Interim reconciliations required (C5)**
+**Table 9: C5 reconciliations by interim report**
 
 | Interim report | Comparative quarter | Comparative year-to-date |
 |---|---|---|
@@ -270,94 +295,92 @@
 | Q2 FY2028 (to 31 Dec 2027) | Q2 FY2027 | Jul–Dec 2026 |
 | Q3 FY2028 (to 31 Mar 2028) | Q3 FY2027 | Jul 2026–Mar 2027 |
 
-## 8. Phase F – Systems and internal controls [Rec]
+## 8. Phase F – Systems and controls [Rec]
 
 **Procedure F1 – Systems changes (software-independent).**
-1. Add an "IFRS 18 category" attribute and an "IFRS 18 line" attribute to every profit or loss account.
-2. Split mixed accounts (A1 step 3). Create separate accounts for deposit income, dividends, scrap sales and the vehicle gain.
-3. Add cost-centre-to-function mapping and a nature attribute for the 83 items (C1).
-4. Rebuild the statement of profit or loss, cash flow and interim templates with the three required subtotals.
-5. Keep an MPM calculation sheet linked to ledger balances (C2).
-6. Freeze the FY2027 IAS 1 versions of the templates for the reconciliations.
+- **Objective:** ledger and reporting tools that produce IFRS 18 outputs.
+- **Requirement:** none (recommended practice).
+- **Responsible:** RL specifies; FC approves; system administrator implements.
+- **Inputs:** A1 mapping; C1 cost-centre map; Tables 3–9.
+- **Steps:**
+  1. Add "IFRS 18 category" and "IFRS 18 line" attributes to every profit or loss account.
+  2. Create single-purpose accounts for deposit income, dividends, scrap sales, the vehicle gain, WPPF and WWF.
+  3. Map cost centres to functions, and tag the 83 items.
+  4. Rebuild the profit or loss, cash flow and interim templates.
+  5. Link the MPM calculation sheet to ledger balances.
+  6. Freeze the FY2027 IAS 1 templates for the reconciliations.
+- **Outputs:** configured ledger and templates.
+- **Review control:** FC tests the templates in the June 2027 dry run.
+- **Evidence:** change log; test results.
 
-**Table 10: Key review controls**
-
-| Control | Frequency | Performer / reviewer | Evidence |
-|---|---|---|---|
-| New account cannot post without an IFRS 18 category | Continuous | System / FC | Exception report |
-| Category totals reconcile to profit before taxation | Each close | RL / FC | Reconciliation |
-| C3 and C5 reconciliation rows sum to IAS 1 amounts | Each report | RL / FC | Workpaper |
-| Expense-by-nature totals agree to subledgers | Each report | RL / FC | Tie-out |
-| MPM amounts trace to ledger; communications inventory updated | Each report | IR, RL / FC | Inventory, workpaper |
-| Judgement memos reviewed for changes in facts | Quarterly | FC / CFO | Memo log |
+Each procedure's review control and evidence (sections 1–7) forms the control set. FC keeps them in one control log, reviewed quarterly.
 
 ## 9. Implementation checklist
 
-| # | Task | Ref | Owner | Done |
-|---|---|---|---|---|
-| 1 | Project owner and budget approved (D4) | G1 | CFO | ☐ |
-| 2 | Judgement memos J1–J5 signed | G1 | FC | ☐ |
-| 3 | All accounts tagged and mixed accounts split | A1, F1 | RL | ☐ |
-| 4 | IFRS 9 basis of deposits and T-bills confirmed; line label set | A1 | RL | ☐ |
-| 5 | Q1–Q2 FY2027 restated; Q3–Q4 restated on close | B1 | RL | ☐ |
-| 6 | C3 reconciliation prepared and reviewed | B1 | FC | ☐ |
-| 7 | Expense-by-nature data complete, incl. IAS 36 | C1 | RL | ☐ |
-| 8 | Communications inventory complete; MPM status concluded | C2 | IR | ☐ |
-| 9 | D1 and D3 approved; MPM note drafted | C2 | CFO | ☐ |
-| 10 | IAS 8.30 note in FY2027 accounts | C3 | RL | ☐ |
-| 11 | Item VII applicability confirmed and mapped | C4 | CS | ☐ |
-| 12 | Loan agreement reviewed; lender response obtained (D2) | G1 | TL, LA | ☐ |
-| 13 | WPPF/WWF memo agreed with auditor; Exposure Draft monitored | G1 | TA | ☐ |
-| 14 | Cash flow template rebuilt and dry-run | D1 | RL | ☐ |
-| 15 | Q1 FY2028 template dry-run complete | E1 | FC | ☐ |
-| 16 | AC and auditor briefed; investors briefed before Q1 FY2028 | G1 | CFO, IR | ☐ |
+| # | Task | Ref | Done |
+|---|---|---|---|
+| 1 | D4 approved | G1 | ☐ |
+| 2 | Memos J1–J6 signed | G1 | ☐ |
+| 3 | Accounts tagged; mixed accounts split | A1, F1 | ☐ |
+| 4 | Aggregation and labels decided (J6) | A1 | ☐ |
+| 5 | Deposits and T-bills basis and label set (J5) | A1 | ☐ |
+| 6 | Q1–Q2 (Mar), Q3 (Apr), Q4 (Jul 2027) restated | B1 | ☐ |
+| 7 | C3 reconciliation reviewed | B1 | ☐ |
+| 8 | 83 data complete, incl. IAS 36 and WPPF | C1 | ☐ |
+| 9 | MPM status concluded (J3); D1, D3 approved | C2 | ☐ |
+| 10 | IAS 8.30 note approved | C3 | ☐ |
+| 11 | Item VII confirmed and mapped | C4 | ☐ |
+| 12 | Lender basis confirmed (D2) | G1 | ☐ |
+| 13 | WPPF/WWF memos agreed with auditor | G1 | ☐ |
+| 14 | Cash flow template tested | D1 | ☐ |
+| 15 | Q1 FY2028 dry run complete | E1 | ☐ |
+| 16 | AC, auditor and investors briefed | G1 | ☐ |
 
 ## 10. Glossary
 
-| Term | Meaning in this manual |
+| Term | Meaning here |
 |---|---|
-| Category | One of operating, investing, financing, income taxes or discontinued operations (47) |
+| Category | Operating, investing, financing, income taxes or discontinued operations (47) |
 | Operating profit | Total of the operating category (70). FY2026: 1,665 |
 | Profit before financing and income taxes | Operating profit plus investing (71). FY2026: 1,920 |
-| Specified main business activity | Investing in assets or financing customers as a main activity (49). Assumed absent (A1) |
 | MPM | Management-defined performance measure (117) |
-| Public communications | Written communications such as presentations, press releases and management commentary. Oral communications are excluded (B119) |
-| Rebuttable presumption | A subtotal used publicly is presumed to show management's view (B124) |
+| Public communications | Written materials such as presentations, press releases and management commentary. Oral communications are excluded (B119) |
 | 118(b) subtotal | Operating profit before depreciation, amortisation and IAS 36 impairments. Not an MPM |
-| Current-basis EBITDA | IAS 1 operating profit plus D&A: 1,845 + 300 = 2,145 (Assignment p. 6) |
-| C3 reconciliation | Line-by-line bridge for the annual comparative period |
-| C5 reconciliation | The same bridge for the interim comparative periods |
-| Expense-by-nature note | The 83 disclosure (C1) |
-| Item VII | Fourth Schedule Shariah-screening disclosures (S.R.O. 1278(I)/2024) |
-| Effective interest method line | Required line for interest revenue calculated using the effective interest method (75(b)(i)) |
-| Frozen GAAP | A covenant clause fixing the accounting basis at signing (Paper ¶21) |
+| Current-basis EBITDA | 1,845 + 300 = 2,145 (Assignment p. 6) |
+| C3 / C5 reconciliation | Line-by-line bridge to IAS 1 amounts for the annual / interim comparatives |
 
-## 11. Assumptions (from Paper section 8) and matters not verified
+## 11. Assumptions and matters not verified
 
-**Assumptions, and the consequence if each is wrong.**
-- **A1** No specified main business activity. *If wrong:* some items move to operating, and the IAS 7.34B–34D rules apply.
+**Assumptions (Paper section 8), with the consequence if each is wrong.**
+- **A1** No specified main business activity. *If wrong:* some items move to operating; IAS 7.34B–34D apply.
 - **A2** No early adoption. *If wrong:* the Table 2 dates move one year earlier.
-- **A3** WPPF and WWF are not IAS 12 taxes. *If wrong:* 70 moves to income taxes, and profit before taxation rises to 1,580.
-- **A3.4** (manual only) The deposits and T-bills line is labelled as in the Paper pending J5. *If wrong:* relabel, or split out the effective-interest revenue (75(b)(i)). No amount or category changes.
-- **A4** Covenant finance costs are 410. *If wrong:* the covenant ratios in Paper Table 5 change.
-- **A5** The investor briefings are written. *If oral:* a measure remains an MPM if used in another written public communication. Otherwise no MPM note is needed.
-- **A6** FY2026 illustrates FY2027. *If wrong:* the actual FY2027 amounts differ.
+- **A3** WPPF and WWF are not IAS 12 taxes. *If wrong:* 70 moves to income taxes, and profit before taxation rises to 1,580. ⚑ *Raised:* if WPPF is an IAS 19 employee benefit, only the WWF portion could move.
+- **A3.4** (manual only) The deposits and T-bills label is pending J5. *If wrong:* relabel, or split out effective-interest revenue. No amount or category changes.
+- **A4** Covenant finance costs are 410. *If wrong:* the Paper Table 5 ratios change.
+- **A5** The investor briefings are written. *If oral:* a measure remains an MPM if used in another written public communication. Otherwise no MPM note.
+- **A6** FY2026 illustrates FY2027. *If wrong:* actual FY2027 amounts differ.
 
-**Not verified.** Paper items 1–9 carry forward: early adoption; Gazette details; Fourth Schedule changes after S.R.O. 1511(I)/2024; loan terms; IAS 36 amounts, splits, tax rate and NCI; 118(b) with depreciation and amortisation only; IASB decision after May 2026; ICAP guidance approval; briefing format. New:
-
-10. The IFRS 9 measurement basis of the deposits and T-bills (J5).
+**Not verified.** Paper items 1–9 carry forward. New items:
+10. IFRS 9 basis of the deposits and T-bills (J5).
+11. The split of the 70 between WPPF and WWF.
+12. Which WPPF and WWF statutes apply to Saher (federal or Sindh).
+13. Whether WWF is "based on taxable profits" (IAS 12.2).
 
 ## References
 
 | # | Source | Body, date | Pinpoints | URL |
 |---|---|---|---|---|
 | 1 | Graded Assignment 1: IFRS 18 Transition, Brief and Rubric v1.3 | ICAP, Nov 2026 | pp. 5–7 | Provided to participants |
-| 2 | Approved paper: IFRS 18 and Saher Distributors Limited | This repository, Dec 2026 | ¶ as cited | paper/ifrs18-paper.md |
+| 2 | Approved paper | This repository, Dec 2026 | ¶ as cited | paper/ifrs18-paper.md |
 | 3 | IFRS 18 (2026 Issued) | IASB | paras as cited | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html |
 | 4 | IAS 7 (2026 Issued) | IASB | 18(b), 20, 31, 33A, 34A–34D, 35–36 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html |
 | 5 | IAS 34 (2026 Issued) | IASB | 16A(a), 16A(m), 61 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html |
 | 6 | IAS 8 (2026 Issued) | IASB | 30–31 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html |
-| 7 | S.R.O. 2444(I)/2025 | SECP, 12 Dec 2025 | operative paragraph | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?wpdmdl=63251&refresh=6b2680b185b6b1797685425 |
-| 8 | Companies Act, 2017 (updated 18 Aug 2022), Fourth Schedule | SECP | Part I Items I–II, p. 353 | https://www.secp.gov.pk/document/the-companies-act-2017/ |
-| 9 | S.R.O. 1278(I)/2024 (Item VII) | SECP, 15 Aug 2024 | whole notification | https://www.secp.gov.pk/document/notification-amendments-in-the-4th-schedule-to-the-companies-act-2017/?wpdmdl=53134&refresh=6b27da8b805691797773963 |
-| 10 | Exposure Draft IASB/ED/2026/2 | IASB, Dec 2026 | cover p. 1 | https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf |
+| 7 | IAS 19 (2026 Issued), incl. IFRIC agenda decision Nov 2010 on statutory profit-sharing | IASB / IFRS IC | 4(b), 8, 19, 23 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html |
+| 8 | S.R.O. 2444(I)/2025 | SECP, 12 Dec 2025 | operative paragraph | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?wpdmdl=63251&refresh=6b2680b185b6b1797685425 |
+| 9 | Companies Act, 2017 (updated 18 Aug 2022), Fourth Schedule | SECP | Part I Items I–II, p. 353 | https://www.secp.gov.pk/document/the-companies-act-2017/ |
+| 10 | S.R.O. 1278(I)/2024 (Item VII) | SECP, 15 Aug 2024 | whole notification | https://www.secp.gov.pk/document/notification-amendments-in-the-4th-schedule-to-the-companies-act-2017/?wpdmdl=53134&refresh=6b27da8b805691797773963 |
+| 11 | Companies Profits (Workers' Participation) Act, 1968 (unofficial copy) | Statute, via Nasir Law Site | s.3(1)(b); Schedule paras 3–5 | http://nasirlawsite.com/laws/profits.htm |
+| 12 | Workers' Welfare Fund Ordinance, 1971 (summary, unofficial) | Khalid Zafar & Associates | s.4 | https://khalidzafar.com/?p=471 |
+| 13 | Members' Handbook Part V, TR-8 (WPPF calculation basis) | ICAP, reformatted 2004 | TR-8 | https://www.icap.org.pk/files/per/members/handbook/Part_V_Accounting.pdf |
+| 14 | Exposure Draft IASB/ED/2026/2 | IASB, Dec 2026 | cover p. 1 | https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf |
