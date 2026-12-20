@@ -1,4 +1,4 @@
-# Consistency register – Manual (Draft 2) vs approved Paper
+# Consistency register – Manual (Draft 3) vs approved Paper (Draft 5)
 
 Automated check: `python3 research/consistency_check.py manual/ifrs18-manual.md paper/ifrs18-paper.md`.
 The script classifies numbers as dates, references, numbering or amounts. Every amount must appear in the Paper or the Assignment figure list, or be an approved derived amount (below). Draft 2 result: **0 unmatched amounts** (78 amount tokens). The validator is now table-aware (it ignores Basis, Ref, #, Codes and Procedure columns) and excludes statute years, statutory rates (2%, 5%) and IAS 19 references.
@@ -67,3 +67,26 @@ Paper unverified items 1–9 are carried in Manual section 11. New item 10: IFRS
 | **WPPF as IAS 19 employee benefit (J2a)** ⚑ | Silent. A3 treats WPPF and WWF together; Table 3 shows employee benefits 1,150 "available". | Conditional: 83 employee benefits = 1,150 + WPPF portion if J2a; A3 flagged | **Raised with Faisal. Paper unchanged pending decision.** |
 | **A3 sensitivity (PBT 1,580)** ⚑ | Assumes all 70 moves if A3 wrong | Paper text retained, plus a flag that only the WWF portion could move | **Raised. Possible overstatement in Paper.** |
 | **Combined "WPPF and WWF" line** ⚑ | Table 2 single line | A1 step 5 asks to consider splitting (41–42) | **Raised. Presentation judgement.** |
+
+## G. Round 3 (Manual Draft 3 vs Paper Draft 5)
+
+**Validator extended.**
+- (1) **Text consistency:** assumptions A1–A6 must match the Paper verbatim, allowing only table-name differences. D1–D4 must be referenced. Any "⚑" fails.
+- (2) Statute years (1900–2029, no comma) are skipped.
+
+**Results.**
+- Before the edits, the check failed on Draft 2 as expected: 1,580 unmatched, A1/A3/A5/A6 differences, ⚑ present.
+- After the edits: **0 unmatched amounts; text consistency: none**.
+- Planted errors 18,500 and +230 were flagged numerically. A planted A3 change ("no more than 75") was flagged **only by the text check**, because 75 is a valid Paper amount (the associate). This shows the numeric check alone is insufficient.
+- The Paper self-check shows 0.
+
+| Item | Paper Draft 5 | Manual Draft 3 | Status |
+|---|---|---|---|
+| A1–A6 | §8 | §11 (verbatim; Table 2 and Paper Table 5 references) | Consistent (script) |
+| WPPF | "appears to be" IAS 19 benefit, operating (¶17) | J2a "Judged IAS 19"; C1 note "appears to be" | Consistent (wording aligned after a substantive review found "concluded"/"is") |
+| WWF | Not an employee benefit; IAS 12 unsettled (¶17, A3) | J2b, note, A3 | Consistent |
+| Presentation of WPPF/WWF | Separate where material; split not given (¶17) | A1 step 5; Table 3 row label | Consistent |
+| 83 employee benefits | 1,150 (in function lines) + WPPF part to obtain (Table 3) | C1 step 2; Table 4 | Consistent |
+| A3 ceiling (no 1,580) | A3 | A3 | Consistent |
+| Unverified | Item 8 = split of 70 and Sindh Act scope | Carried forward; manual adds 10 (J5) and 11 (WWF amendments) | Consistent |
+| ⚑ items from round 2 | Resolved by Paper Draft 5 | Removed | Resolved |

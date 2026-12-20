@@ -1,6 +1,6 @@
 # IFRS 18 and Saher Distributors Limited
 
-**To:** CFO, Saher Distributors Limited · **Date:** December 2026 · Draft 4
+**To:** CFO, Saher Distributors Limited · **Date:** December 2026 · Draft 5
 
 > Saher is fictional. All company facts and figures (Rs million, year ended 30 June 2026) come from the ICAP assignment brief, pp. 5–7 ("Assignment").
 
@@ -15,22 +15,22 @@
 
 > **Decisions for the CFO (actions in Table 7)**
 > - **D1 EBITDA:** align it with 118(b), so it is not an MPM, or keep the current basis and disclose it as one.
-> - **D2 Lender:** confirm the covenant basis and obtain written clarification before the FY2028 results.
+> - **D2 Lender:** confirm the covenant basis in writing before the FY2028 results.
 > - **D3 Tax method:** choose a B141 method for MPM tax effects.
 > - **D4 Ownership:** appoint a project owner and budget now; FY2027 has begun.
 
 ## 2. Why, when and Pakistan
 
-5. **[F]** The IASB found profit or loss statements hard to compare, management measures poorly explained and information poorly grouped. Its response is defined subtotals, MPM disclosures and grouping principles. Unchanged IAS 1 requirements move to IFRS 18 and other standards (Project Summary, pp. 2, 4).
+5. **[F]** The IASB found profit or loss statements hard to compare, management measures poorly explained and information poorly grouped. It responded with defined subtotals, MPM disclosures and grouping principles. Unchanged IAS 1 requirements moved to IFRS 18 and other standards (Project Summary, pp. 2, 4).
 6. **[R]** IFRS 18 is applied retrospectively, without the IAS 8.28(f) quantitative information (IFRS 18.C2). Earlier application is permitted and must be disclosed (C1).
-   - **Annual:** the first IFRS 18 financial statements reconcile **each** profit or loss line item of the preceding comparative period to its IAS 1 amount (C3).
-   - **Interim:** first-year interim reports must show the expected IFRS 18 headings and subtotals (C4). They also reconcile each line for the comparative quarter and year-to-date (C5; IAS 34.16A(a), IAS 34.61). The MPM disclosures apply to interim reports too (IAS 34.16A(m)).
-   - **Before adoption:** until IFRS 18 is applied, each set of financial statements discloses that it has been issued but not applied, with its likely effect (IAS 8.30).
+   - **Annual:** the first IFRS 18 statements reconcile **each** profit or loss line of the comparative period to its IAS 1 amount (C3).
+   - **Interim:** first-year interims show the expected headings and subtotals (C4) and reconcile each line for the comparative quarter and year-to-date (C5; IAS 34.16A(a), IAS 34.61). MPM disclosures also apply (IAS 34.16A(m)).
+   - **Before adoption:** financial statements disclose that IFRS 18 is issued but not applied, with its likely effect (IAS 8.30).
 7. **[F]** ICAP's Accounting Standards Board recommended adoption from 1 January 2027 after consultations in Karachi, Lahore and Islamabad. The ICAP Council approved this in August 2025 and recommended it to SECP (ICAP, Reports of the Boards 2025, pp. 162–163).
 8. **[R]** S.R.O. 2444(I)/2025, dated 12 December 2025 and issued under sections 510 and 225(1) of the Companies Act, 2017, replaces IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027 (operative paragraph). **[J]** The S.R.O. does not mention earlier application. That silence neither permits nor prohibits it, and we draw no legal conclusion.
 9. **[R]** Saher is listed on the Pakistan Stock Exchange (Assignment, p. 5), so the Fourth Schedule applies to it. Its disclosures are *in addition to* IFRS (SECP, Companies Act, 2017, updated 18 Aug 2022, Fourth Schedule, Part I, Items I–II, p. 353).
-   - S.R.O. 1278(I)/2024 (15 August 2024) added Item VII, Shariah-screening disclosures for listed companies without a non-permissible core business, including income splits such as "other income". S.R.O. 1511(I)/2024 (19 September 2024) deleted the earlier version (Part I, Item VI(10), p. 357). Neither mentions IFRS 18.
-   - **[J]** Item VII probably applies to Saher. Its income splits must be mapped to the new IFRS 18 lines.
+   - S.R.O. 1278(I)/2024 (15 August 2024) added Item VII, Shariah-screening disclosures including income splits such as "other income". S.R.O. 1511(I)/2024 (19 September 2024) deleted the earlier version (Part I, Item VI(10), p. 357). Neither mentions IFRS 18.
+   - **[J]** Item VII probably applies; map its income splits to the new lines.
 
 **Table 1: Saher's periods (per A2)**
 
@@ -49,13 +49,13 @@
     - **Income taxes:** IAS 12 tax and related exchange differences (67).
     - **Operating:** the residual category (52).
     - **Exchange differences** follow their source item (B65).
-11. **[J]** Different rules apply where investing in assets or financing customers is a main business activity (IFRS 18.49–51). As a distributor, Saher is assumed to have neither.
-12. **[R] Subtotals.** The statement must show operating profit, profit before financing and income taxes, and profit or loss (IFRS 18.69–72), and the share of associates as a line item (75(a)(iii)). "Operating profit" is now defined (70), and labels must be faithful (43), so Saher's 1,845 cannot keep that name.
+11. **[J]** Different rules apply where investing or financing customers is a main business activity (IFRS 18.49–51). Saher, a distributor, is assumed to have neither.
+12. **[R] Subtotals.** Operating profit, profit before financing and income taxes, and profit or loss are required (IFRS 18.69–72), with associates as a line item (75(a)(iii)). "Operating profit" is now defined (70), and labels must be faithful (43), so Saher's 1,845 cannot keep that name.
 13. **[R] MPMs.** An MPM is a subtotal of income and expenses that is used in public communications, conveys management's view of performance, and is not listed in 118 or required by IFRS (117). Public communications include press releases and investor presentations, but not oral communications or social media (B119).
-    - **Rebuttable presumption:** use in public communications is presumed to convey management's view. Rebutting it needs reasonable and supportable evidence that the measure does not convey that view **and** that there is another reason for using it (B124). Evidence includes low prominence and no internal use (B125). Prominence is a judgement: frequent references and use to explain period changes point towards it (B126).
+    - **Rebuttable presumption:** public use is presumed to convey management's view. Rebuttal needs reasonable and supportable evidence that it does not, **and** another reason for using it (B124), such as low prominence and no internal use (B125, B126).
     - **Not MPMs:** gross profit, and "operating profit or loss before depreciation, amortisation and impairments within the scope of IAS 36" (118(a)–(b)).
-    - **Disclosure:** all MPMs go in one note, stating that they may not be comparable with other entities' measures (122). For each MPM, the note gives a description, the calculation, a reconciliation to the most directly comparable IFRS subtotal, and the tax and NCI effect of each reconciling item, with the method used (123). The tax method can be the statutory rate, a reasonable pro rata allocation, or another more appropriate method (B141–B142). Changes need restated comparatives (124–125).
-14. **[R] Grouping.** Items are grouped on shared characteristics and split where material, with no offsetting (IFRS 18.41–45). "Other" is a last-resort label (B25–B26). A function-based presenter shows cost of sales (82(a)) and discloses, in one note, totals for depreciation (including right-of-use), amortisation, employee benefits, IAS 36 impairments and inventory write-downs, with any reversals. Each total is split by operating line item, and line items outside operating that contain such amounts are listed (83–85).
+    - **Disclosure:** all MPMs go in one note with a non-comparability statement (122). For each: description, calculation, reconciliation to the most directly comparable IFRS subtotal, and the tax and NCI effect of each reconciling item with the method used (123). The method can be the statutory rate, a pro rata allocation or another more appropriate method (B141–B142). Changes need restated comparatives (124–125).
+14. **[R] Grouping.** Group on shared characteristics, split where material, do not offset (IFRS 18.41–45), and use "other" as a last resort (B25–B26). A function-based presenter shows cost of sales (82(a)) and discloses in one note totals for depreciation (including right-of-use), amortisation, employee benefits, IAS 36 impairments and inventory write-downs, with reversals. Each total is split by operating line item, and non-operating line items containing them are listed (83–85).
 15. **[R] IAS 7.** Operating cash flows start from operating profit (IAS 7.18(b)). Dividends paid are financing (IAS 7.33A). Without a specified main business activity, interest paid is financing, and interest and dividends received are investing (IAS 7.34A). An entity *with* such an activity follows IFRS 18's classification of the related income or expense, with a policy choice where it spans categories (IAS 7.34B–34D). These amendments apply with IFRS 18 (IAS 7.64).
 
 ## 4. Saher restated (FY2026 illustration)
@@ -92,10 +92,12 @@
     Bridge: IAS 1 "operating profit" 1,845, less deposit income and dividends of 180 moved to investing, gives 1,665. The former "other" items are shown separately (B25–B26). The vehicle gain is operating (operating assets). T-bills and deposits are investing whether or not they are cash equivalents.
 17. **WPPF and WWF.**
     - **[R]** Only IAS 12 taxes (taxes based on taxable profits), with related exchange differences, go in income taxes (IFRS 18.67; IAS 12.2). Everything else is operating unless another category applies (52).
-    - **[F, not final]** A tentative IFRS Interpretations Committee agenda decision (November 2025) barred non-IAS 12 charges from income taxes. Its March 2026 conclusion awaits the IASB, which deferred its decision in May 2026.
-    - **[F, proposal]** Exposure Draft IASB/ED/2026/2 (December 2026; comments by 9 April 2027) proposes classifying government charges that directly substitute for income taxes, with related exchange differences, in income taxes (proposed 67A–67B). A charge qualifies only if legislation makes it and income tax mutually exclusive (proposed B59A–B59D). It is not in force, and no effective date has been set.
-    - **[F]** ICAP's May 2024 IAS 12 guidance does not classify either levy (section E2, p. 9).
-    - **[J]** We keep both levies in operating, as today. This is unsettled: Saher should document with its auditors whether either levy is "based on taxable profits" (see A3). Nothing in the case suggests either levy is mutually exclusive with income tax, so the Exposure Draft as proposed would not apply, but its final text could differ.
+    - **[F, not final]** A tentative IFRS Interpretations Committee agenda decision (November 2025) barred non-IAS 12 charges from income taxes. It awaits the IASB, which deferred its decision in May 2026.
+    - **[F, proposal]** Exposure Draft IASB/ED/2026/2 (comments by 9 April 2027) would move to income taxes government charges that are mutually exclusive with income tax under legislation (proposed 67A–67B, B59A–B59D). It is not in force, and no effective date is set.
+    - **[F]** In Sindh, provincial Acts replace the federal laws. WPPF: 5% of profits into a fund distributed to the company's own workers (Sindh Companies Profits (Workers' Participation) Act, 2015, s.3(1)(b), Schedule para 5, s.12). WWF: 2% of total income into a provincial fund for workers generally (Sindh Workers Welfare Fund Act, 2014, ss.5(1), 8, 20). ICAP's IAS 12 guidance classifies neither (section E2, p. 9).
+    - **[J] WPPF** appears to be an IAS 19 employee benefit, so it is operating and not an IAS 12 tax (IAS 19.4(b), 8; IFRIC Update, September 2010, finalised November 2010).
+    - **[J] WWF** is not an employee benefit. Whether it is "based on taxable profits" remains unsettled (see A3). Nothing suggests it is mutually exclusive with income tax, so the Exposure Draft as proposed would not apply.
+    - **[J] Presentation:** WPPF and WWF differ in nature, so present them separately where material (41–42). The split of the 70 is not given.
 
 **Table 3: Transition data required for the IFRS 18.83 note**
 
@@ -103,7 +105,7 @@
 |---|---:|---|
 | Depreciation (incl. right-of-use) | 280 | Split by function; whether right-of-use depreciation is included |
 | Amortisation | 20 | Split by function |
-| Employee benefits | 1,150 | Split by function |
+| Employee benefits | 1,150 (in function lines) | Split by function; the WPPF part of the 70, presented in its own line |
 | IAS 36 impairments and reversals | Not given (not assumed nil) | Amounts |
 | Inventory write-downs | 45 | Any reversals |
 | All items | | List of non-operating line items containing them (83(b)(ii)) |
@@ -138,7 +140,7 @@
 | Interest cover | 5.23x | 4.79x |
 | Fall that would breach | more than 505 (23.5%) | more than 325 (16.5%) |
 
-22. **[J]** With finance costs at 410, EBITDA of exactly 1,640 complies, and a breach needs EBITDA below 1,640. These are illustrations, not compliance tests. Case A would need the lender to accept a separate bridge, because IAS 1 operating profit will no longer be published.
+22. **[J]** With finance costs at 410, EBITDA of exactly 1,640 complies, and a breach needs EBITDA below 1,640. These are illustrations, not compliance tests. Case A needs the lender to accept a separate bridge, as IAS 1 operating profit will not be published.
 
 ## 6. Cash flows
 
@@ -152,7 +154,7 @@
 | Dividends paid 300 | Financing | Financing (IAS 7.33A) | – | – | – |
 | **Effect** | | | **+220** | **+175** | **(395)** |
 
-23. **[J]** This is presentation only. Actual cash and the net change in cash are unchanged. The full cash flow statement is not in the case and is not restated.
+23. **[J]** This is presentation only; actual cash is unchanged. The full statement is not restated (no data).
 
 ## 7. Action plan
 
@@ -161,13 +163,13 @@
 | # | Action | Role | By |
 |---|---|---|---|
 | 1 | Appoint a project owner and budget (D4) | CFO | Jan 2027 |
-| 2 | Map the ledger to IFRS 18 categories; document judgements (¶11, 16, 17) | Reporting lead | Feb 2027 |
+| 2 | Map the ledger; document judgements (¶11, 16, 17) | Reporting lead | Feb 2027 |
 | 3 | Restate FY2027 quarters: Q1–Q2 now, Q3–Q4 on close | Reporting lead | Mar 2027, quarterly |
 | 4 | Obtain the Table 3 data | Reporting lead, cost centres | Mar 2027 |
 | 5 | Map the Fourth Schedule Item VII disclosures to the new lines | Reporting lead, company secretary | Mar 2027 |
-| 6 | Review loan terms with legal advisers; agree the basis with the lender (D2) | Treasury, legal | Apr 2027 |
-| 7 | Assess WPPF/WWF; monitor IASB developments | Reporting lead, tax adviser | Apr 2027, ongoing |
-| 8 | Decide the EBITDA definition and tax method (D1, D3); draft the MPM note | CFO, investor relations | May 2027 |
+| 6 | Review loan terms; agree the basis with the lender (D2) | Treasury, legal | Apr 2027 |
+| 7 | Split WPPF and WWF; assess WWF; monitor the IASB | Reporting lead, tax adviser | Apr 2027, ongoing |
+| 8 | Decide D1 and D3; draft the MPM note | CFO, investor relations | May 2027 |
 | 9 | Dry-run the Q1 FY2028 template (C4–C5, MPM note) | Reporting lead | Jun 2027 |
 | 10 | IAS 8.30 note in FY2027 accounts | Reporting lead | FY2027 accounts |
 | 11 | Brief audit committee, auditor and investors | CFO, investor relations | Feb 2027, quarterly |
@@ -177,7 +179,7 @@
 **Assumptions, and the consequence if each is wrong.**
 - **A1** No specified main business activity. *If wrong:* some items move to operating, and the IAS 7.34B–34D cash flow rules apply.
 - **A2** No early adoption. *If wrong:* the Table 1 dates move one year earlier.
-- **A3** WPPF and WWF are not IAS 12 taxes. *If wrong:* 70 moves to income taxes, and profit before taxation rises to 1,580.
+- **A3** WWF is not an IAS 12 tax (WPPF falls under IAS 19). *If wrong:* the WWF part of the 70 (split not given) moves to income taxes. Profit before taxation would rise by that part, which is no more than 70. This is a ceiling.
 - **A4** Covenant finance costs are 410. *If wrong:* the Table 5 ratios change.
 - **A5** The investor briefings are written. *If oral:* a measure remains an MPM if used in another written public communication. Otherwise no MPM note is needed.
 - **A6** FY2026 illustrates FY2027. *If wrong:* the actual FY2027 amounts differ.
@@ -190,7 +192,7 @@
 5. Saher's IAS 36 amounts, splits by function, tax rate and NCI.
 6. Any IASB view on adding back only depreciation and amortisation.
 7. Any IASB decision on the agenda decision after May 2026.
-8. Whether the ICAP Council approved the May 2024 guidance.
+8. The split of the 70 between WPPF and WWF, and whether Saher is within each Sindh Act's scope.
 9. Briefing format, and other written uses of the measures (A5).
 
 ## References
@@ -215,3 +217,7 @@
 | 16 | Reports of the Boards 2025 | ICAP, 2025 | pp. 162–163 | https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf |
 | 17 | IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes | ICAP ASB, May 2024 | section E2, p. 9 | http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf |
 | 18 | Accounting newsletter Q4 2025 (corroborates the S.R.O.) | KPMG Pakistan, Jan 2026 | p. 12 | https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf |
+| 19 | IAS 19 *Employee Benefits* (2026 Issued) | IASB | 4(b), 8, 23 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html |
+| 20 | IFRIC Update September 2010: IAS 19, statutory employee profit-sharing (tentative; finalised Nov 2010) | IFRS IC | that item | https://www.ifrs.org/content/dam/ifrs/news/updates/ifrs-ic/2010/september2010ifricupdate.pdf |
+| 21 | Sindh Companies Profits (Workers' Participation) Act, 2015 (Sindh Act XVIII of 2016) | Government of Sindh | ss.1(2), 2(b), 3(1)(b), 12; Schedule paras 1, 4–5 | https://sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000170.pdf |
+| 22 | Sindh Workers Welfare Fund Act, 2014 (Sindh Act XXXIII of 2015), as enacted | Provincial Assembly of Sindh (copy hosted by Sindh Human Rights Commission) | ss.1, 2(g), 5(1), 8, 20 | https://www.shrc.org.pk/downloads/laws/Sindh/08-Sindh-Workers-Welfare-Fund-Act-2014.pdf |

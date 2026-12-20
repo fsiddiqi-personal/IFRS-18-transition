@@ -1,8 +1,8 @@
 # IFRS 18 Transition Manual – Saher Distributors Limited
 
-**For:** Financial controller and financial reporting staff · **Date:** December 2026 · Draft 2
+**For:** Financial controller and financial reporting staff · **Date:** December 2026 · Draft 3
 
-> Saher is fictional. FY2026 figures from the ICAP assignment brief, pp. 5–7 ("Assignment"), are **worked examples only**. FY2027 amounts and ledger codes are left blank. Conclusions follow the approved paper (`paper/ifrs18-paper.md`, "Paper"). Items marked **⚑** are raised with the CFO and pending decision.
+> Saher is fictional. FY2026 figures from the ICAP assignment brief, pp. 5–7 ("Assignment"), are **worked examples only**. FY2027 amounts and ledger codes are left blank. Conclusions follow the approved paper (`paper/ifrs18-paper.md`, Draft 5, "Paper").
 
 **Labels:** **[R]** requirement in force · **[Rec]** recommended procedure · **[J]** judgement carried from the Paper · **[F]** sourced fact. Bare numbers in citations are IFRS 18 paragraphs.
 
@@ -23,7 +23,7 @@
 | D3 | MPM tax-effect method (B141) | Open (¶13) | CFO, TA |
 | D4 | Project owner and budget | Open (exec box) | CFO |
 | J1 | No specified main business activity (A1) | Assumed (¶11) | RL |
-| J2a | WPPF: IAS 19 employee benefit? ⚑ | Indicated, see C1 note | RL, TA |
+| J2a | WPPF: IAS 19 employee benefit; obtain the split of the 70 | Judged IAS 19, operating (¶17) | RL, TA |
 | J2b | WWF: IAS 12 income tax? (A3) | Unsettled (¶17) | RL, TA |
 | J3 | Are the measures used in written public communications? (A5) | Unknown (¶20) | IR |
 | J4 | Comparable subtotal for EBITDA | Operating profit used (¶20) | FC |
@@ -54,7 +54,7 @@
 | Jan 2027 | Project owner and budget (D4) | G1 | CFO |
 | Feb 2027 | Ledger mapping and aggregation decisions (J6); memos J1, J3, J5; AC and auditor briefing | A1, G1 | RL, FC, CFO |
 | Mar 2027 | Restate Q1–Q2 FY2027; collect 83 data; map Item VII | B1, C1, C4 | RL |
-| Apr 2027 | Restate Q3 FY2027 (closed 31 Mar); loan review and lender (D2); WPPF/WWF memos (J2a, J2b) | B1, G1 | RL, TL, LA, TA |
+| Apr 2027 | Restate Q3 FY2027 (closed 31 Mar); loan review and lender (D2); split of the 70 and WWF memo (J2a, J2b) | B1, G1 | RL, TL, LA, TA |
 | May 2027 | EBITDA and tax method (D1, D3); draft MPM note | C2 | CFO, IR |
 | Jun 2027 | Dry run of the Q1 FY2028 template on restated Q3 FY2027 | E1 | RL, FC |
 | Jul 2027 | Restate Q4 FY2027 (closed 30 Jun); complete FY2027 restatement | B1 | RL |
@@ -80,7 +80,7 @@
   2. Tag each account with category, IFRS 18 line and basis (Table 3).
   3. Split mixed accounts, such as "other income", into single-category accounts.
   4. Deposits and T-bills: confirm the IFRS 9 basis (J5). Interest revenue calculated using the effective interest method is a required line (75(b)(i)), subject to 19 and 23. Set the label. The category stays investing (53(b)–(c)).
-  5. Aggregation (J6): group only items that share characteristics, split dissimilar material items (41–42), and use "other" as a last resort (B25–B26). ⚑ WPPF (employee benefit, J2a) and WWF (levy, J2b) differ, so consider separate lines once the split of the 70 is known.
+  5. Aggregation (J6): group only items that share characteristics, split dissimilar material items (41–42), and use "other" as a last resort (B25–B26). Present WPPF (employee benefit) and WWF (levy) separately where material, once the split of the 70 is obtained (Paper ¶17).
   6. Prove that the category totals equal profit before taxation.
 - **Outputs:** completed Table 3; aggregation memo (J6).
 - **Review control:** FC re-performs a sample of account tags and the step 6 proof.
@@ -114,7 +114,7 @@
 | Administrative expenses | Operating | 52 | (620) | Administrative expenses (620) | | |
 | Scrap sales | Operating | 52 | 100 | Other income (310) | | |
 | Gain on disposal of delivery vehicles | Operating | 52, B48 | 30 | Other income (310) | | |
-| WPPF and WWF ⚑ | Operating | 52, 67 | (70) | Other expenses (95) | | |
+| WPPF and WWF (split to obtain; separate lines if material) | Operating | 52, 67; IAS 19 | (70) | Other expenses (95) | | |
 | Exchange loss on supplier payable | Operating | B65 | (25) | Other expenses (95) | | |
 | **Operating profit** | | 70 | **1,665** | IAS 1 "operating profit" (1,845) | | |
 | Share of profit of associate | Investing | 53(a), 75(a)(iii) | 75 | Share of profit of associate (75) | | |
@@ -138,7 +138,7 @@
 - **Inputs:** fixed asset, intangible, lease and payroll subledgers; WPPF computation; impairment and inventory provision workings.
 - **Steps:**
   1. Extract each total by cost centre and map it to the IFRS 18 line items in Table 4.
-  2. Employee benefits: start from the 1,150 inside the function lines (Assignment p. 6). ⚑ If WPPF is an IAS 19 employee benefit (J2a), add the WPPF portion of the 70, presented in the "WPPF and WWF" line. The case gives no split of the 70, and does not show that any of it is inside the 1,150. Do not treat the WWF portion as an employee benefit (see note).
+  2. Employee benefits: take the 1,150 inside the function lines (Assignment p. 6). Add the WPPF part of the 70, judged an IAS 19 benefit (Paper ¶17), shown in its own line. Obtain the split. Do not assume any of the 70 is inside the 1,150, and do not treat WWF as an employee benefit.
   3. Record IAS 36 amounts. Enter "nil" only after confirming there are none.
   4. List any non-operating lines that contain these items.
   5. Draft the B84 explanation where needed.
@@ -148,18 +148,18 @@
 
 **Table 4: Expense-by-nature template (FY2026 totals per Assignment p. 6; splits to obtain)**
 
-| Item | Total | Cost of sales | Distribution | Admin | WPPF and WWF line | Non-operating lines (list) |
+| Item | Total | Cost of sales | Distribution | Admin | WPPF line | Non-operating lines (list) |
 |---|---:|---:|---:|---:|---:|---|
 | Depreciation (incl. right-of-use) | 280 | | | | | |
 | Amortisation | 20 | | | | | |
-| Employee benefits ⚑ | 1,150 + WPPF portion (if J2a) | | | | WPPF portion | |
+| Employee benefits | 1,150 + WPPF part (obtain) | | | | WPPF part | |
 | IAS 36 impairments and reversals | obtain | | | | | |
 | Inventory write-downs and reversals | 45 + reversals (obtain) | | | | | |
 
-**Note on WPPF and WWF (J2a, J2b) ⚑**
-- **[R]** IAS 19 covers consideration for employee service (IAS 19.8), including benefits required by legislation (IAS 19.4(b)). Profit-sharing costs are expenses, not distributions (IAS 19.19, 23). An IFRIC agenda decision reproduced with IAS 19 (November 2010) treats statutory employee profit-sharing as an IAS 19 employee benefit.
-- **[F]** WPPF is a 5% profit contribution to a fund whose income goes to the company's workers (WPPF Act, s.3(1)(b); Schedule para 5). WWF is a 2% levy on total income, paid to a fund for workers generally (WWF Ordinance, s.4).
-- **[J]** WPPF appears to be an IAS 19 employee benefit in operating. ICAP TR-8 calls it "in the nature of an appropriation of profits", but IAS 19.23 prevails. WWF is not an employee benefit, and whether it is an IAS 12 tax is unsettled (Paper ¶17). Which statute applies (federal or Sindh) is not verified.
+**Note on WPPF and WWF (Paper ¶17)**
+- **[R]** IAS 19 covers consideration for employee service (IAS 19.8), including benefits required by legislation (IAS 19.4(b)). The cost is an expense, not a distribution (IAS 19.23). Statutory profit-sharing falls within IAS 19 (IFRIC Update, September 2010; finalised November 2010).
+- **[F]** In Sindh, the provincial Acts repeal the federal laws. WPPF: 5% of profits into a fund distributed to the company's own workers (Sindh Companies Profits (Workers' Participation) Act, 2015, s.3(1)(b), Schedule para 5, s.12). WWF: 2% of total income into a provincial fund for workers generally (Sindh Workers Welfare Fund Act, 2014, ss.5(1), 8, 20).
+- **[J]** WPPF appears to be an employee benefit in operating. ICAP TR-8's "appropriation of profits" wording is overridden by IAS 19.23. WWF is not an employee benefit, and its IAS 12 status is unsettled (A3).
 
 **Procedure C2 – MPM note (conditional; Paper ¶13, ¶19–20).**
 - **Objective:** identify MPMs and prepare the 122–123 note, or document that none exist.
@@ -313,28 +313,39 @@
 - **Review control:** FC tests the templates in the June 2027 dry run.
 - **Evidence:** change log; test results.
 
-Each procedure's review control and evidence (sections 1–7) forms the control set. FC keeps them in one control log, reviewed quarterly.
+**Table 10: Control log (consolidated from procedures)**
+
+| Control | When | Performer / reviewer | Evidence | Proc. |
+|---|---|---|---|---|
+| No posting without an IFRS 18 category | Continuous | System / FC | Exception report | F1 |
+| Category totals equal profit before taxation | Each close | RL / FC | Proof | A1 |
+| C3 and C5 rows sum to IAS 1 amounts | Each report | RL / FC | Reconciliation | B1, E1 |
+| 83 totals agree to subledgers; WPPF part agreed to its computation | Each report | RL / FC | Tie-out | C1 |
+| MPM amounts trace to ledger; communications inventory current | Each report | IR, RL / FC | Inventory, workpaper | C2 |
+| Cash flow reclassification nets to zero; cash agrees to bank | Each report | RL / FC | Workpaper | D1 |
+| Item VII amounts agree to IFRS 18 lines | Annual | RL / FC | Mapping | C4 |
+| Judgement memos reviewed for changed facts or IASB decisions | Quarterly | FC / CFO | Memo log | G1 |
 
 ## 9. Implementation checklist
 
-| # | Task | Ref | Done |
-|---|---|---|---|
-| 1 | D4 approved | G1 | ☐ |
-| 2 | Memos J1–J6 signed | G1 | ☐ |
-| 3 | Accounts tagged; mixed accounts split | A1, F1 | ☐ |
-| 4 | Aggregation and labels decided (J6) | A1 | ☐ |
-| 5 | Deposits and T-bills basis and label set (J5) | A1 | ☐ |
-| 6 | Q1–Q2 (Mar), Q3 (Apr), Q4 (Jul 2027) restated | B1 | ☐ |
-| 7 | C3 reconciliation reviewed | B1 | ☐ |
-| 8 | 83 data complete, incl. IAS 36 and WPPF | C1 | ☐ |
-| 9 | MPM status concluded (J3); D1, D3 approved | C2 | ☐ |
-| 10 | IAS 8.30 note approved | C3 | ☐ |
-| 11 | Item VII confirmed and mapped | C4 | ☐ |
-| 12 | Lender basis confirmed (D2) | G1 | ☐ |
-| 13 | WPPF/WWF memos agreed with auditor | G1 | ☐ |
-| 14 | Cash flow template tested | D1 | ☐ |
-| 15 | Q1 FY2028 dry run complete | E1 | ☐ |
-| 16 | AC, auditor and investors briefed | G1 | ☐ |
+| # | Task | Ref | Owner | Done |
+|---|---|---|---|---|
+| 1 | D4 approved | G1 | CFO | ☐ |
+| 2 | Memos J1–J6 signed | G1 | FC | ☐ |
+| 3 | Accounts tagged; mixed accounts split | A1, F1 | RL | ☐ |
+| 4 | Aggregation and labels decided (J6) | A1 | RL | ☐ |
+| 5 | Deposits and T-bills basis and label set (J5) | A1 | RL | ☐ |
+| 6 | Q1–Q2 (Mar), Q3 (Apr), Q4 (Jul 2027) restated | B1 | RL | ☐ |
+| 7 | C3 reconciliation reviewed | B1 | FC | ☐ |
+| 8 | 83 data complete, incl. IAS 36 and the WPPF part | C1 | RL, TA | ☐ |
+| 9 | MPM status concluded (J3); D1, D3 approved | C2 | IR, CFO | ☐ |
+| 10 | IAS 8.30 note approved | C3 | CFO | ☐ |
+| 11 | Item VII confirmed and mapped | C4 | CS | ☐ |
+| 12 | Lender basis confirmed (D2) | G1 | TL, LA | ☐ |
+| 13 | Split of 70 obtained; WWF memo agreed with auditor | G1 | TA | ☐ |
+| 14 | Cash flow template tested | D1 | RL | ☐ |
+| 15 | Q1 FY2028 dry run complete | E1 | FC | ☐ |
+| 16 | AC, auditor and investors briefed | G1 | CFO, IR | ☐ |
 
 ## 10. Glossary
 
@@ -352,19 +363,17 @@ Each procedure's review control and evidence (sections 1–7) forms the control 
 ## 11. Assumptions and matters not verified
 
 **Assumptions (Paper section 8), with the consequence if each is wrong.**
-- **A1** No specified main business activity. *If wrong:* some items move to operating; IAS 7.34B–34D apply.
+- **A1** No specified main business activity. *If wrong:* some items move to operating, and the IAS 7.34B–34D cash flow rules apply.
 - **A2** No early adoption. *If wrong:* the Table 2 dates move one year earlier.
-- **A3** WPPF and WWF are not IAS 12 taxes. *If wrong:* 70 moves to income taxes, and profit before taxation rises to 1,580. ⚑ *Raised:* if WPPF is an IAS 19 employee benefit, only the WWF portion could move.
+- **A3** WWF is not an IAS 12 tax (WPPF falls under IAS 19). *If wrong:* the WWF part of the 70 (split not given) moves to income taxes. Profit before taxation would rise by that part, which is no more than 70. This is a ceiling.
 - **A3.4** (manual only) The deposits and T-bills label is pending J5. *If wrong:* relabel, or split out effective-interest revenue. No amount or category changes.
 - **A4** Covenant finance costs are 410. *If wrong:* the Paper Table 5 ratios change.
-- **A5** The investor briefings are written. *If oral:* a measure remains an MPM if used in another written public communication. Otherwise no MPM note.
-- **A6** FY2026 illustrates FY2027. *If wrong:* actual FY2027 amounts differ.
+- **A5** The investor briefings are written. *If oral:* a measure remains an MPM if used in another written public communication. Otherwise no MPM note is needed.
+- **A6** FY2026 illustrates FY2027. *If wrong:* the actual FY2027 amounts differ.
 
-**Not verified.** Paper items 1–9 carry forward. New items:
+**Not verified.** Paper items 1–9 carry forward, including the split of the 70 and Saher's scope under each Sindh Act (Paper item 8). New items:
 10. IFRS 9 basis of the deposits and T-bills (J5).
-11. The split of the 70 between WPPF and WWF.
-12. Which WPPF and WWF statutes apply to Saher (federal or Sindh).
-13. Whether WWF is "based on taxable profits" (IAS 12.2).
+11. Amendments to the Sindh WWF Act after 2014 (Sindh Acts XXI of 2018 and XXVI of 2026), which were seen only in search excerpts.
 
 ## References
 
@@ -376,11 +385,12 @@ Each procedure's review control and evidence (sections 1–7) forms the control 
 | 4 | IAS 7 (2026 Issued) | IASB | 18(b), 20, 31, 33A, 34A–34D, 35–36 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html |
 | 5 | IAS 34 (2026 Issued) | IASB | 16A(a), 16A(m), 61 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html |
 | 6 | IAS 8 (2026 Issued) | IASB | 30–31 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html |
-| 7 | IAS 19 (2026 Issued), incl. IFRIC agenda decision Nov 2010 on statutory profit-sharing | IASB / IFRS IC | 4(b), 8, 19, 23 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html |
+| 7 | IAS 19 (2026 Issued) | IASB | 4(b), 8, 23 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html |
+| 7a | IFRIC Update September 2010: IAS 19, statutory employee profit-sharing (tentative; finalised Nov 2010) | IFRS IC | that item | https://www.ifrs.org/content/dam/ifrs/news/updates/ifrs-ic/2010/september2010ifricupdate.pdf |
 | 8 | S.R.O. 2444(I)/2025 | SECP, 12 Dec 2025 | operative paragraph | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?wpdmdl=63251&refresh=6b2680b185b6b1797685425 |
 | 9 | Companies Act, 2017 (updated 18 Aug 2022), Fourth Schedule | SECP | Part I Items I–II, p. 353 | https://www.secp.gov.pk/document/the-companies-act-2017/ |
 | 10 | S.R.O. 1278(I)/2024 (Item VII) | SECP, 15 Aug 2024 | whole notification | https://www.secp.gov.pk/document/notification-amendments-in-the-4th-schedule-to-the-companies-act-2017/?wpdmdl=53134&refresh=6b27da8b805691797773963 |
-| 11 | Companies Profits (Workers' Participation) Act, 1968 (unofficial copy) | Statute, via Nasir Law Site | s.3(1)(b); Schedule paras 3–5 | http://nasirlawsite.com/laws/profits.htm |
-| 12 | Workers' Welfare Fund Ordinance, 1971 (summary, unofficial) | Khalid Zafar & Associates | s.4 | https://khalidzafar.com/?p=471 |
+| 11 | Sindh Companies Profits (Workers' Participation) Act, 2015 (Sindh Act XVIII of 2016) | Government of Sindh | ss.1(2), 3(1)(b), 12; Schedule paras 1, 4–5 | https://sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000170.pdf |
+| 12 | Sindh Workers Welfare Fund Act, 2014 (Sindh Act XXXIII of 2015), as enacted | Provincial Assembly of Sindh (copy hosted by Sindh Human Rights Commission) | ss.1, 5(1), 8, 20 | https://www.shrc.org.pk/downloads/laws/Sindh/08-Sindh-Workers-Welfare-Fund-Act-2014.pdf |
 | 13 | Members' Handbook Part V, TR-8 (WPPF calculation basis) | ICAP, reformatted 2004 | TR-8 | https://www.icap.org.pk/files/per/members/handbook/Part_V_Accounting.pdf |
 | 14 | Exposure Draft IASB/ED/2026/2 | IASB, Dec 2026 | cover p. 1 | https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf |

@@ -115,3 +115,39 @@ The Exposure Draft (IASB/ED/2026/2) was read directly. ¶17 now cites proposed 6
 **Effect on grades.** Points 1 and 2 were factual misstatements of IFRS 18 that my earlier gradings missed, and point 3 was an overstatement. With them corrected, the checks still pass 10/10. Technical accuracy stays at **9.5**. I do not raise it, and I note that these errors were present when I graded it 9.5 in earlier rounds. Other grades are unchanged.
 
 **Word count after the corrections:** 2,609 (content rule) and 2,998 (plain `wc -w`), excluding references.
+
+## Part E – Limited revision authorised by Faisal (manual round 3, 20 Dec 2026): Draft 5
+
+**Trigger.** Manual research on WPPF and WWF, confirmed against official sources: IAS 19; IFRIC Update September 2010 (finalised November 2010); the Sindh Companies Profits (Workers' Participation) Act, 2015 (official Sindh Code PDF); the Sindh WWF Act, 2014 (as enacted, hosted by the Sindh Human Rights Commission).
+
+| # | Change | Where | Reason |
+|---|---|---|---|
+| 1 | **A3 sensitivity corrected.** "PBT rises to 1,580" was removed. A3 now covers WWF only, and says PBT would rise by the WWF part of the 70, "no more than 70. This is a ceiling." | A3 | WPPF falls under IAS 19, so it cannot move to income taxes. The split of the 70 is not given. |
+| 2 | WPPF and WWF analysed separately, with Sindh statutes cited (s.3(1)(b), Schedule para 5, s.12; ss.5(1), 8, 20) | ¶17 | The Sindh Acts repeal the federal laws in Sindh |
+| 3 | WPPF judged an IAS 19 employee benefit (operating, not IAS 12) | ¶17 | IAS 19.4(b), 8; IFRIC 2010 |
+| 4 | Presentation: WPPF and WWF to be presented separately where material (41–42); split not given | ¶17 | Different nature |
+| 5 | Table 3: employee benefits "1,150 (in function lines)"; still to obtain "the WPPF part of the 70, presented in its own line" | Table 3 | 83(a)(iii). The 70 is not assumed to be inside the 1,150, and no split is invented. |
+| 6 | Unverified item 8 replaced: split of the 70, and Saher's scope under each Sindh Act. (The ICAP guidance approval point was dropped as immaterial.) | §8 | New open point |
+| 7 | Action 7 reworded: split WPPF/WWF, assess WWF | Table 7 | Consistency with ¶17 |
+| 8 | References 19–22 added | References | New sources |
+| 9 | Wording tightened to keep within the limit (¶5, 6, 9, 11–14, 22–23; D2; Table 7). No change of meaning. | Various | Word count |
+
+**Unchanged:** all illustrative totals (1,665 / 1,920 / 1,510 / 1,060; 2,145; 1,965; 1,030 + tax; 5.23x / 4.79x; +220), every category, and every headline conclusion. The validator (paper vs Draft 4) shows no new amounts: only statute years and section numbers, and the removal of 1,580.
+
+**Re-run checks (Draft 5).**
+
+| # | Check | Result | Evidence |
+|---|---|---|---|
+| 1–2 | Coverage; pinpoints | Pass | New statements cite IAS 19 paragraphs, the IFRIC Update and Sindh Act sections |
+| 3–5 | Line items; 1,510; 1,060 | Pass | Table 2 unchanged |
+| 6 | EBITDA, MPM, covenant | Pass | Unchanged; A3 corrected |
+| 7–9 | S.R.O.; periods; lists | Pass | Unverified item 8 updated; 22 references |
+| 10 | Word count | Pass | **2,604** (content rule) and **2,995** (plain), excluding references |
+
+**Grades (Draft 5).** Technical accuracy 9.5, completeness 9.5, financial analysis 9.5, citation quality 9.5, CFO usefulness 9.5.
+- The A3 correction removes a misleading figure, and the WPPF/WWF distinction now rests on primary sources.
+- **Remaining:**
+  - The WWF Act copy is the 2014 enactment. Amendments (Sindh Act XXI of 2018; XXVI of 2026) were seen only in search excerpts.
+  - Whether a distributor falls within each Act's scope ("industrial undertaking" / "industrial establishment") is not verified. The Assignment gives a WPPF/WWF charge, so the paper takes the charge as given.
+
+**Word file regenerated** from Draft 5: 9 pages, validator passed, no words or numbers lost, 21 of 21 links active.
