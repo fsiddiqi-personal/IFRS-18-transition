@@ -9,6 +9,8 @@ Classifies every number in the manual as one of:
 Every 'amount' must exist in the approved paper or the Assignment figure list.
 This does NOT replace a substantive review.
 Usage: python3 research/consistency_check.py manual/ifrs18-manual.md paper/ifrs18-paper.md
+Draft 4 adds structural checks: C3 allocations sum to each IAS 1 line; procedure IDs
+(P1-P11) unique, complete and resolvable; Item VII sub-items all mapped.
 """
 import re, sys
 man, pap = (open(f, encoding="utf-8").read() for f in sys.argv[1:3])
@@ -80,3 +82,59 @@ for d in ["D1", "D2", "D3", "D4"]:
 if "⚑" in man: text_issues.append("unresolved ⚑ flags remain in manual")
 print("text consistency issues:", "none" if not text_issues else "")
 for x in text_issues: print("  -", x)
+
+# --- Structural checks (added after the independent review, Draft 4) ---
+struct = []
+def table_rows(text, title_start):
+    i = text.find(title_start)
+    if i < 0: return None
+    rows, started = [], False
+    for line in text[i:].splitlines()[1:]:
+        if line.strip().startswith("|"):
+            started = True
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if not set(line.strip()) <= set("|-: "): rows.append(cells)
+        elif started: break
+    return rows
+def amt(s):
+    s = s.replace("*", "").strip()
+    neg = s.startswith("(")
+    v = float(s.strip("()").replace(",", ""))
+    return -v if neg else v
+# 1. C3: allocations in Table 3 must sum to each published IAS 1 line (Assignment pp. 6-7)
+IAS1 = {"Revenue": 18000, "Cost of sales": -14400, "Gross profit": 3600, "Distribution costs": -1350,
+        "Administrative expenses": -620, "Other income": 310, "Other expenses": -95, "Finance costs": -410,
+        "Share of profit of associate": 75, "Profit before taxation": 1510, "Taxation": -450, "Profit for the year": 1060}
+t3 = table_rows(man, "**Table 3: Mapping template")
+if not t3: struct.append("Table 3 not found")
+else:
+    hdr = t3[0]; src, val = hdr.index("From IAS 1 line"), hdr.index("FY2026 allocated")
+    sums = {}
+    for r in t3[1:]:
+        if r[src] in IAS1: sums[r[src]] = sums.get(r[src], 0) + amt(r[val])
+    for k, v in IAS1.items():
+        if abs(sums.get(k, 0) - v) > 0.01: struct.append(f"C3: allocations from '{k}' sum to {sums.get(k,0)} not {v}")
+    op = [amt(r[val]) for r in t3[1:] if r[0].replace("*","") == "Operating profit"]
+    if not op or op[0] != 1845 - 140 - 40: struct.append("C3: operating profit bridge 1,845 - 180 does not give Table 3 amount")
+# 2. Identifiers: procedures P1..Pn defined once, complete, every reference resolves; no legacy letter IDs
+defs = re.findall(r"Procedure (P\d+) –", man)
+if len(defs) != len(set(defs)): struct.append("duplicate procedure IDs")
+body = man[:man.find("## References")]
+for ref in set(re.findall(r"\bP(\d+)\b", body)):
+    if f"P{ref}" not in defs: struct.append(f"P{ref} referenced but not defined")
+if re.search(r"Procedure [A-G]\d", man): struct.append("legacy letter procedure IDs remain")
+for blk in re.split(r"\*\*(?:\[Rec\] )?Procedure P\d+", man)[1:]:
+    blk = blk.split("\n\n")[0]
+    for f in ["Objective", "Requirement", "Responsible", "Inputs", "Steps", "Outputs", "Review control", "Evidence"]:
+        if f"**{f}:**" not in blk: struct.append(f"a procedure lacks {f}")
+# 3. Item VII coverage: every sub-item (i)-(xiii) and the second (xii) mapped in Table 6
+t6 = table_rows(man, "**Table 6:")
+cov = " ".join(r[0] for r in (t6 or [])[1:])
+need = ["(i)–(iv)", "(v)", "(vi)", "(vii)", "(viii)", "(ix)", "(x)", "(xi)", "(xii)", "(xiii)", "Second \"(xii)\""]
+for n in need:
+    if n not in cov: struct.append(f"Item VII {n} not mapped")
+if "Transition Manual" not in man.splitlines()[0]:
+    print("structural checks: not applicable (file is not the manual)")
+else:
+    print("procedures defined:", len(defs), "| structural issues:", "none" if not struct else "")
+    for x in struct: print("  -", x)

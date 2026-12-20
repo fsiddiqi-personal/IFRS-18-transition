@@ -90,3 +90,29 @@ Paper unverified items 1–9 are carried in Manual section 11. New item 10: IFRS
 | A3 ceiling (no 1,580) | A3 | A3 | Consistent |
 | Unverified | Item 8 = split of 70 and Sindh Act scope | Carried forward; manual adds 10 (J5) and 11 (WWF amendments) | Consistent |
 | ⚑ items from round 2 | Resolved by Paper Draft 5 | Removed | Resolved |
+
+## H. Draft 4 (after the independent review)
+
+**Validator extended (structural checks).**
+- (1) **C3 arithmetic:** the Table 3 allocations must sum to each published IAS 1 line amount (Assignment pp. 6–7). The operating profit bridge must equal 1,845 − 140 − 40.
+- (2) **Identifiers:** procedures P1–P11 must be unique and complete (all eight fields), every P-reference must resolve, and no legacy letter IDs may remain.
+- (3) **Item VII:** every sub-item, (i)–(xiii) and the second "(xii)", must be mapped in Table 6.
+
+**Results.** 0 unmatched amounts. Text consistency: none. Structural: none. 11 procedures.
+
+**Planted errors.**
+- Scrap sales 110 → flagged numerically (110) **and** by the C3 sum (320 ≠ 310).
+- Renaming P6 to "D2" → flagged twice (P6 unresolved; legacy ID).
+
+**Paper self-check:** 0 unmatched. The structural checks do not apply to the Paper.
+
+| Change | Paper position | Manual Draft 4 | Status |
+|---|---|---|---|
+| Gross profit 3,600 added to Table 3 | Table 2 | Table 3 | Now consistent (Draft 3 omitted it) |
+| C3 by IAS 1 line (Table 3A) | ¶16 bridge (310, 95, 410; 1,845 − 180) | Table 3A | Same amounts |
+| J4 alternatives include the 118(b) subtotal (123(c)) | ¶20 names profit before financing and income taxes only | J4, P5 step 4 | **Extension; raised with Faisal; Paper unchanged** |
+| Public communications: confidential presentations excluded (agenda decision, Dec 2026) | ¶13, ¶20, A5 ("written public communication") | P5, J3, glossary; A5 verbatim | Consistent refinement; raised as optional Paper clarification |
+| 82(b) descriptions; IFRS 2 in 83(a)(iii) | ¶14 (82(a), 83) | P4, Table 4 | Manual-only requirement; no conflict |
+| J7 Item VII eligibility | ¶9 "probably applies" | J7, P8 step 1 | Same |
+| Sindh amendments (Acts XIV and XV of 2022; XXVI of 2026) | ¶17 facts, refs 21–22 as enacted | Note bullet; refs 11a–12d | Facts unchanged; scope still unverified (item 8) |
+| Procedures renamed P1–P11 | n/a | Throughout | No conclusion changes |

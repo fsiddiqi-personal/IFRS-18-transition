@@ -177,3 +177,20 @@ Research date: 20 December 2026. Each item was opened and read online. "Verified
 
 
 **M8 (correction, 20 Dec 2026):** The Sindh Acts' territorial extent (whole of Sindh; federal laws repealed within Sindh) is distinct from their applicability criteria. Saher's location in Karachi does not establish that either Act applies. Applicability depends on Schedule para 1 (WPPF) and ss.2(g) and 5(1) (WWF), and is unverified.
+
+**M9 (20 Dec 2026, manual review):** Sindh WWF (Amendment) Act, 2021 (Sindh Act XV of 2022; passed 4 Aug 2022, assented 26 Sep 2022, Gazette 3 Oct 2022). It inserts s.2(g)(vi-a) (establishments under the Sindh Shops and Commercial Establishment Act, 2015) and amends s.2(l) ("whichever is higher": accounting profit or declared income). In s.5 it adds SRB assessment ("whichever … is higher"), applies sales-tax-on-services procedures, adds provisional payment on accounting profit before tax where no return is filed, and replaces s.5(4). URL: https://www.sindhlaws.gov.pk/setup/publications/PUB-22-000066.pdf. SRB consolidated copy (to XV of 2022): https://www.srb.gos.pk/srb/wp-content/uploads/2020/07/ARM-7.pdf.
+
+**M10:** Sindh WWF (Amendment) Act, 2026 (Sindh Act XXVI of 2026, 13 Jul 2026) replaces s.3(v) only (Board membership). Sindh Act XXI of 2023 (18 Jul 2023) substitutes s.9(2). Sindh Act XXI of 2018 substituted a clause (ii), seen only in a footnote extract. The official consolidated text (PUB-NEW-26-000098) is unreachable from this environment (host blocked; robots.txt unreachable). Its amendment footnotes were seen in search-index extracts only.
+
+**M11:** IFRS IC agenda decision, IAS 19, November 2010 (final): a statutory employee profit-sharing arrangement is an employee benefit within IAS 19, not accounted for by analogy to IAS 12 or IAS 37.
+
+**M12:** IFRIC Update November 2026 (meeting 24–25 Nov). "MPM – Public Communications (IFRS 18)", Agenda Paper 9, is final in the December 2026 addendum (IASB did not object). Confidential presentations to a small number of identifiable investors are not public communications. Nothing in that Update covers non-IAS 12 taxes.
+
+**M13:** S.R.O. 1278(I)/2024 Item VII. Sub-items: (ii) "Interest or mark-up accrued on any conventional loan or advance"; (vi) late payments or liquidated damages; (vii) "Gain or loss or dividend earned on Shariah compliant investments or share of profit from Shariah-compliant associates"; (ix) actual-currency exchange gain; (x) derivative exchange gains; (xi) profit paid on Islamic financing; (xii, first) "Total Interest earned on any conventional loan or advance"; (xiii) other-income breakup. Applies to every listed company and its subsidiary not engaged in Shariah non-permissible core business. Disclosed in a separate cross-referenced note.
+
+**M14:** IFRS 18 (2026 issued), verified:
+- 82(b): qualitative description of expenses in each function line.
+- 83(a)(iii): employee benefits include IFRS 2 services received from employees.
+- B49(e): gains and losses on derecognition are operating.
+- 63 and B70–B76: derivative and hedging gains and losses.
+- 123(c): reconcile to "the most directly comparable subtotal listed in paragraph 118 or total or subtotal specifically required…".
