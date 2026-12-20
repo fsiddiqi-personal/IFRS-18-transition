@@ -96,3 +96,18 @@ Research date: 20 December 2026. Each item was opened and read online. "Verified
 - D6. Whether any guidance (BC or agenda decision) treats a D&A-only add-back as within 118(b). None found.
 - D3. The exact wording of para 61 examples / B54 on lease liabilities, which I haven't read directly. For now I rely on para 61 plus B2/B3.
 - D4. The paragraph numbers for the IFRS 18 consequential amendment to IAS 33 (per-share amounts for MPMs). Not needed unless we discuss EPS.
+
+## G. Round 2 verification (20 Dec 2026)
+
+| # | Point | Finding | Source |
+|---|---|---|---|
+| G1 | Single MPM note | IFRS 18.122 requires all MPM information in a single note, with a statement that MPMs give management's view and may not be comparable. 123(a)–(e) cover description, calculation, reconciliation, tax and NCI effect per reconciling item, and the B141 method. 124–125 cover changes and impracticability. | A1 |
+| G2 | "Other" labels | IFRS 18.B25–B26: use "other" only when no more informative label exists. Label a material item grouped with immaterial ones by that item. If a large "other" amount could raise questions, disclose more. | A1 |
+| G3 | Lease interest | IFRS 18.B53 lists lease liabilities as liabilities that do not involve only raising finance. B54 puts interest on a lease liability in financing. Closes D3. | A1 |
+| G4 | Issued-not-effective disclosure | IAS 8.30–31 (2026 title: *Basis of Preparation of Financial Statements*). | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html |
+| G5 | S.R.O. structure | One operative paragraph with a proviso (IFRS 19). Issued under s.510 read with s.225(1), Companies Act 2017. | A7 |
+| G6 | Non-IAS 12 taxes | The IFRS IC agenda decision (finalised Mar 2026) says such charges may not go in the income taxes category, so generally operating (EFRAG). The IASB deferred its decision on objecting (IASB Update May 2026). An Exposure Draft published Dec 2026 proposes the income taxes category for charges that are a "direct substitute for income taxes", with comments due 9 Apr 2027 (IASB project page). | https://www.efrag.org/en/projects/presentation-of-taxes-or-other-charges-that-are-not-tax-expense-or-tax-income-applying-ias ; https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-may-2026/ ; https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/ |
+| G7 | ICAP on WWF and WPPF | ICAP ASB, *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes* (May 2024), section E2, p. 9: levies are calculated under their own statutes (WWF by reference to taxable income under the WWF law). It makes no IAS 12 classification conclusion for them. Council approval is not stated. | http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf |
+| G8 | Old IAS 7 options | The 2024 edition is behind a subscription, so I could not verify it and removed the claim from the paper. | — |
+| G9 | PwC In brief INT2026-18 | Not retrievable (site error). Replaced with IASB and EFRAG sources. The earlier PwC In brief (IFRS 18 insights) was also removed. | — |
+| G10 | Covenant threshold | Corrected per Faisal: EBITDA of exactly 1,640 complies when finance costs are 410. A breach occurs only below 1,640. | — |
