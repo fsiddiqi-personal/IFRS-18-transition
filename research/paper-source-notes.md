@@ -141,3 +141,13 @@ Research date: 20 December 2026. Each item was opened and read online. "Verified
 | J3 | IFRS 18.83(b)(ii) | Requires a **list of line items** outside operating that include the amounts, not the amounts themselves. Table 3 misstated this. Corrected. | A1 |
 | J4 | MPM and oral briefings | B119 excludes oral communications, but a measure is still an MPM if used in any other written public communication (press releases, management commentary, presentations). A5, ¶19–20 and exec item 4 had implied that oral briefings remove the MPM note. Corrected. | A1 (117, B119) |
 | J5 | Exposure Draft read directly | IASB/ED/2026/2, Dec 2026, comments by 9 Apr 2027 (cover p. 1). Proposed 67A: direct-substitute government charges, with related FX differences, in income taxes. 67B: disclosure of nature, amount and basis; relabelled subtotal (p. 9). Proposed 75(a)(iva): separate line item (p. 10). B59A: charge and income tax must be **mutually exclusive** under legislation (p. 11). B59B: not met if all operations are subject to income tax (p. 12). B59C: assessed at the level where the charge is imposed. B59D: definitions of government and legislation (p. 12). Effective date to be set; retrospective (p. 13). | https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf |
+
+## K. Manual research (20 Dec 2026)
+
+| # | Point | Finding | Source |
+|---|---|---|---|
+| K1 | IFRS 18.75(b)(i) | Required line item: interest revenue calculated using the effective interest method. Paras 19 and 23 allow omission where not material or not needed for a useful structured summary. | A1 |
+| K2 | IFRS 18.24 | Additional line items and subtotals when needed for a useful structured summary. | A1 |
+| K3 | IFRS 18 B80–B85 | B80: nature vs function factors. B82: labelling when mixed. B83: consistency. B84: amounts may include capitalised amounts; for 83(b), a qualitative explanation identifying the assets is required. B85: aggregation. | A1 |
+| K4 | IFRS 18 B45–B49 | B46–B47: debt and equity investment income is investing. B48: PP&E used together does not generate an independent return. B49: income on such assets is operating. | A1 |
+| K5 | IAS 7.20, 31, 35–36 | Para 20 lists the indirect-method adjustments (a)–(d). Para 31: interest and dividends presented separately and classified consistently. Paras 35–36: tax cash flows operating unless specifically identified. | A2 |

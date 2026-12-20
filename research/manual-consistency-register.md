@@ -1,0 +1,56 @@
+# Consistency register – Manual (Draft 1) vs approved Paper
+
+Automated check: `python3 research/consistency_check.py manual/ifrs18-manual.md paper/ifrs18-paper.md`.
+The script classifies numbers as dates, references, numbering or amounts. Every amount must appear in the Paper or the Assignment figure list, or be an approved derived amount (below). Draft 1 result: **0 unmatched amounts** (80 amount tokens). A test run with planted errors (1,675 and +230) flagged both. **This check does not replace the substantive review in sections B–E.**
+
+## A. Figures (Rs million, FY2026 illustrative)
+
+| Figure | Source | Paper location | Manual location |
+|---|---|---|---|
+| Revenue 18,000; cost of sales (14,400); gross profit 3,600 | Assignment pp. 6–7 | Table 2 | Tables 3, 4 |
+| Distribution (1,350); administrative (620) | Assignment p. 6 | Table 2 | Tables 3, 4 |
+| Other income 310 = 140 + 40 + 30 + 100 | Assignment p. 7 | Table 2, ¶16 | Tables 3, 4 |
+| Other expenses (95) = (70) + (25) | Assignment p. 7 | Table 2, ¶16 | Tables 3, 4 |
+| Finance costs (410) = (350) + (60) | Assignment p. 7 | Table 2, ¶16 | Tables 3, 4 |
+| Associate 75; taxation (450) | Assignment p. 7 | Table 2 | Tables 3, 4 |
+| IAS 1 operating profit 1,845 → IFRS 18 operating profit 1,665 (−180) | Paper | ¶2, ¶16, Table 2 | Table 4 |
+| Investing total 255 (75 + 140 + 40) | **Derived** (arithmetic; not printed in Paper's final text) | implied by Table 2 (1,920 − 1,665) | Table 4 |
+| Profit before financing and income taxes 1,920 | Paper | Table 2 | Table 4, glossary |
+| PBT 1,510; profit 1,060 | Assignment p. 7 | Table 2 | Table 4 |
+| D 280, A 20, employee benefits 1,150, write-downs 45 | Assignment p. 6 | Table 3 | Table 5 |
+| EBITDA 2,145 = 1,845 + 300; rebuilt 1,965 | Assignment p. 6; Paper | ¶19, Table 4 | C2, Table 6, glossary |
+| Adjusted PAT 1,030 + tax effect (incomplete) | Paper | ¶20, Table 4 | Table 6 |
+| Interest cover 5.23x / 4.79x; 1,640; 505 / 325 | Paper | Table 5, ¶22 | Not repeated (A4 points to Paper Table 5) |
+| A3 sensitivity: PBT 1,580 | Paper | A3 | A3 |
+| Cash flows 395 / 135 / 40 / 300; +220 / +175 / (395) | Assignment p. 6; Paper | Table 6 | Table 8 |
+
+## B. Classifications
+
+All 14 component rows in Manual Table 3 match Paper Table 2: same category, same line name, same basis.
+- One addition: B48 is added as basis for the vehicle gain (operating assets do not generate independent returns). It supports, and does not change, Paper ¶16.
+- Deposit and T-bill line: label kept as in the Paper, pending J5 (75(b)(i)). See section E.
+
+## C. Terms, assumptions, decisions
+
+| Item | Paper | Manual | Status |
+|---|---|---|---|
+| Labels [R]/[F]/[J]/[Rec] | Front matter | Front matter | Same ([C] not used in manual) |
+| D1–D4 | Exec box, Table 7 | Table 1 | Same wording substance |
+| A1–A6 | Section 8 | Section 11 | Copied; manual adds A3.4 (manual-only, labelled) |
+| MPM conditionality (written communications, B119) | ¶13, ¶19–20, A5 | C2, glossary, A5 | Same |
+| WPPF/WWF unsettled; ED not in force | ¶17 | J2, Table 2, checklist 13 | Same |
+| Early adoption: no legal conclusion | ¶8 | Not restated; A2 carried | Same |
+| Covenant: illustrations, not compliance; contract decides | ¶21–22 | D2, A4 | Same |
+| Item VII "probably applies" | ¶9 | C4 | Same |
+| Roles | Table 7 (suggested) | Section 0 (adds FC as reviewer, per decision 6.3) | Consistent |
+| Timetable dates | Table 1, Table 7 | Table 2 | Same dates; finer milestones added |
+
+## D. Limitations carried
+
+Paper unverified items 1–9 are carried in Manual section 11. New item 10: IFRS 9 measurement basis of deposits and T-bills.
+
+## E. Substantive review notes
+
+1. **IFRS 18.75(b)(i) observation (not a material Paper issue).** IFRS 18 lists interest revenue calculated using the effective interest method as a required line item, subject to paras 19 and 23. The case does not give the IFRS 9 measurement basis of the deposits and T-bills, so the label "Profit on bank deposits and T-bills" cannot be confirmed or rejected. No amount, category or conclusion in the Paper changes, because the line is investing under 53(b)/(c) either way. The manual handles this as procedure A1 step 4, judgement J5 and assumption A3.4. Raised with Faisal for information. No Paper change made.
+2. Manual-only requirements added (cited, all verified): IAS 7.20, 31, 35–36; IAS 8.31; IFRS 18 B84, B48, 75(b)(i), 19, 23. None conflicts with the Paper.
+3. Table 9 (interim comparative periods) applies C5 to Saher's quarters. This is consistent with Paper ¶6 and Table 1.
