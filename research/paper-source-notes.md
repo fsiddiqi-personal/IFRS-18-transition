@@ -63,8 +63,36 @@ Research date: 20 December 2026. Each item was opened and read online. "Verified
 25. Dividends paid go in financing (IAS 7.33A). Entities without a specified main business activity show interest paid in financing, and interest and dividends received in investing (IAS 7.34A). Paras 34B–34D cover entities that have one.
 26. These amendments apply when IFRS 18 is applied (IAS 7.64).
 
+## E. Faisal's decisions (20 Dec 2026)
+
+| # | Decision |
+|---|----------|
+| E1 | Show both covenant cases. Do not imply IFRS 18 changes the contractual definition of EBITDA. Recommend reviewing the loan agreement and talking to the lender. |
+| E2 | Show the method for the MPM tax effect (B141–B142) without a rate or allocation. |
+| E3 | Use the expense information we have. Do not put all depreciation or amortisation in one function unless the case supports it. List the extra information needed. |
+| E4 | Assume no specified main business activity (investing in assets, or financing customers). Check this against IFRS 18.49 and disclose it. |
+| E5 | Keep the IASB's permission (C1) apart from Pakistan's regulatory position. SECP's silence does not prove early adoption is prohibited. No legal conclusion. |
+| E6 | Tables, references and the could-not-verify list sit outside the word count. |
+| E7 | Brief Fourth Schedule check, without widening the scope. |
+| E8 | The paper keeps four things apart: accounting requirements, contractual implications, professional judgement and recommendations. |
+
+## F. Technical clarifications after re-checking
+
+| # | Point | Finding and source | Change to my earlier conclusion? |
+|---|-------|--------------------|-----------------------------------|
+| F1 | IFRS 18.118(b) | The excluded subtotal is "operating profit or loss before depreciation, amortisation and impairments within the scope of IAS 36". All three must be added back. Inventory write-downs (IAS 2) are not part of it. I found no B-paragraph naming EBITDA. B116, B119 and B124 cover the general MPM tests. | **Yes, qualified.** Saher's proposed EBITDA (operating profit 1,665 + D&A 300 = 1,965) matches 118(b) only if there are no IAS 36 impairment losses or reversals in operating profit, or if any are also added back. The case says nothing about IAS 36 impairments, which does not mean they are zero. Otherwise 1,965 is an MPM if it is used in public communications. |
+| F2 | IFRS 18.83 in full | 83(a) requires totals for (i) depreciation (IAS 16, IAS 40, **IFRS 16.53(a) right-of-use**), (ii) amortisation, (iii) employee benefits, (iv) **IAS 36 impairment losses and reversals** and (v) inventory write-downs and reversals. 83(b)(i) requires the amount of each in each operating line (see B84). 83(b)(ii) requires a list of line items **outside** the operating category that contain such amounts. Para 84 exempts further nature splits, and para 85 keeps other standards' disclosures in force. | **Yes, extended.** The data gaps now include IAS 36 impairments, reversals of write-downs, whether the 280 includes right-of-use depreciation, the split of each total by function, and any amounts outside the operating category. |
+| F3 | Covenant | The ratios are illustrations on FY2026 figures. Actual compliance depends on the agreement's definitions (including any frozen-GAAP clause), test dates and actual results. IFRS 18 contains nothing about contracts. | Wording changes only. The numbers are unchanged. |
+| F4 | Interim reconciliations | C4: first-year condensed interims present the expected headings plus the 69–74 subtotals, overriding IAS 34.10. C5: as part of IAS 34.16A(a), reconciliations **for each profit or loss line item** for the comparative periods immediately before the current and the cumulative current periods. C6: other periods are optional. IAS 34.16A(m) brings in MPM disclosures, and IAS 34.61 points to C4–C6. | **Yes, sharpened.** For Saher, every FY2028 interim report needs line-by-line reconciliations for both the comparative quarter and the comparative year-to-date in FY2027. **The comparative year (1 Jul 2026 – 30 Jun 2027) has already begun, so Q1 FY2027 has already closed.** |
+| F5 | Cash flows | Moving interest and dividends between categories and changing the starting point (IAS 7.18(b), 33A, 34A) changes presentation only. Total cash flows and the net change in cash stay the same. | **Wording sharpened.** The +220 to operating cash flow is a reclassification, with an equal −220 across investing and financing combined. |
+| F6 | Fourth Schedule (Companies Act, 2017) | Part I: listed companies follow IFRS as notified under s.225, and Schedule disclosures are *in addition to* IFRS (Items I–II). The profit or loss items (31–36: turnover deductions, auditors' pay, donations, directors' pay, royalties) do not refer to IAS 1 or operating profit. I found no amendment made because of IFRS 18. Source: a third-party copy reflecting S.R.O. 888(I)/2019, https://sldsystempk.com/view/uploads/documents/updated_laws/4th%20and%205th%20Schedule-%20Amended%20in%20Companies%20Act%202017.pdf. A later amendment exists (S.R.O. 1278(I)/2024, per press reports) but I have not read it. | New point. Low effect: the Schedule disclosures continue alongside IFRS 18. Check the current consolidated Schedule on SECP's site. |
+| F7 | WPPF / WWF | The income taxes category holds only tax under IAS 12 (IFRS 18.67). IAS 12.2 defines income taxes as taxes based on taxable profits. | New judgement point. I keep them in operating, consistent with the case. Saher should confirm whether any levy counts as an IAS 12 income tax. |
+| F8 | No specified main business activity | Assessment under IFRS 18.49–51. IAS 7.34A applies to entities other than those in 34B. | No change. The assumption is stated. |
+
 ## D. Not yet verified / open
 - D1. Whether SECP allows early adoption. The S.R.O. is silent.
-- D2. Whether the Fourth Schedule to the Companies Act, 2017 (layout of listed-company accounts) will be changed to match IFRS 18. Not researched yet.
+- D2. Fourth Schedule: briefly researched (F6). I have not seen SECP's own current consolidated text, or any amendment linked to IFRS 18.
+- D5. Whether SECP permits early adoption (see D1). The S.R.O. is silent, and I have found no SECP circular or guidance on it.
+- D6. Whether any guidance (BC or agenda decision) treats a D&A-only add-back as within 118(b). None found.
 - D3. The exact wording of para 61 examples / B54 on lease liabilities, which I haven't read directly. For now I rely on para 61 plus B2/B3.
 - D4. The paragraph numbers for the IFRS 18 consequential amendment to IAS 33 (per-share amounts for MPMs). Not needed unless we discuss EPS.
